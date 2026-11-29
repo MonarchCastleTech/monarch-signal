@@ -1,8 +1,116 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T20:59:21+00:00",
+  "generatedAt": "2026-11-29T02:11:15+00:00",
   "windowHours": 72,
   "articles": [
+    {
+      "id": "9dee80b24526",
+      "title": "Electric scooter interrupts Polish football match",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-11-29T01:32:06+00:00"
+    },
+    {
+      "id": "d7c2b8db98e8",
+      "title": "Men in Vienna rally against violence towards women",
+      "url": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-11-29T01:08:17+00:00"
+    },
+    {
+      "id": "9bf6ac860668",
+      "title": "Can the US regain influence in the Sahel?",
+      "url": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-11-29T00:49:29+00:00"
+    },
+    {
+      "id": "af31d61b470e",
+      "title": "Pilot ordered to abort landing as earthquake shakes LAX",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-11-29T00:25:48+00:00"
+    },
+    {
+      "id": "ccebd05c2d58",
+      "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-11-29T00:00:47+00:00"
+    },
+    {
+      "id": "58dceb0874eb",
+      "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
+      "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-11-28T23:57:47+00:00"
+    },
+    {
+      "id": "c9b0c8fe62a3",
+      "title": "Miraculous rescue of boy from borehole in Indonesia",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-11-28T23:53:41+00:00"
+    },
+    {
+      "id": "aa6c92a0e878",
+      "title": "Neo-Nazi organisation marches through Sweden’s capital",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-11-28T23:37:11+00:00"
+    },
+    {
+      "id": "5c7c7a21b067",
+      "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
+      "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-11-28T22:52:21+00:00"
+    },
+    {
+      "id": "51c17cba9d29",
+      "title": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-11-28T22:01:23+00:00"
+    },
+    {
+      "id": "053aae6d24f8",
+      "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-11-28T22:00:22+00:00"
+    },
+    {
+      "id": "57705757dc25",
+      "title": "Two people die as hundreds of migrants reach Greek islands in 48 hours",
+      "url": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-11-28T21:34:07+00:00"
+    },
     {
       "id": "b9e70a774f22",
       "title": "Will Spain vote in the right wing for the first time in 50 years?",
@@ -148,24 +256,6 @@
       "publishedAt": "2026-11-28T15:47:31+00:00"
     },
     {
-      "id": "07fba3980087",
-      "title": "Arsenal vs Manchester City: Premier League – teams, prediction, lineups",
-      "url": "https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-11-28T15:37:38+00:00"
-    },
-    {
-      "id": "98eafe185dd4",
-      "title": "US environmental agency says no rise in contamination after Iowa detonation",
-      "url": "https://www.aljazeera.com/news/2026/11/28/us-environmental-agency-says-no-rise-in-contamination-after-iowa-detonation?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-11-28T15:22:35+00:00"
-    },
-    {
       "id": "15bf597562e4",
       "title": "Being scammed is 'such a challenge to overcome'",
       "url": "https://www.bbc.co.uk/news/articles/c6vg2n8px3rko?at_medium=RSS&at_campaign=rss",
@@ -175,24 +265,6 @@
       "publishedAt": "2026-11-28T15:05:00+00:00"
     },
     {
-      "id": "bbb67631467c",
-      "title": "Violence erupts at anti-government protests in Albania",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-11-28T14:57:51+00:00"
-    },
-    {
-      "id": "41955b47cb52",
-      "title": "Albania police, protesters clash as thousands rally against the government",
-      "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-11-28T14:50:01+00:00"
-    },
-    {
       "id": "8b5bc555b906",
       "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
       "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
@@ -200,51 +272,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-11-28T14:10:01+00:00"
-    },
-    {
-      "id": "999de1536550",
-      "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
-      "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-11-28T13:42:53+00:00"
-    },
-    {
-      "id": "196265e990d1",
-      "title": "Putin unveils new nuclear submarine",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-11-28T13:32:51+00:00"
-    },
-    {
-      "id": "f1a4a279060d",
-      "title": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
-      "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-11-28T13:24:24+00:00"
-    },
-    {
-      "id": "a7b52342a8fb",
-      "title": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
-      "url": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-11-28T13:12:56+00:00"
-    },
-    {
-      "id": "9aef84130299",
-      "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
-      "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-11-28T12:56:53+00:00"
     },
     {
       "id": "8e5e9af2cbc0",
@@ -263,24 +290,6 @@
       "sourceId": "dw",
       "domain": "dw.com",
       "publishedAt": "2026-11-28T12:52:00+00:00"
-    },
-    {
-      "id": "5a091caf52ab",
-      "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
-      "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-11-28T12:36:19+00:00"
-    },
-    {
-      "id": "5e7a849e4350",
-      "title": "Tarantulas, scorpions and more found in luggage at Peru airport",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/tarantulas-scorpions-and-more-found-in-luggage-at-peru-airport?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-11-28T12:21:52+00:00"
     },
     {
       "id": "ffcb617306f5",
@@ -308,15 +317,6 @@
       "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-11-28T12:07:08+00:00"
-    },
-    {
-      "id": "8d0e50582e04",
-      "title": "Manchester United 0-4 Brentford: Premier League – as it happened",
-      "url": "https://www.aljazeera.com/sports/liveblog/2026/11/28/manchester-united-vs-brentford-live-premier-league?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-11-28T12:06:46+00:00"
     },
     {
       "id": "12ead7c29904",
@@ -821,24 +821,6 @@
       "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-11-26T04:10:58+00:00"
-    },
-    {
-      "id": "21a6f8d0051d",
-      "title": "Guitar wars - the transatlantic battle over the Stratocaster",
-      "url": "https://www.bbc.co.uk/news/articles/cqd01l9x8k48o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-11-26T00:01:37+00:00"
-    },
-    {
-      "id": "0f4a0d814dee",
-      "title": "US stocks fall further as fears over AI intensify",
-      "url": "https://www.bbc.co.uk/news/articles/cq0md8g14zryo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-11-25T21:43:18+00:00"
     }
   ],
   "topics": [
@@ -924,17 +906,15 @@
           ]
         }
       ],
-      "score": 41,
+      "score": 26,
       "evidenceIds": [
-        "a41785405e82",
-        "999de1536550",
-        "f1a4a279060d",
-        "a7b52342a8fb",
-        "9aef84130299"
+        "ccebd05c2d58",
+        "58dceb0874eb",
+        "a41785405e82"
       ],
-      "articleCount": 5,
+      "articleCount": 3,
       "sourceCount": 2,
-      "stressHeadlines": 2,
+      "stressHeadlines": 1,
       "coverage": "sınırlı"
     },
     {
@@ -1015,7 +995,7 @@
           ]
         }
       ],
-      "score": 7,
+      "score": 6,
       "evidenceIds": [
         "52093f454fd0",
         "6a89018ebd55"
@@ -1196,18 +1176,17 @@
           ]
         }
       ],
-      "score": 41,
+      "score": 29,
       "evidenceIds": [
+        "ccebd05c2d58",
         "805a5265d7d9",
         "0835d38c9069",
-        "999de1536550",
-        "9aef84130299",
         "ccb005aa315b",
         "1c974769ed69"
       ],
-      "articleCount": 6,
+      "articleCount": 5,
       "sourceCount": 2,
-      "stressHeadlines": 1,
+      "stressHeadlines": 0,
       "coverage": "sınırlı"
     },
     {
@@ -1308,10 +1287,6 @@
       "source": "FRED · EIA",
       "sourceUrl": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
       "points": [
-        {
-          "date": "2026-07-31",
-          "value": 96.95
-        },
         {
           "date": "2026-08-03",
           "value": 88.9
@@ -1638,7 +1613,7 @@
         }
       ],
       "status": "ok",
-      "fetchedAt": "2026-11-28T20:59:21+00:00",
+      "fetchedAt": "2026-11-29T02:11:15+00:00",
       "latest": {
         "date": "2026-11-24",
         "value": 91.8
@@ -1653,10 +1628,6 @@
       "source": "FRED · Federal Reserve",
       "sourceUrl": "https://fred.stlouisfed.org/series/DGS10",
       "points": [
-        {
-          "date": "2026-07-31",
-          "value": 4.75
-        },
         {
           "date": "2026-08-03",
           "value": 4.7
@@ -1979,7 +1950,7 @@
         }
       ],
       "status": "ok",
-      "fetchedAt": "2026-11-28T20:59:21+00:00",
+      "fetchedAt": "2026-11-29T02:11:15+00:00",
       "latest": {
         "date": "2026-11-25",
         "value": 4.85
@@ -2256,7 +2227,7 @@
         }
       ],
       "status": "ok",
-      "fetchedAt": "2026-11-28T20:59:21+00:00",
+      "fetchedAt": "2026-11-29T02:11:15+00:00",
       "latest": {
         "date": "2026-11-27",
         "value": 50.7871
@@ -2271,7 +2242,7 @@
       "name": "BBC World",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-11-28T20:59:21+00:00",
+      "checkedAt": "2026-11-29T02:11:15+00:00",
       "count": 26
     },
     {
@@ -2279,15 +2250,15 @@
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-11-28T20:59:21+00:00",
-      "count": 29
+      "checkedAt": "2026-11-29T02:11:15+00:00",
+      "count": 27
     },
     {
       "id": "dw",
       "name": "DW",
       "url": "https://rss.dw.com/rdf/rss-en-world",
       "status": "ok",
-      "checkedAt": "2026-11-28T20:59:21+00:00",
+      "checkedAt": "2026-11-29T02:11:15+00:00",
       "count": 11
     },
     {
@@ -2295,7 +2266,7 @@
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "status": "ok",
-      "checkedAt": "2026-11-28T20:59:21+00:00",
+      "checkedAt": "2026-11-29T02:11:15+00:00",
       "count": 25
     },
     {
@@ -2303,35 +2274,19 @@
       "name": "ECB",
       "url": "https://www.ecb.europa.eu/rss/press.html",
       "status": "ok",
-      "checkedAt": "2026-11-28T20:59:21+00:00",
+      "checkedAt": "2026-11-29T02:11:15+00:00",
       "count": 4
     }
   ],
   "analysis": {
-    "summary": "Arz kesilirse ithalat maliyeti artabilir; navlun kesintisi akaryakıt fiyatlarını yükseltir.",
-    "notes": [
-      {
-        "topic": "energy",
-        "text": "Arz kesilirse ithalat maliyeti artabilir; navlun kesintisi akaryakıt fiyatlarını yükseltir.",
-        "evidenceIds": [
-          "a41785405e82",
-          "999de1536550",
-          "f1a4a279060d",
-          "a7b52342a8fb",
-          "9aef84130299"
-        ]
-      }
-    ],
-    "status": "ok",
-    "provider": "OpenRouter Free",
-    "model": "nvidia/nemotron-3.5-lightning:free",
-    "generatedAt": "2026-11-28T20:59:21+00:00",
-    "fingerprint": "7a0bd2de1f061e3693e1afc177883fbb3a3f0bea825627657cf317c9519d8515",
-    "requestedModel": "nvidia/nemotron-3.5-lightning:free",
-    "usage": {
-      "totalTokens": 3243,
-      "cost": 0
-    }
+    "status": "unavailable",
+    "provider": null,
+    "model": null,
+    "summary": "",
+    "notes": [],
+    "generatedAt": "2026-11-29T02:11:15+00:00",
+    "fingerprint": "aa5336d9f1ac339c09694530c47da3ec140d79c69a91cdf6c7312b33eb4bd19e",
+    "reason": "Ücretsiz AI servisi HTTP 400 döndürdü; kural modeli kullanılıyor."
   },
   "history": [
     {
@@ -2597,6 +2552,17 @@
         "climate": 0
       },
       "articleCount": 93
+    },
+    {
+      "date": "2026-11-29",
+      "scores": {
+        "energy": 26,
+        "rates": 6,
+        "trade": 6,
+        "security": 29,
+        "climate": 0
+      },
+      "articleCount": 91
     }
   ],
   "editorial": {
@@ -2645,11 +2611,9 @@
       "Diplomatik gerilimi azaltan veya artıran somut adımlar."
     ],
     "evidenceIds": [
-      "a41785405e82",
-      "999de1536550",
-      "f1a4a279060d",
-      "a7b52342a8fb",
-      "9aef84130299"
+      "ccebd05c2d58",
+      "58dceb0874eb",
+      "a41785405e82"
     ],
     "events": [],
     "origin": "rules"
