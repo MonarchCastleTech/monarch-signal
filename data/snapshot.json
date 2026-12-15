@@ -1,25 +1,565 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T17:34:09+00:00",
+  "generatedAt": "2026-12-15T14:02:15+00:00",
   "windowHours": 72,
   "articles": [
     {
-      "id": "ca2682b21cf6",
-      "title": "Japanese choose 'storm' as nation's word of the year",
-      "url": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
+      "id": "01a02b89d305",
+      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+      "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-14T17:17:00+00:00"
+      "publishedAt": "2026-12-15T13:58:14+00:00"
     },
     {
-      "id": "15b1efcfe3ff",
-      "title": "India says sailors missing after attack on UAE boat near Oman",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman?traffic_source=rss",
+      "id": "ef3f501a000e",
+      "title": "Will tougher EU trade rules change Southeast Asia?",
+      "url": "https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-world-4025-rdf",
+      "source": "DW",
+      "sourceId": "dw",
+      "domain": "dw.com",
+      "publishedAt": "2026-12-15T13:52:00+00:00"
+    },
+    {
+      "id": "ff7c67229b9f",
+      "title": "India opens rare-earth magnet facility: Why that matters",
+      "url": "https://www.aljazeera.com/news/2026/12/15/india-opens-rare-earth-magnet-facility-why-that-matters?traffic_source=rss",
       "source": "Al Jazeera",
       "sourceId": "aljazeera",
       "domain": "aljazeera.com",
-      "publishedAt": "2026-12-14T16:42:25+00:00"
+      "publishedAt": "2026-12-15T13:46:22+00:00"
+    },
+    {
+      "id": "6f2aa31dbe58",
+      "title": "OPEC says it is working to guarantee stability for oil producers and buyers",
+      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-15T13:35:13+00:00"
+    },
+    {
+      "id": "af005c5d6490",
+      "title": "UK electric vehicle sales target to be cut by government",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T13:31:51+00:00"
+    },
+    {
+      "id": "e1c830b9077b",
+      "title": "India-EU trade deal: The real test begins for Indian firms",
+      "url": "https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-world-4025-rdf",
+      "source": "DW",
+      "sourceId": "dw",
+      "domain": "dw.com",
+      "publishedAt": "2026-12-15T13:22:00+00:00"
+    },
+    {
+      "id": "47d59e7b5e8e",
+      "title": "Russia and Ukraine to swap 3,000 prisoners in largest exchange of war",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T13:18:32+00:00"
+    },
+    {
+      "id": "bfe9ce464e0a",
+      "title": "International Criminal Court receives EU's Sakharov Prize",
+      "url": "https://www.dw.com/en/international-criminal-court-receives-eu-s-sakharov-prize/a-80229812?maca=en-rss-en-world-4025-rdf",
+      "source": "DW",
+      "sourceId": "dw",
+      "domain": "dw.com",
+      "publishedAt": "2026-12-15T13:14:00+00:00"
+    },
+    {
+      "id": "3c1774680d4b",
+      "title": "Women’s World Cup ticket sales cross one-million mark in second window",
+      "url": "https://www.aljazeera.com/sports/2026/12/15/womens-world-cup-ticket-sales-cross-one-million-mark-in-second-window?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-15T13:08:28+00:00"
+    },
+    {
+      "id": "9608720a2153",
+      "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T13:07:23+00:00"
+    },
+    {
+      "id": "c136c13dc5c3",
+      "title": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
+      "url": "https://www.aljazeera.com/news/2026/12/15/who-is-zineb-bentahila-moroccos-first-ambassador-to-israel?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-15T12:18:24+00:00"
+    },
+    {
+      "id": "f94dbe83fc38",
+      "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T12:17:43+00:00"
+    },
+    {
+      "id": "46e1132c160d",
+      "title": "Tunisia court upholds life sentence for Rached Ghannouchi",
+      "url": "https://www.aljazeera.com/news/2026/12/15/tunisias-court-upholds-life-sentence-for-rached-ghannouchi?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-15T12:14:54+00:00"
+    },
+    {
+      "id": "df98f028c092",
+      "title": "Car finance compensation scheme axed - how does it affect you?",
+      "url": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T12:12:32+00:00"
+    },
+    {
+      "id": "f25274d0b52c",
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T12:06:41+00:00"
+    },
+    {
+      "id": "3ec18be15ea5",
+      "title": "Photographer tells stories of children’s realities in Gaza",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/photographer-tells-stories-of-childrens-realities-in-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-15T11:58:16+00:00"
+    },
+    {
+      "id": "8b315ee8fc8b",
+      "title": "Is the EU able to survive Europe’s rising far-right tide?",
+      "url": "https://www.aljazeera.com/features/2026/12/15/is-the-eu-able-to-survive-europes-rising-far-right-tide?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-15T11:57:48+00:00"
+    },
+    {
+      "id": "3a71e7af3fc9",
+      "title": "‘Containment dressed up as deal-making’: Trump, Xi set for 4th meet of 2026",
+      "url": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-15T11:48:47+00:00"
+    },
+    {
+      "id": "edfccf9ef350",
+      "title": "Who is Israel’s new deputy foreign minister, Devorah Sharifian Bachar?",
+      "url": "https://www.aljazeera.com/news/2026/12/15/who-is-israels-new-deputy-foreign-minister-devorah-sharifian-bachar?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-15T11:38:48+00:00"
+    },
+    {
+      "id": "6b788368ace8",
+      "title": "Aden: Between the Houthi threat and political disputes",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/15/aden-between-the-houthi-threat-and-political-disputes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-15T11:36:36+00:00"
+    },
+    {
+      "id": "8366c1901b4d",
+      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T11:32:52+00:00"
+    },
+    {
+      "id": "0f0c583864a6",
+      "title": "Top court asks for Air India crash report to be submitted confidentially",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T11:29:12+00:00"
+    },
+    {
+      "id": "da4dd96c3750",
+      "title": "Trump hosts G20 summit with a few leaders ‘he doesn’t like’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-hosts-g20-summit-with-a-few-leaders-he-doesnt?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-15T11:23:59+00:00"
+    },
+    {
+      "id": "3146555255a1",
+      "title": "Venezuela pardons more than 1,000 people detained over political protests",
+      "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T11:21:45+00:00"
+    },
+    {
+      "id": "0ac0e5c01837",
+      "title": "South Africa's poet laureate Wally Serote dies aged 82",
+      "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T11:19:06+00:00"
+    },
+    {
+      "id": "3b91174ee5c8",
+      "title": "India to buy $500bn of US goods under trade deal: How did they get here?",
+      "url": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-15T11:15:33+00:00"
+    },
+    {
+      "id": "f441c7164aed",
+      "title": "Massive search operation after mine explosion in West Bengal",
+      "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T11:15:07+00:00"
+    },
+    {
+      "id": "44511476e86d",
+      "title": "US star Dionne Warwick, 86, announces retirement from performing",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T11:08:09+00:00"
+    },
+    {
+      "id": "32bc1c68d03a",
+      "title": "Netanyahu mobilises supporters against Israel’s new Eisenkot government",
+      "url": "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-15T11:02:09+00:00"
+    },
+    {
+      "id": "db7856395ba1",
+      "title": "Oklahoma town reels after police force quits following violent traffic stop",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T11:00:17+00:00"
+    },
+    {
+      "id": "d15d91ce99a0",
+      "title": "At least 50 miners trapped in an Indian coal mine 36 hours after blast",
+      "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-15T10:53:25+00:00"
+    },
+    {
+      "id": "179a136a3791",
+      "title": "Palestine Weekly: Eisenkot takes office, but few changes on the ground",
+      "url": "https://www.aljazeera.com/news/2026/12/15/palestine-weekly-eisenkot-takes-office-but-few-changes-on-the-ground?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-15T10:47:38+00:00"
+    },
+    {
+      "id": "69882fa1fc89",
+      "title": "Palestine Action barrister appeals UK contempt of court charges",
+      "url": "https://www.aljazeera.com/news/2026/12/15/palestine-action-barrister-appeals-uk-contempt-of-court-charges?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-15T10:28:24+00:00"
+    },
+    {
+      "id": "4c3144b68ee8",
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T10:24:52+00:00"
+    },
+    {
+      "id": "3fa94f83a015",
+      "title": "Imane Khelif vs Elsa Hemat – boxing fight: Start time, venue, gender row",
+      "url": "https://www.aljazeera.com/sports/2026/12/15/imane-khelif-vs-elsa-hemat-boxing-fight-start-time-venue-gender-row?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-15T10:16:19+00:00"
+    },
+    {
+      "id": "2bb72fde7ecc",
+      "title": "Photos: Rescue teams race to save trapped coal miners in West Bengal, India",
+      "url": "https://www.aljazeera.com/gallery/2026/12/15/photos-rescue-teams-race-to-save-trapped-coal-miners-in-west-bengal-india?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-15T09:46:54+00:00"
+    },
+    {
+      "id": "116f693f5af4",
+      "title": "Photos: Deadly quake in China leaves thousands homeless in freezing cold",
+      "url": "https://www.aljazeera.com/gallery/2026/12/15/photos-deadly-quake-in-china-leaves-thousands-homeless-in-freezing-cold?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-15T09:46:33+00:00"
+    },
+    {
+      "id": "da157da42b87",
+      "title": "Rebuke over absences, clashes over Ukraine: Key takeaways from Day 1 of G20",
+      "url": "https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-15T09:38:50+00:00"
+    },
+    {
+      "id": "93f0d71cf353",
+      "title": "Why isn’t the Milwaukee mosque shooting described as a terror attack?",
+      "url": "https://www.aljazeera.com/opinions/2026/12/15/why-isnt-the-milwaukee-mosque-shooting-described-as-a-terror-attack?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-15T09:19:24+00:00"
+    },
+    {
+      "id": "2082cd33b972",
+      "title": "Thousands displaced by earthquake in northwest China face extreme cold",
+      "url": "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-15T09:18:09+00:00"
+    },
+    {
+      "id": "aa7d0c4a325d",
+      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T08:47:52+00:00"
+    },
+    {
+      "id": "727b36fe83a4",
+      "title": "Pay growth fails to outstrip price rises for first time in more than three years",
+      "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T08:44:20+00:00"
+    },
+    {
+      "id": "a7a34903cc0e",
+      "title": "Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz",
+      "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-15T08:34:38+00:00"
+    },
+    {
+      "id": "5d6d032151bc",
+      "title": "Sudan’s army bombs RSF paramilitary headquarters in Nyala",
+      "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-15T08:20:16+00:00"
+    },
+    {
+      "id": "010c6c5e1f86",
+      "title": "How is embattled Hezbollah’s regional role evolving as protests hit Beirut?",
+      "url": "https://www.aljazeera.com/features/2026/12/15/how-is-embattled-hezbollahs-regional-role-evolving-as-protests-hit-beirut?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-15T08:00:12+00:00"
+    },
+    {
+      "id": "3b4612b2ccf7",
+      "title": "Hope and anguish as Indian miners remain trapped since Sunday",
+      "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T07:53:41+00:00"
+    },
+    {
+      "id": "e3779d8ecf1c",
+      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+      "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T07:53:08+00:00"
+    },
+    {
+      "id": "eeb1d2a7f8ee",
+      "title": "'Some of them I do not like': Trump on G20 leaders",
+      "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T07:42:28+00:00"
+    },
+    {
+      "id": "ab3edf02c406",
+      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+      "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T04:14:31+00:00"
+    },
+    {
+      "id": "dd9d2cbeba63",
+      "title": "US signs trade deals with Vietnam and India at G20",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T04:05:57+00:00"
+    },
+    {
+      "id": "bd94ebfe34e3",
+      "title": "First major redesign of euro banknotes revealed",
+      "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T02:21:05+00:00"
+    },
+    {
+      "id": "2a7bd4ee7b23",
+      "title": "Guterres laments deepening conflict and division in farewell to United Nations",
+      "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T02:18:29+00:00"
+    },
+    {
+      "id": "8225c3cd04e5",
+      "title": "Judge throws out classified leak case against former FBI boss James Comey",
+      "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T02:06:56+00:00"
+    },
+    {
+      "id": "00eca1eaf02f",
+      "title": "I can do Christmas dinner for under £20 with yellow sticker deals - it's a huge saving",
+      "url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T00:55:35+00:00"
+    },
+    {
+      "id": "d826c870d20e",
+      "title": "How India became the world's 'protest capital'",
+      "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T00:31:52+00:00"
+    },
+    {
+      "id": "e47c3eb3db45",
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T00:03:13+00:00"
+    },
+    {
+      "id": "0c9c746a7020",
+      "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
+      "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-14T23:08:01+00:00"
+    },
+    {
+      "id": "ac293ecab8fe",
+      "title": "Diplomacy and Trump branding collide at G20 summit",
+      "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-14T21:38:18+00:00"
+    },
+    {
+      "id": "69779d93b332",
+      "title": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
+      "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf",
+      "source": "DW",
+      "sourceId": "dw",
+      "domain": "dw.com",
+      "publishedAt": "2026-12-14T21:34:00+00:00"
+    },
+    {
+      "id": "38a10ea90c66",
+      "title": "Business Daily",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8gry?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-14T21:30:00+00:00"
+    },
+    {
+      "id": "617338277cfb",
+      "title": "Satellite images reveal scale of Serbia blast damage",
+      "url": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-14T18:07:22+00:00"
+    },
+    {
+      "id": "2aef2d7acee9",
+      "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-14T17:52:09+00:00"
     },
     {
       "id": "aca7c17a38d8",
@@ -31,51 +571,6 @@
       "publishedAt": "2026-12-14T16:40:00+00:00"
     },
     {
-      "id": "0b8c3b82fb15",
-      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-      "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-14T16:23:19+00:00"
-    },
-    {
-      "id": "abbc8622e0b9",
-      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-14T16:03:02+00:00"
-    },
-    {
-      "id": "1a327b2fe4c2",
-      "title": "Israel’s new prime minister announces October 7 investigation",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-14T16:02:31+00:00"
-    },
-    {
-      "id": "c512ae0eb667",
-      "title": "At least 13 killed in armed attack in Colombia, president says",
-      "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-14T15:59:13+00:00"
-    },
-    {
-      "id": "2aef2d7acee9",
-      "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
-      "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-14T15:57:33+00:00"
-    },
-    {
       "id": "08304fa2e8f2",
       "title": "Trade wars, real wars and the economics of the G20",
       "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
@@ -85,42 +580,6 @@
       "publishedAt": "2026-12-14T15:44:55+00:00"
     },
     {
-      "id": "d69163d0149e",
-      "title": "Several killed as five-storey building collapses in DR Congo",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/several-killed-as-five-storey-building-collapses-in-dr-congo?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-14T15:42:48+00:00"
-    },
-    {
-      "id": "60fc5d3f1a2c",
-      "title": "Russia agrees additional holiday pause in hostilities against Ukraine",
-      "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-14T15:31:27+00:00"
-    },
-    {
-      "id": "36b416a95b54",
-      "title": "Galliani elected president of crisis-hit Italian Football Federation",
-      "url": "https://www.aljazeera.com/sports/2026/12/14/galliani-elected-president-of-crisis-hit-italian-football-federation?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-14T15:18:32+00:00"
-    },
-    {
-      "id": "c94626404c21",
-      "title": "School meals in Sudan become scarce, sparking fears about children’s health",
-      "url": "https://www.aljazeera.com/features/2026/12/14/school-meals-in-sudan-become-scarce-sparking-fears-about-childrens-health?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-14T15:15:27+00:00"
-    },
-    {
       "id": "d4ced6f9d486",
       "title": "When dialogue takes courage: DW in Tanzania",
       "url": "https://www.dw.com/en/when-dialogue-takes-courage-dw-in-tanzania/a-80198269?maca=en-rss-en-world-4025-rdf",
@@ -128,15 +587,6 @@
       "sourceId": "dw",
       "domain": "dw.com",
       "publishedAt": "2026-12-14T15:12:00+00:00"
-    },
-    {
-      "id": "3b8a4affad3f",
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-14T15:03:43+00:00"
     },
     {
       "id": "18002c828e01",
@@ -157,15 +607,6 @@
       "publishedAt": "2026-12-14T14:56:59+00:00"
     },
     {
-      "id": "e22bd8e62db9",
-      "title": "France’s Greens back Mélenchon: Can they reshape the 2027 presidential race?",
-      "url": "https://www.aljazeera.com/news/2026/12/14/frances-greens-back-melenchon-can-they-reshape-the-2027-presidential-race?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-14T14:50:52+00:00"
-    },
-    {
       "id": "e5b7f3798b3f",
       "title": "What's happening with BP's sell-off in the North Sea?",
       "url": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss",
@@ -182,87 +623,6 @@
       "sourceId": "dw",
       "domain": "dw.com",
       "publishedAt": "2026-12-14T14:30:00+00:00"
-    },
-    {
-      "id": "fff4c2115c25",
-      "title": "After Milwaukee: Why censoring violent manifestos can stop copycat attacks",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/14/after-milwaukee-censoring-violent-manifestos-could-stop-copycat-attacks?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-14T14:18:48+00:00"
-    },
-    {
-      "id": "7f24b4a6f972",
-      "title": "Serbia blast is latest at a European arms factory: What’s going on?",
-      "url": "https://www.aljazeera.com/news/2026/12/14/serbia-blast-is-latest-at-a-european-arms-factory-whats-going-on?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-14T14:16:43+00:00"
-    },
-    {
-      "id": "726c0cd9a85d",
-      "title": "Jerusalem Daily: Israel’s new government to investigate October 7 attacks",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/jerusalem-daily-israels-new-government-to-investigate-october-7-attacks?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-14T14:11:49+00:00"
-    },
-    {
-      "id": "b6dc26df7766",
-      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-14T14:11:36+00:00"
-    },
-    {
-      "id": "4580af0f44ba",
-      "title": "Drone attack on Sudan’s capital Khartoum kills one",
-      "url": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-14T14:02:18+00:00"
-    },
-    {
-      "id": "344d33540701",
-      "title": "India’s latest coal tragedy: Why do its miners keep getting trapped?",
-      "url": "https://www.aljazeera.com/news/2026/12/14/indias-latest-coal-tragedy-why-do-its-miners-keep-getting-trapped?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-14T13:59:25+00:00"
-    },
-    {
-      "id": "3cae9f053dd3",
-      "title": "Hezbollah supporters block access to Lebanon’s central bank",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/hezbollah-supporters-block-access-to-lebanons-central-bank?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-14T13:56:38+00:00"
-    },
-    {
-      "id": "0c77589e5ae2",
-      "title": "LIVE: G20 summit kicks off in Florida with some missing leaders",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-14T13:49:34+00:00"
-    },
-    {
-      "id": "074598221e0e",
-      "title": "Iran’s supreme leader rejects top clerical rank amid power consolidation",
-      "url": "https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-14T13:44:44+00:00"
     },
     {
       "id": "7ec4d1a67257",
@@ -283,15 +643,6 @@
       "publishedAt": "2026-12-14T12:53:07+00:00"
     },
     {
-      "id": "984c20a16c2e",
-      "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-14T12:36:25+00:00"
-    },
-    {
       "id": "75b5d1916bc9",
       "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
       "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
@@ -299,141 +650,6 @@
       "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-14T12:31:22+00:00"
-    },
-    {
-      "id": "51d1b9962891",
-      "title": "Players attack referee at a Uganda match over a decision dispute",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/players-attack-referee-at-a-uganda-match-over-a-decision-dispute?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-14T12:23:52+00:00"
-    },
-    {
-      "id": "a445823b89a5",
-      "title": "Lebanon judge summons former PM, dozens others over Beirut port blast",
-      "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-14T11:58:35+00:00"
-    },
-    {
-      "id": "7f4e8e4e6230",
-      "title": "Hospital struck in Taiz as fighting intensifies across Yemen",
-      "url": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-14T11:48:32+00:00"
-    },
-    {
-      "id": "a881a3f054be",
-      "title": "Israeli activist takes a stand against occupation by refusing army service",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-activist-takes-a-stand-against-occupation-by-refusing-army-service?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-14T11:43:37+00:00"
-    },
-    {
-      "id": "1b324d7512b1",
-      "title": "Israeli cabinet approves state inquiry into October 7 attack failures",
-      "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-14T11:05:12+00:00"
-    },
-    {
-      "id": "e84e23111d25",
-      "title": "Six killed in military helicopter crash in Indonesia",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/six-killed-in-military-helicopter-crash-in-indonesia?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-14T11:00:20+00:00"
-    },
-    {
-      "id": "433a6fda5d69",
-      "title": "King Mohammed welcomes election of first Israeli PM with Moroccan roots",
-      "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-14T10:55:44+00:00"
-    },
-    {
-      "id": "3455f12a5b21",
-      "title": "Fred Vasseur resigns as Ferrari Formula One team principal",
-      "url": "https://www.aljazeera.com/sports/2026/12/14/fred-vasseur-resigns-as-ferrari-formula-one-team-principal?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-14T10:53:08+00:00"
-    },
-    {
-      "id": "7f956aae1923",
-      "title": "Why has Iran struck Kuwait’s airbase again?",
-      "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-14T10:38:50+00:00"
-    },
-    {
-      "id": "0796affc31a2",
-      "title": "Engineers struggle to rebuild hospitals damaged in Israel’s war on Gaza",
-      "url": "https://www.aljazeera.com/features/2026/12/14/engineers-struggle-to-rebuild-hospitals-damaged-in-israels-war-on-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-14T10:31:36+00:00"
-    },
-    {
-      "id": "7b89c7936727",
-      "title": "UK accuses Russia of cyberattack on energy sector this summer",
-      "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-14T09:54:45+00:00"
-    },
-    {
-      "id": "4e9cdb128dd4",
-      "title": "Scores killed as earthquake strikes mountainous Chinese region",
-      "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-14T09:19:52+00:00"
-    },
-    {
-      "id": "5fb508956b51",
-      "title": "Burnham says he will call out Putin if he joins G20 via video",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-14T09:15:49+00:00"
-    },
-    {
-      "id": "915e60268eb2",
-      "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-14T07:54:07+00:00"
-    },
-    {
-      "id": "218404b35009",
-      "title": "Race to find survivors as dozens feared trapped in India coal mine",
-      "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-14T06:57:45+00:00"
     },
     {
       "id": "2c8bab3dd16b",
@@ -463,15 +679,6 @@
       "publishedAt": "2026-12-14T05:25:00+00:00"
     },
     {
-      "id": "bd14460f72bc",
-      "title": "Trump to host new Israeli PM in Florida next week",
-      "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-14T05:17:58+00:00"
-    },
-    {
       "id": "8fce47d8d416",
       "title": "Anthropic boss says 'we don't know how' AI models work",
       "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
@@ -479,33 +686,6 @@
       "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-14T04:45:19+00:00"
-    },
-    {
-      "id": "5de92664eda3",
-      "title": "Bondi surf lifesavers reflect on first anniversary of shooting",
-      "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-14T01:45:17+00:00"
-    },
-    {
-      "id": "35fd4b51e769",
-      "title": "The Interview",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8kmb?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-14T00:30:00+00:00"
-    },
-    {
-      "id": "e5ac0df26e7b",
-      "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
-      "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-14T00:28:12+00:00"
     },
     {
       "id": "3a40ed79f8ba",
@@ -520,19 +700,10 @@
       "id": "767ee64ee5e3",
       "title": "Should India's bank customers be worried about their money?",
       "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-13T23:34:11+00:00"
-    },
-    {
-      "id": "f7e0c6c002ad",
-      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-13T20:59:41+00:00"
     },
     {
       "id": "b20688924970",
@@ -562,15 +733,6 @@
       "publishedAt": "2026-12-13T14:33:00+00:00"
     },
     {
-      "id": "816bf6349bcb",
-      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-13T10:38:08+00:00"
-    },
-    {
       "id": "f45d699a8c3a",
       "title": "Eastern Europe can teach Germany to adapt in times of crisis",
       "url": "https://www.dw.com/en/eastern-europe-can-teach-germany-to-adapt-in-times-of-crisis/a-80204280?maca=en-rss-en-world-4025-rdf",
@@ -587,24 +749,6 @@
       "sourceId": "dw",
       "domain": "dw.com",
       "publishedAt": "2026-12-13T07:24:00+00:00"
-    },
-    {
-      "id": "8ed7373e801f",
-      "title": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
-      "url": "https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-13T07:13:08+00:00"
-    },
-    {
-      "id": "972a53bd6e2c",
-      "title": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
-      "url": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-13T07:12:23+00:00"
     },
     {
       "id": "d97d53b86f7f",
@@ -637,8 +781,8 @@
       "id": "c71ebe6cd643",
       "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
       "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-13T00:27:57+00:00"
     },
@@ -652,15 +796,6 @@
       "publishedAt": "2026-12-13T00:03:30+00:00"
     },
     {
-      "id": "67b98d84d152",
-      "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
-      "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-13T00:02:27+00:00"
-    },
-    {
       "id": "7de51ddb277e",
       "title": "In Gaza, Morocco balances ties with Israel and aid for Palestinians",
       "url": "https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-world-4025-rdf",
@@ -668,51 +803,6 @@
       "sourceId": "dw",
       "domain": "dw.com",
       "publishedAt": "2026-12-12T20:46:00+00:00"
-    },
-    {
-      "id": "35e7b7957d2b",
-      "title": "Serbia: Is the Balkans' arms powerhouse in trouble?",
-      "url": "https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-world-4025-rdf",
-      "source": "DW",
-      "sourceId": "dw",
-      "domain": "dw.com",
-      "publishedAt": "2026-12-12T19:03:00+00:00"
-    },
-    {
-      "id": "b6d6e6d9b369",
-      "title": "Why Indian men and women migrate to different places",
-      "url": "https://www.dw.com/en/why-indian-men-and-women-migrate-to-different-places/a-80202034?maca=en-rss-en-world-4025-rdf",
-      "source": "DW",
-      "sourceId": "dw",
-      "domain": "dw.com",
-      "publishedAt": "2026-12-12T16:33:00+00:00"
-    },
-    {
-      "id": "32cf8301da73",
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-12T11:14:55+00:00"
-    },
-    {
-      "id": "98bc126a1d3a",
-      "title": "Lego owner set to take over UK theme park giant",
-      "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-12T07:25:38+00:00"
-    },
-    {
-      "id": "e1d97da86bc5",
-      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-      "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-11T21:49:15+00:00"
     }
   ],
   "topics": [
@@ -798,10 +888,10 @@
           ]
         }
       ],
-      "score": 18,
+      "score": 17,
       "evidenceIds": [
-        "074598221e0e",
-        "7f956aae1923",
+        "6f2aa31dbe58",
+        "a7a34903cc0e",
         "590b5a6fefa5"
       ],
       "articleCount": 3,
@@ -887,14 +977,13 @@
           ]
         }
       ],
-      "score": 23,
+      "score": 9,
       "evidenceIds": [
         "aca7c17a38d8",
-        "18002c828e01",
-        "3cae9f053dd3"
+        "18002c828e01"
       ],
-      "articleCount": 3,
-      "sourceCount": 2,
+      "articleCount": 2,
+      "sourceCount": 1,
       "stressHeadlines": 0,
       "coverage": "sınırlı"
     },
@@ -979,15 +1068,18 @@
           ]
         }
       ],
-      "score": 15,
+      "score": 35,
       "evidenceIds": [
-        "08304fa2e8f2",
-        "a445823b89a5"
+        "ef3f501a000e",
+        "e1c830b9077b",
+        "3b91174ee5c8",
+        "dd9d2cbeba63",
+        "08304fa2e8f2"
       ],
-      "articleCount": 2,
-      "sourceCount": 2,
+      "articleCount": 5,
+      "sourceCount": 3,
       "stressHeadlines": 0,
-      "coverage": "sınırlı"
+      "coverage": "çok kaynaklı"
     },
     {
       "id": "security",
@@ -1070,17 +1162,17 @@
           ]
         }
       ],
-      "score": 25,
+      "score": 24,
       "evidenceIds": [
-        "b6dc26df7766",
-        "e84e23111d25",
-        "0796affc31a2",
+        "47d59e7b5e8e",
+        "4c3144b68ee8",
+        "2a7bd4ee7b23",
         "d97d53b86f7f"
       ],
       "articleCount": 4,
-      "sourceCount": 3,
+      "sourceCount": 2,
       "stressHeadlines": 0,
-      "coverage": "çok kaynaklı"
+      "coverage": "sınırlı"
     },
     {
       "id": "climate",
@@ -2128,7 +2220,7 @@
         }
       ],
       "status": "ok",
-      "fetchedAt": "2026-12-14T17:34:09+00:00",
+      "fetchedAt": "2026-12-15T14:02:15+00:00",
       "latest": {
         "date": "2026-12-14",
         "value": 51.2315
@@ -2143,31 +2235,31 @@
       "name": "BBC World",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-14T17:34:09+00:00",
-      "count": 22
+      "checkedAt": "2026-12-15T14:02:15+00:00",
+      "count": 26
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-14T17:34:09+00:00",
-      "count": 24
+      "checkedAt": "2026-12-15T14:02:15+00:00",
+      "count": 30
     },
     {
       "id": "dw",
       "name": "DW",
       "url": "https://rss.dw.com/rdf/rss-en-world",
       "status": "ok",
-      "checkedAt": "2026-12-14T17:34:09+00:00",
-      "count": 11
+      "checkedAt": "2026-12-15T14:02:15+00:00",
+      "count": 13
     },
     {
       "id": "aljazeera",
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "status": "ok",
-      "checkedAt": "2026-12-14T17:34:09+00:00",
+      "checkedAt": "2026-12-15T14:02:15+00:00",
       "count": 25
     },
     {
@@ -2175,160 +2267,36 @@
       "name": "ECB",
       "url": "https://www.ecb.europa.eu/rss/press.html",
       "status": "ok",
-      "checkedAt": "2026-12-14T17:34:09+00:00",
+      "checkedAt": "2026-12-15T14:02:15+00:00",
       "count": 2
     }
   ],
   "analysis": {
-    "summary": "Orta Doğu'daki jeopolitik gerilim ve İran'ın askeri eylemleri enerji arz güvenliği riskini artırıyorsa, ithalat maliyetleri ve cari denge üzerinde yukarı yönlü baskı oluşabilir. Avrupa Merkez Bankası'nın (ECB) yeni yönetim kadroları ve banknot tasarımı kararları para politikası sürecinin devamını işaret ederse, faiz beklentileri ve likidite koşulları buna göre şekillenmeye devam edebilir. Ticaret savaşları ve G20 ekonomik gündemi küresel talep riskini yükseltirse, ihracat odaklı ekonomilerde gelir kanalları daralabilir. Nigerya ve Ukrayna'daki çatışma şiddeti bölgesel istikrarsızlığı derinleştirirse, ilgili bölgelerden enerji ve gıda arzında kesintiler fiyat dalgalanmalarını tetikleyebilir.",
+    "summary": "Enerji arz kesilirse petrol ve taşıma maliyetleri artabilir; ECB yeni euro banknotası tasarımıyla enflasyon hedefi sabitlenebilir.",
     "notes": [
       {
         "topic": "energy",
-        "text": "İran'ın Kuwait hava üssüne tekrar vurması ve bölgedeki askeri gerilimlerin sürmesi Hormuz Boğazı'ndan geçen enerji arzını tehdit ederse, petrol ve doğalgaz fiyatlarında risk primi artabilir.",
+        "text": "Enerji arz kesilirse petrol ve taşıma maliyetlerinde artış baskını ortaya çıkabilir.",
         "evidenceIds": [
-          "074598221e0e",
-          "7f956aae1923",
-          "590b5a6fefa5"
+          "6f2aa31dbe58"
         ]
       },
       {
         "topic": "rates",
-        "text": "ECB'nin yeni başkan ataması ve Yürütme Kurulu üyeleri kararı para politikası çerçevesinin sürdürüleceğini gösterirse, piyasa faiz indirim bekentilerini mevcut enflasyon verilerine göre yeniden dengeler.",
+        "text": "ECB yeni euro banknotası tasarımıyla enflasyon hedefi sabitlenebilir.",
         "evidenceIds": [
-          "aca7c17a38d8",
-          "18002c828e01",
-          "3cae9f053dd3"
-        ]
-      },
-      {
-        "topic": "trade",
-        "text": "G20 gündemindeki ticaret savaşları ve korumacılık eğilimleri küresel ticaret hacmini sıkıştırmaya devam ederse, ithal girdi maliyetleri ve tedarik zinciri riskleri yükselerek üretici fiyatlarına yansayabilir.",
-        "evidenceIds": [
-          "08304fa2e8f2",
-          "a445823b89a5"
-        ]
-      },
-      {
-        "topic": "security",
-        "text": "Nigerya'daki çatışma ölüm sayısının Ukrayna'dan sonra ikinci sıraya gelmesi ve Lübnan'da iç güvenlik gerilimleri bölge istikrarını sarsmaya devam ederse, ilgili ülkelerden enerji ve gıda arzında kesintiler küresel fiyatları etkileyebilir.",
-        "evidenceIds": [
-          "b6dc26df7766",
-          "e84e23111d25",
-          "0796affc31a2",
-          "d97d53b86f7f"
+          "aca7c17a38d8"
         ]
       }
     ],
-    "editorial": {
-      "leadTopic": "energy",
-      "headline": "Orta Doğu gerilimi enerji arz riskini tazeledi, ECB yönetim kadroları para politikası yol haritasını netleştirdi",
-      "summary": "İran'ın Kuwait'taki askeri varlığa yönelik tekrar saldırısı ve bölgedeki güç dengelerindeki belirsizlik, Hormuz Boğazı üzerinden enerji arz güvenliğini yeniden gündeme getirdi. ECB'nin yeni başkan ve Yürütme Kurulu atamaları ile yeni avro banknot tasarımı seçimi, para politikası sürecinin kurumsal sürekliliğini sinyal veriyor.",
-      "intro": "Enerji & jeopolitik gündeminde kısa, orta ve uzun vadeli beklentilerimiz.",
-      "timeline": [
-        {
-          "id": "near",
-          "label": "KISA VADE",
-          "range": "İlk 2 hafta",
-          "title": "Kısa vadede enerji fiyatları ve risk primi",
-          "text": "İlk iki haftada Hormuz Boğazı'ndan geçiş güvenliği ile ilgili herhangi bir kesinti veya tehdit teyit edilirse, brent petrol fiyatlarında yukarı yönlü baskı ve Avrupa doğalgaz hub'larında volatilite artışı bekleniyor. ECB yönetim kurulu toplantısı öncesinde piyasa fiyatlamaları mevcut faiz indirim bekentilerini test edebilir.",
-          "tags": [
-            "Enerji maliyeti",
-            "Enflasyon baskısı"
-          ]
-        },
-        {
-          "id": "medium",
-          "label": "ORTA VADE",
-          "range": "2 hafta – 3 ay",
-          "title": "Orta vadede enflasyon ve cari denge etkisi",
-          "text": "İki hafta ile üç ay arasında enerji fiyatlarındaki risk primi kalıcılaşırsa, ithal enerji maliyetleri üzerinden üretici fiyat enflasyonu tüketici fiyatlarına sıçrayabilir. Bu seyir, merkezi bankalarının gevşeme zamanlamasını erteleyebilir ve cari açık finansman maliyetlerini artırabilir.",
-          "tags": [
-            "Enflasyon baskısı",
-            "Tedarik baskısı"
-          ]
-        },
-        {
-          "id": "long",
-          "label": "UZUN VADE",
-          "range": "3 – 12 ay",
-          "title": "Uzun vadede tedarik güvenliği ve yapısal uyum",
-          "text": "Üç ile on iki ay perspektifinde jeopolitik kırılmalar enerji tedarik rotalarının kalıcı olarak değişimini zorlayabilir. Yenilenebilir yatırımlar, LNG altyapısı ve bölgesel entegrasyon projeleri stratejik öncelik kazanırken, yapısal enflasyon riski faiz politikalarının daha sıkı kalmasını gerektirebilir.",
-          "tags": [
-            "Tedarik baskısı",
-            "Finansman baskısı"
-          ]
-        }
-      ],
-      "watch": [
-        "Hormuz Boğazı veya Suveyş Kanalı'nda teyit edilmiş gemi durdurma/arama olayı",
-        "ECB'nin Ocak toplantısında faiz kararı ve geleceğe yönelik rehberlik dili",
-        "ABD Çin ticaret gündeminde yeni tarife paketleri veya ihracat kontrol kararları"
-      ],
-      "evidenceIds": [
-        "074598221e0e",
-        "7f956aae1923",
-        "590b5a6fefa5"
-      ],
-      "events": [
-        {
-          "evidenceId": "074598221e0e",
-          "headline": "İran Lideri, dini rütbe reddederek güç konsolidasyonu sinyali verdi"
-        },
-        {
-          "evidenceId": "7f956aae1923",
-          "headline": "İran'ın Kuwait hava üssüne tekrar vurmasının nedenleri sorgulandı"
-        },
-        {
-          "evidenceId": "590b5a6fefa5",
-          "headline": "Avrupa'da faaliyet gösteren HAYI terör grubunun İran bağlantısı öne sürüldü"
-        },
-        {
-          "evidenceId": "aca7c17a38d8",
-          "headline": "ECB yeni avro banknotları için tasarım seçti"
-        },
-        {
-          "evidenceId": "18002c828e01",
-          "headline": "ECB gelecek başkan ve iki Yürütme Kurulu üyesi ataması için görüşleri onayladı"
-        },
-        {
-          "evidenceId": "08304fa2e8f2",
-          "headline": "Ticaret savaşları, gerçek savaşlar ve G20 ekonomisi ilişkisi analiz edildi"
-        },
-        {
-          "evidenceId": "b6dc26df7766",
-          "headline": "Nigerya, Ukrayna'dan sonra dünyanın ikinci en ölümlü çatışma ülkesi olarak raporlandı"
-        },
-        {
-          "evidenceId": "3cae9f053dd3",
-          "headline": "Hizbullah destekçileri Lübnan Merkez Bankası'na erişimi engelledi"
-        },
-        {
-          "evidenceId": "a445823b89a5",
-          "headline": "Lübnan hakimliği Beirut liman patlaması için eski Başbakan ve diğerlerini çağırdı"
-        },
-        {
-          "evidenceId": "e84e23111d25",
-          "headline": "Endonezya'da askeri helikopter düşüşünde altı kişi öldü"
-        },
-        {
-          "evidenceId": "0796affc31a2",
-          "headline": "Mühendisler Gazze'de İsrail savaşında hasar gören hastaneleri onarmakta zorlanıyor"
-        },
-        {
-          "evidenceId": "d97d53b86f7f",
-          "headline": "Rusya savaşı sürerken Ukrayna çelik kentinde durum kritik"
-        }
-      ],
-      "origin": "free-ai"
-    },
     "status": "ok",
     "provider": "OpenRouter Free",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "generatedAt": "2026-12-14T17:34:09+00:00",
-    "fingerprint": "5b3f135d8a798be1205fe4b1922476514a96c53b69aa0bc5050d8eef3d4476c1",
+    "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "generatedAt": "2026-12-15T14:02:15+00:00",
+    "fingerprint": "f64e41504b03e2a3ca38c522550c68b740f2f52a57fb2b7d51060c2953df6a82",
     "requestedModel": "nvidia/nemotron-3.5-lightning:free",
     "usage": {
-      "totalTokens": 4287,
+      "totalTokens": 3111,
       "cost": 0
     }
   },
@@ -2772,20 +2740,31 @@
         "climate": 0
       },
       "articleCount": 79
+    },
+    {
+      "date": "2026-12-15",
+      "scores": {
+        "energy": 17,
+        "rates": 9,
+        "trade": 35,
+        "security": 24,
+        "climate": 0
+      },
+      "articleCount": 89
     }
   ],
   "editorial": {
     "leadTopic": "energy",
-    "headline": "Orta Doğu gerilimi enerji arz riskini tazeledi, ECB yönetim kadroları para politikası yol haritasını netleştirdi",
-    "summary": "İran'ın Kuwait'taki askeri varlığa yönelik tekrar saldırısı ve bölgedeki güç dengelerindeki belirsizlik, Hormuz Boğazı üzerinden enerji arz güvenliğini yeniden gündeme getirdi. ECB'nin yeni başkan ve Yürütme Kurulu atamaları ile yeni avro banknot tasarımı seçimi, para politikası sürecinin kurumsal sürekliliğini sinyal veriyor.",
+    "headline": "Enerji gündemi, maliyet beklentilerini öne çıkarıyor.",
+    "summary": "Arz veya deniz geçişi kesintisi, enerji fiyatları ve taşımacılık maliyetleri üzerinden ekonomiye yayılabilir. Enerji ithalat maliyeti ve cari açık üzerinde baskı oluşabilir; akaryakıt ve üretim maliyetleri etkilenebilir.",
     "intro": "Enerji & jeopolitik gündeminde kısa, orta ve uzun vadeli beklentilerimiz.",
     "timeline": [
       {
         "id": "near",
         "label": "KISA VADE",
         "range": "İlk 2 hafta",
-        "title": "Kısa vadede enerji fiyatları ve risk primi",
-        "text": "İlk iki haftada Hormuz Boğazı'ndan geçiş güvenliği ile ilgili herhangi bir kesinti veya tehdit teyit edilirse, brent petrol fiyatlarında yukarı yönlü baskı ve Avrupa doğalgaz hub'larında volatilite artışı bekleniyor. ECB yönetim kurulu toplantısı öncesinde piyasa fiyatlamaları mevcut faiz indirim bekentilerini test edebilir.",
+        "title": "İlk baskı enerji ve taşımacılıkta",
+        "text": "Gerilim sürerse petrol ve navlun maliyetlerinde yukarı yönlü baskı bekliyoruz. Türkiye’de ilk yansıma akaryakıt, taşımacılık ve ithal girdi fiyatlarında görülebilir.",
         "tags": [
           "Enerji maliyeti",
           "Enflasyon baskısı"
@@ -2795,8 +2774,8 @@
         "id": "medium",
         "label": "ORTA VADE",
         "range": "2 hafta – 3 ay",
-        "title": "Orta vadede enflasyon ve cari denge etkisi",
-        "text": "İki hafta ile üç ay arasında enerji fiyatlarındaki risk primi kalıcılaşırsa, ithal enerji maliyetleri üzerinden üretici fiyat enflasyonu tüketici fiyatlarına sıçrayabilir. Bu seyir, merkezi bankalarının gevşeme zamanlamasını erteleyebilir ve cari açık finansman maliyetlerini artırabilir.",
+        "title": "Maliyetler enflasyona yayılabilir",
+        "text": "Enerji fiyatları yüksek kalırsa maliyet baskısının üretici fiyatlarına ve cari dengeye taşınmasını bekliyoruz. Bu durum faiz indirimleri için alanı daraltabilir.",
         "tags": [
           "Enflasyon baskısı",
           "Tedarik baskısı"
@@ -2806,8 +2785,8 @@
         "id": "long",
         "label": "UZUN VADE",
         "range": "3 – 12 ay",
-        "title": "Uzun vadede tedarik güvenliği ve yapısal uyum",
-        "text": "Üç ile on iki ay perspektifinde jeopolitik kırılmalar enerji tedarik rotalarının kalıcı olarak değişimini zorlayabilir. Yenilenebilir yatırımlar, LNG altyapısı ve bölgesel entegrasyon projeleri stratejik öncelik kazanırken, yapısal enflasyon riski faiz politikalarının daha sıkı kalmasını gerektirebilir.",
+        "title": "Tedarik güvenliği öne çıkacak",
+        "text": "Uzayan belirsizlikte enerji tedarikini çeşitlendiren ve verimlilik yatırımı yapan şirketlerin avantaj kazanmasını bekliyoruz. Kalıcı normalleşme maliyet baskısını tersine çevirebilir.",
         "tags": [
           "Tedarik baskısı",
           "Finansman baskısı"
@@ -2815,66 +2794,17 @@
       }
     ],
     "watch": [
-      "Hormuz Boğazı veya Suveyş Kanalı'nda teyit edilmiş gemi durdurma/arama olayı",
-      "ECB'nin Ocak toplantısında faiz kararı ve geleceğe yönelik rehberlik dili",
-      "ABD Çin ticaret gündeminde yeni tarife paketleri veya ihracat kontrol kararları"
+      "Enerji arzında veya deniz geçişlerinde teyit edilmiş kesinti.",
+      "Petrol fiyatlarındaki hareketin kalıcı hâle gelmesi.",
+      "Diplomatik gerilimi azaltan veya artıran somut adımlar."
     ],
     "evidenceIds": [
-      "074598221e0e",
-      "7f956aae1923",
+      "6f2aa31dbe58",
+      "a7a34903cc0e",
       "590b5a6fefa5"
     ],
-    "events": [
-      {
-        "evidenceId": "074598221e0e",
-        "headline": "İran Lideri, dini rütbe reddederek güç konsolidasyonu sinyali verdi"
-      },
-      {
-        "evidenceId": "7f956aae1923",
-        "headline": "İran'ın Kuwait hava üssüne tekrar vurmasının nedenleri sorgulandı"
-      },
-      {
-        "evidenceId": "590b5a6fefa5",
-        "headline": "Avrupa'da faaliyet gösteren HAYI terör grubunun İran bağlantısı öne sürüldü"
-      },
-      {
-        "evidenceId": "aca7c17a38d8",
-        "headline": "ECB yeni avro banknotları için tasarım seçti"
-      },
-      {
-        "evidenceId": "18002c828e01",
-        "headline": "ECB gelecek başkan ve iki Yürütme Kurulu üyesi ataması için görüşleri onayladı"
-      },
-      {
-        "evidenceId": "08304fa2e8f2",
-        "headline": "Ticaret savaşları, gerçek savaşlar ve G20 ekonomisi ilişkisi analiz edildi"
-      },
-      {
-        "evidenceId": "b6dc26df7766",
-        "headline": "Nigerya, Ukrayna'dan sonra dünyanın ikinci en ölümlü çatışma ülkesi olarak raporlandı"
-      },
-      {
-        "evidenceId": "3cae9f053dd3",
-        "headline": "Hizbullah destekçileri Lübnan Merkez Bankası'na erişimi engelledi"
-      },
-      {
-        "evidenceId": "a445823b89a5",
-        "headline": "Lübnan hakimliği Beirut liman patlaması için eski Başbakan ve diğerlerini çağırdı"
-      },
-      {
-        "evidenceId": "e84e23111d25",
-        "headline": "Endonezya'da askeri helikopter düşüşünde altı kişi öldü"
-      },
-      {
-        "evidenceId": "0796affc31a2",
-        "headline": "Mühendisler Gazze'de İsrail savaşında hasar gören hastaneleri onarmakta zorlanıyor"
-      },
-      {
-        "evidenceId": "d97d53b86f7f",
-        "headline": "Rusya savaşı sürerken Ukrayna çelik kentinde durum kritik"
-      }
-    ],
-    "origin": "free-ai"
+    "events": [],
+    "origin": "rules"
   },
   "methodologyVersion": "1.0",
   "forecastStatus": "uncalibrated-scenarios",
