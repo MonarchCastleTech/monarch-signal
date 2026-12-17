@@ -1,16 +1,205 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T19:04:40+00:00",
+  "generatedAt": "2026-12-17T22:51:14+00:00",
   "windowHours": 72,
   "articles": [
     {
-      "id": "c66ae2ed7c0a",
-      "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
-      "url": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss",
+      "id": "9374cdb7d994",
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-17T18:36:14+00:00"
+      "publishedAt": "2026-12-17T22:21:37+00:00"
+    },
+    {
+      "id": "09a469ee09f0",
+      "title": "Trump blasts Congress for overriding his Epstein files bill",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-17T22:16:29+00:00"
+    },
+    {
+      "id": "fbdf8e6d5f37",
+      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-17T22:13:02+00:00"
+    },
+    {
+      "id": "f73b17cd1c1a",
+      "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+      "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-17T21:46:18+00:00"
+    },
+    {
+      "id": "f1201b9bb3b6",
+      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-17T21:20:29+00:00"
+    },
+    {
+      "id": "d263dc1ecf3a",
+      "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
+      "url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-17T21:18:33+00:00"
+    },
+    {
+      "id": "6737172e455a",
+      "title": "At least 13 killed by mudslide in Peruvian Andes",
+      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-17T20:51:07+00:00"
+    },
+    {
+      "id": "09360aeb806b",
+      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-17T20:47:12+00:00"
+    },
+    {
+      "id": "97684a354c93",
+      "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
+      "url": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-17T20:44:18+00:00"
+    },
+    {
+      "id": "cbfe91ecbf91",
+      "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+      "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-17T20:39:15+00:00"
+    },
+    {
+      "id": "ae1e59a1f70f",
+      "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+      "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-17T20:27:04+00:00"
+    },
+    {
+      "id": "0390df846272",
+      "title": "India and the EU sign landmark free trade agreement",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-17T20:26:51+00:00"
+    },
+    {
+      "id": "38609336a3eb",
+      "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
+      "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-17T20:26:51+00:00"
+    },
+    {
+      "id": "5cdb27b8fcd9",
+      "title": "Dune 3: Why Hollywood embraces Islamic culture but erases its roots",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_with-music-dnrexp-261216-is_dune_orientalist-171226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-17T20:22:32+00:00"
+    },
+    {
+      "id": "8967740d5c36",
+      "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
+      "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-17T20:21:47+00:00"
+    },
+    {
+      "id": "84f9050da351",
+      "title": "Iranian FM visits western Africa to build trade and security relations",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-17T20:20:31+00:00"
+    },
+    {
+      "id": "241f142ddc0a",
+      "title": "‘Small and fat’: Ronaldo accused of body shaming stadium steward",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-cristiano-ronaldo-bullying-remark-steward-controversy?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-17T20:11:10+00:00"
+    },
+    {
+      "id": "a8dc2ae7d4e4",
+      "title": "Iran attacks most tankers in single day since start of war",
+      "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-17T19:44:09+00:00"
+    },
+    {
+      "id": "6f8202dba5db",
+      "title": "UNSC deadlock: Why the United Nations has failed to appoint its next leader",
+      "url": "https://www.aljazeera.com/features/2026/12/17/unsc-deadlock-why-the-united-nations-has-failed-to-appoint-its-next-leader?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-17T19:37:13+00:00"
+    },
+    {
+      "id": "1e0f93ae9ab4",
+      "title": "Israel-Syria security deal in high demand, but details still unclear",
+      "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-world-4025-rdf",
+      "source": "DW",
+      "sourceId": "dw",
+      "domain": "dw.com",
+      "publishedAt": "2026-12-17T19:32:00+00:00"
+    },
+    {
+      "id": "7f48db3b1732",
+      "title": "Israeli settlers attempt to burn down mosque in occupied West Bank",
+      "url": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-17T19:22:09+00:00"
+    },
+    {
+      "id": "1d95cf563dd5",
+      "title": "US House votes to approve Chinese car ban, sends to Trump",
+      "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-17T19:16:08+00:00"
     },
     {
       "id": "e19e8151f8d9",
@@ -86,7 +275,7 @@
     },
     {
       "id": "9239dc4e1955",
-      "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+      "title": "ICC reveals arrest warrants for Venezuelan officials over alleged crimes",
       "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
       "source": "Al Jazeera",
       "sourceId": "aljazeera",
@@ -139,24 +328,6 @@
       "publishedAt": "2026-12-17T16:30:26+00:00"
     },
     {
-      "id": "8653e046dff6",
-      "title": "Democrats vow to override Trump’s veto of Epstein files bill",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-17T16:27:32+00:00"
-    },
-    {
-      "id": "27189fb8a99b",
-      "title": "Former Kosovo prime minister slaps lawmaker in parliament",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-17T16:16:57+00:00"
-    },
-    {
       "id": "a23da3bccc59",
       "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
       "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
@@ -175,15 +346,6 @@
       "publishedAt": "2026-12-17T15:54:00+00:00"
     },
     {
-      "id": "67206fce45f2",
-      "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-17T15:43:36+00:00"
-    },
-    {
       "id": "ab3001205665",
       "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
       "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
@@ -191,24 +353,6 @@
       "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-17T15:34:08+00:00"
-    },
-    {
-      "id": "511dc162d767",
-      "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
-      "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-17T15:30:49+00:00"
-    },
-    {
-      "id": "5aa8ec51bd25",
-      "title": "EU fines TikTok $2 billion over ‘harmful impact’ on users",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-17T14:57:21+00:00"
     },
     {
       "id": "0095dfcccbc7",
@@ -229,15 +373,6 @@
       "publishedAt": "2026-12-17T14:54:00+00:00"
     },
     {
-      "id": "4459ebc0fb94",
-      "title": "US Air Force officer first to be discharged for opposing Iran war",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-17T14:47:50+00:00"
-    },
-    {
       "id": "a7e08405e786",
       "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
       "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
@@ -245,15 +380,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-17T14:42:20+00:00"
-    },
-    {
-      "id": "7fb506288797",
-      "title": "Kataib Hezbollah fighters leave central Iraq after order",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/kataib-hezbollah-fighters-leave-central-iraq-after-order?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-17T14:31:47+00:00"
     },
     {
       "id": "539f8efc9725",
@@ -274,24 +400,6 @@
       "publishedAt": "2026-12-17T14:27:00+00:00"
     },
     {
-      "id": "aa6a95f57ca9",
-      "title": "UK’s Burnham announces plan to replace House of Lords with elected senate",
-      "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-17T14:26:48+00:00"
-    },
-    {
-      "id": "ae1227d57e87",
-      "title": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
-      "url": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-17T14:13:23+00:00"
-    },
-    {
       "id": "47f0e694c7ec",
       "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
       "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
@@ -310,17 +418,8 @@
       "publishedAt": "2026-12-17T14:03:48+00:00"
     },
     {
-      "id": "cd0dea3868b8",
-      "title": "LIVE: US Senate votes on whether to override Trump veto of Epstein bill",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-17T14:00:16+00:00"
-    },
-    {
       "id": "15e8520af5cd",
-      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
       "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
       "source": "ECB",
       "sourceId": "ecb",
@@ -355,15 +454,6 @@
       "publishedAt": "2026-12-17T13:35:42+00:00"
     },
     {
-      "id": "54ec690360bd",
-      "title": "EU announces record $2bn fine against TikTok for ‘addictive design’",
-      "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-17T13:20:28+00:00"
-    },
-    {
       "id": "1c1867769806",
       "title": "Monetary policy decisions",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
@@ -373,24 +463,6 @@
       "publishedAt": "2026-12-17T13:15:00+00:00"
     },
     {
-      "id": "1ada2f2c62d4",
-      "title": "Indigenous leader Chief Raoni laid to rest in the Amazon forest",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/indigenous-leader-chief-raoni-laid-to-rest-in-the-amazon-forest?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-17T13:07:40+00:00"
-    },
-    {
-      "id": "2cdf57b5026d",
-      "title": "A Model Predator",
-      "url": "https://www.aljazeera.com/video/fault-lines/2026/12/17/a-model-predator?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-17T13:00:00+00:00"
-    },
-    {
       "id": "6808793b02e6",
       "title": "Teacher fined for taping children's mouths in Swedish preschool class",
       "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
@@ -398,33 +470,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-17T12:55:51+00:00"
-    },
-    {
-      "id": "6d80d6af5101",
-      "title": "CAS throws out Morocco’s appeal over Senegal AFCON title decision",
-      "url": "https://www.aljazeera.com/sports/2026/12/17/cas-throws-out-moroccos-appeal-over-senegal-afcon-title-decision?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-17T12:52:44+00:00"
-    },
-    {
-      "id": "dc7c5e73a6a8",
-      "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-      "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-17T12:30:24+00:00"
-    },
-    {
-      "id": "c5c1c4c86f24",
-      "title": "‘Streets on fire’: Political violence grips Israel for another night",
-      "url": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-17T12:27:16+00:00"
     },
     {
       "id": "949f6503d6ea",
@@ -760,15 +805,6 @@
       "publishedAt": "2026-12-16T12:01:59+00:00"
     },
     {
-      "id": "eec58b9c3cef",
-      "title": "Kenya: Anthrax-infected hippo meat kills 5, infects dozens",
-      "url": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-world-4025-rdf",
-      "source": "DW",
-      "sourceId": "dw",
-      "domain": "dw.com",
-      "publishedAt": "2026-12-16T11:11:00+00:00"
-    },
-    {
       "id": "b185ebeb6a37",
       "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
       "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
@@ -785,15 +821,6 @@
       "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-16T07:44:32+00:00"
-    },
-    {
-      "id": "1171d1dbc0c5",
-      "title": "Cocaine consumption on the rise in Europe, US, Australia",
-      "url": "https://www.dw.com/en/cocaine-consumption-on-the-rise-in-europe-us-australia/a-80231650?maca=en-rss-en-world-4025-rdf",
-      "source": "DW",
-      "sourceId": "dw",
-      "domain": "dw.com",
-      "publishedAt": "2026-12-16T07:08:00+00:00"
     },
     {
       "id": "3abd349bcaf8",
@@ -933,17 +960,17 @@
           ]
         }
       ],
-      "score": 43,
+      "score": 45,
       "evidenceIds": [
-        "67206fce45f2",
+        "ae1e59a1f70f",
+        "a8dc2ae7d4e4",
         "7ee52b0537c1",
-        "4459ebc0fb94",
         "a7e08405e786",
         "e81649c79383"
       ],
       "articleCount": 5,
       "sourceCount": 3,
-      "stressHeadlines": 3,
+      "stressHeadlines": 4,
       "coverage": "çok kaynaklı"
     },
     {
@@ -1024,7 +1051,7 @@
           ]
         }
       ],
-      "score": 27,
+      "score": 24,
       "evidenceIds": [
         "7ee52b0537c1",
         "15e8520af5cd",
@@ -1117,15 +1144,17 @@
           ]
         }
       ],
-      "score": 10,
+      "score": 24,
       "evidenceIds": [
+        "0390df846272",
+        "84f9050da351",
         "8dce79769759",
         "f7ea5e81e485"
       ],
-      "articleCount": 2,
-      "sourceCount": 2,
+      "articleCount": 4,
+      "sourceCount": 3,
       "stressHeadlines": 0,
-      "coverage": "sınırlı"
+      "coverage": "çok kaynaklı"
     },
     {
       "id": "security",
@@ -1208,17 +1237,18 @@
           ]
         }
       ],
-      "score": 44,
+      "score": 48,
       "evidenceIds": [
+        "ae1e59a1f70f",
+        "a8dc2ae7d4e4",
         "7ee52b0537c1",
-        "4459ebc0fb94",
         "7f503765cf24",
         "bf69e5d21f91",
         "9683f79f233e",
         "995e1419f4f6",
         "e81649c79383"
       ],
-      "articleCount": 7,
+      "articleCount": 8,
       "sourceCount": 3,
       "stressHeadlines": 1,
       "coverage": "çok kaynaklı"
@@ -1305,7 +1335,7 @@
           ]
         }
       ],
-      "score": 12,
+      "score": 11,
       "evidenceIds": [
         "562c9925c831"
       ],
@@ -2271,7 +2301,7 @@
         }
       ],
       "status": "ok",
-      "fetchedAt": "2026-12-17T19:04:40+00:00",
+      "fetchedAt": "2026-12-17T22:51:14+00:00",
       "latest": {
         "date": "2026-12-17",
         "value": 51.3073
@@ -2286,31 +2316,31 @@
       "name": "BBC World",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-17T19:04:40+00:00",
-      "count": 26
+      "checkedAt": "2026-12-17T22:51:14+00:00",
+      "count": 29
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-17T19:04:40+00:00",
-      "count": 33
+      "checkedAt": "2026-12-17T22:51:14+00:00",
+      "count": 35
     },
     {
       "id": "dw",
       "name": "DW",
       "url": "https://rss.dw.com/rdf/rss-en-world",
       "status": "ok",
-      "checkedAt": "2026-12-17T19:04:40+00:00",
-      "count": 12
+      "checkedAt": "2026-12-17T22:51:14+00:00",
+      "count": 11
     },
     {
       "id": "aljazeera",
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "status": "ok",
-      "checkedAt": "2026-12-17T19:04:40+00:00",
+      "checkedAt": "2026-12-17T22:51:14+00:00",
       "count": 25
     },
     {
@@ -2318,56 +2348,52 @@
       "name": "ECB",
       "url": "https://www.ecb.europa.eu/rss/press.html",
       "status": "ok",
-      "checkedAt": "2026-12-17T19:04:40+00:00",
+      "checkedAt": "2026-12-17T22:51:14+00:00",
       "count": 2
     }
   ],
   "analysis": {
-    "summary": "Enerji arzında kesinti yaşanırsa ithalat maliyeti artabilir. Deniz geçişi engellenirse akaryakıt ve üretim maliyetleri etkilenebilir.",
+    "summary": "Orta Doğu'daki askeri gerilim ve tanker saldırıları petrol arzını ve deniz taşımacılığını tehdit ederse enerji ithalat maliyetleri ve cari açık üzerinde yukarı yönlü baskı oluşabilir. ECB'nin enerji kaynaklı enflasyon gerekçesiyle faiz artırımı, küresel finansman maliyetlerini ve yeni yatırım kararı alan şirketlerin kredi erişimini zorlaştırabilir. Eğer arz kesintisi kalıcılaşırsa üretim maliyetleri ve tüketici fiyatları üzerinden ikinci tur etki riski artar.",
     "notes": [
       {
         "topic": "energy",
-        "text": "Enerji arzında kesinti yaşanırsa ithalat maliyeti artabilir. Deniz geçişi engellenirse akaryakıt ve üretim maliyetleri etkilenebilir.",
+        "text": "Hormuz Boğazı ve çevre sularında tanker saldırılarının yoğunlaşması, petrol arz güvencesini zayıflatır ve fiyatlarda risk primi yaratabilir; bu durum Türkiye gibi ithalci ekonomilerde cari dengesizliği büyütebilir.",
         "evidenceIds": [
-          "67206fce45f2",
-          "7ee52b0537c1",
-          "4459ebc0fb94",
-          "a7e08405e786",
-          "e81649c79383"
+          "ae1e59a1f70f",
+          "a8dc2ae7d4e4",
+          "a7e08405e786"
         ]
       },
       {
         "topic": "rates",
-        "text": "Enerji fiyatları yüksek kalırsa enflasyon baskısı artabilir. Bu durum faiz indirimleri için alanı daraltabilir.",
+        "text": "ECB'nin İran savaşı kaynaklı enerji enflasyonu gerekçesiyle faizleri yeniden yükseltmesi, Avrupa bankacılık sistemine maliyet yansıması yoluyla kredi şartlarını sıkıştırabilir ve global likidite koşullarını gerletebilir.",
         "evidenceIds": [
           "7ee52b0537c1",
           "15e8520af5cd",
-          "1c1867769806",
-          "b185ebeb6a37"
+          "1c1867769806"
         ]
       },
       {
         "topic": "trade",
-        "text": "Tedarik zincirinde bozulma yaşanırsa ithalat maliyeti artabilir. Yeni ticaret anlaşmaları imzalanırsa ithalat koşulları değişebilir.",
+        "text": "Hindistan-AB serbest ticaret anlaşması ve Hindistan-ABD ticaret görüşmeleri, Orta Doğu kararsızlığına karşı alternatif tedarik koridorları oluşturma potansiyeli taşır; ancak lojistik maliyetler yüksek kalırsa kazançlar erteleme riski altındadır.",
         "evidenceIds": [
+          "0390df846272",
           "8dce79769759",
           "f7ea5e81e485"
         ]
       },
       {
         "topic": "security",
-        "text": "Çatışma yoğunlaşırsa enerji tedariki kesintiye uğrayabilir. Güvenlik durumu iyileşirse arz endişeleri azalabilir.",
+        "text": "İran'ın tek günde en fazla tanker saldırısı gerçekleştirmesi ve ABD askerlerinin bölge otellerinde gizlenmesi iddiaları, deniz güvenliğini sağlayan uluslararası mekanizmaların işleyişini sorgulatabilir ve sigorta/navlun maliyetlerini artırabilir.",
         "evidenceIds": [
-          "7ee52b0537c1",
-          "4459ebc0fb94",
-          "7f503765cf24",
-          "bf69e5d21f91",
-          "9683f79f233e"
+          "ae1e59a1f70f",
+          "a8dc2ae7d4e4",
+          "7ee52b0537c1"
         ]
       },
       {
         "topic": "climate",
-        "text": "İklim fonu desteği sağlanırsa gıda sektöründeki maliyetler azalabilir. İklim krizleri devam ederse tarımsal üretim etkilenebilir.",
+        "text": "BM Kayıp ve Zarar Fonu'nun ilk ödemelerini yapmaya başlaması, iklim şoklarına maruz kalan gelişmekte olan ülkelere maliyelendirme kanalı açar; ancak fonun ölçeği ve ödeme hızı, enerji fiyatı şoklarına karşı tampon kapasitesini sınırlı tutabilir.",
         "evidenceIds": [
           "562c9925c831"
         ]
@@ -2375,16 +2401,16 @@
     ],
     "editorial": {
       "leadTopic": "energy",
-      "headline": "Enerji gündemi, maliyet beklentilerini öne çıkarıyor.",
-      "summary": "Enerji arzında kesinti yaşanırsa ithalat maliyeti artabilir. Deniz geçişi engellenirse akaryakıt ve üretim maliyetleri etkilenebilir.",
+      "headline": "Tanker saldırıları ve ECB kararı enerji maliyetlerini ve faiz beklentilerini yeniden şekillendiriyor",
+      "summary": "Orta Doğu'da tanker hedefli saldırıların yoğunlaşması petrol arz riskini artırırken, ECB'nin enerji enflasyonu gerekçesiyle faiz artırımı küresel finansman koşullarını gerletiyor. Bu ikili baskı, ithalci ekonomilerde cari dengenin ve enflasyonun seyrini belirleyecek kritik değişkenler.",
       "intro": "Enerji & jeopolitik gündeminde kısa, orta ve uzun vadeli beklentilerimiz.",
       "timeline": [
         {
           "id": "near",
           "label": "KISA VADE",
           "range": "İlk 2 hafta",
-          "title": "İlk baskı enerji ve taşımacılıkta",
-          "text": "Gerilim sürerse petrol ve navlun maliyetlerinde yukarı yönlü baskı bekliyoruz. Türkiye’de ilk yansıma akaryakıt, taşımacılık ve ithal girdi fiyatlarında görülebilir.",
+          "title": "İlk iki hafta: Arz riski ve faiz tepkisi",
+          "text": "Hormuz çevresindeki gerginlik sürerse brent fiyatlarında risk primi ve navlun maliyetlerinde artış devam edebilir. ECB kararının piyasa fiyatlamasına yansımasıyla Eurozone tahvil getirileri yükselme eğilimi gösterebilir; bu da yeni çıkan tahvillerin kuponlarını yukarı çeker.",
           "tags": [
             "Enerji maliyeti",
             "Enflasyon baskısı"
@@ -2394,8 +2420,8 @@
           "id": "medium",
           "label": "ORTA VADE",
           "range": "2 hafta – 3 ay",
-          "title": "Maliyetler enflasyona yayılabilir",
-          "text": "Enerji fiyatları yüksek kalırsa maliyet baskısının üretici fiyatlarına ve cari dengeye taşınmasını bekliyoruz. Bu durum faiz indirimleri için alanı daraltabilir.",
+          "title": "İki hafta - üç ay: Maliyet zincirine yayılma",
+          "text": "Yüksek enerji fiyatları kalıcılaşırsa üretici fiyat endeksleri ve sonrasında tüketici enflasyonu üzerinden ikinci tur etkiler görülebilir. Merkez bankaları veri bağımlı kalacak; faiz indirimi beklentileri ertelendiği için yatırım gecikmeleri artabilir.",
           "tags": [
             "Enflasyon baskısı",
             "Tedarik baskısı"
@@ -2405,8 +2431,8 @@
           "id": "long",
           "label": "UZUN VADE",
           "range": "3 – 12 ay",
-          "title": "Tedarik güvenliği öne çıkacak",
-          "text": "Uzayan belirsizlikte enerji tedarikini çeşitlendiren ve verimlilik yatırımı yapan şirketlerin avantaj kazanmasını bekliyoruz. Kalıcı normalleşme maliyet baskısını tersine çevirebilir.",
+          "title": "Üç - on iki ay: Tedarik güvenliği ve yapısal uyum",
+          "text": "Uzun vadede şirketler ve hükümeterler enerji kaynağı çeşitlendirmesi, yenilenebilir kapasite ve stratejik stok politikalarına yönelmeyi hızlandırabilir. Hindistan-AB ve Hindistan-ABD ticaret çerçeveleri, alternatif koridorlar (ör. Hindistan-Orta Asya-Avrupa) için finansman ve lojistik altyapı yatırımlarını tetikleyebilir.",
           "tags": [
             "Tedarik baskısı",
             "Finansman baskısı"
@@ -2414,85 +2440,61 @@
         }
       ],
       "watch": [
-        "Enerji arzında veya deniz geçişlerinde teyit edilmiş kesinti.",
-        "Petrol fiyatlarındaki hareketin kalıcı hâle gelmesi.",
-        "Diplomatik gerilimi azaltan veya artıran somut adımlar."
+        "Hormuz Boğazı geçişinde teyit edilen bir tanker durdurulması veya arz kesintisi",
+        "Brent fiyatının 90-95 USD/varil bandının üstünde kalıcılaşması",
+        "ECB veya Fed'in sonraki toplantılarında faiz yol haritası sinyalleri"
       ],
       "evidenceIds": [
-        "67206fce45f2",
+        "ae1e59a1f70f",
+        "a8dc2ae7d4e4",
         "7ee52b0537c1",
-        "4459ebc0fb94",
         "a7e08405e786",
         "e81649c79383"
       ],
       "events": [
         {
-          "evidenceId": "562c9925c831",
-          "headline": "Beş ülke, UN kayıp ve zarar iklim fonundan nakit alacak ilk ülkeler olacak"
+          "evidenceId": "ae1e59a1f70f",
+          "headline": "ABD'nin Körfez otellerinde asker gizlediği ve savaş hukukunu ihlal ettiği iddiası"
         },
         {
-          "evidenceId": "67206fce45f2",
-          "headline": "İran’ın Hormuz Boğazı’ndaki ‘yeni aşaması’ nasıl görünebilir?"
+          "evidenceId": "a8dc2ae7d4e4",
+          "headline": "İran'ın savaş başlangıcından bu yana tek günde en fazla tanker saldırısı gerçekleştirmesi"
         },
         {
           "evidenceId": "7ee52b0537c1",
-          "headline": "ECB, İran savaşı enerji enflasyonu nedeniyle faizleri tekrar yükseltiyor"
-        },
-        {
-          "evidenceId": "4459ebc0fb94",
-          "headline": "ABD Hava Kuvvalesi subayı, İran savaşına karşı çıkmasından dolayı görevden ilk çıkarılan kişi oldu"
+          "headline": "ECB'nin İran savaşı enerji enflasyonu gerekçesiyle faiz artırımı"
         },
         {
           "evidenceId": "a7e08405e786",
-          "headline": "Djibouti kıyısında tankerde yangın çıkarıktan yedi kişi kayıp"
+          "headline": "Cibuti kıyılarında tanker yangınında 7 kişinin kayıp olması"
         },
         {
-          "evidenceId": "7f503765cf24",
-          "headline": "Hindistan’ın enerji güvenliği, Orta Doğu çatışması nedeniyle büyük sınavla karşı karşıya"
-        },
-        {
-          "evidenceId": "15e8520af5cd",
-          "headline": "Christine Lagarde, Boris Vujčić: Para politikası beyanı"
-        },
-        {
-          "evidenceId": "1c1867769806",
-          "headline": "Para politikası kararları"
-        },
-        {
-          "evidenceId": "bf69e5d21f91",
-          "headline": "Yeni Zelanda belediye başkanı, gazeteci tehdidinden sonra çatışma çözüm eğitimi alacak"
+          "evidenceId": "0390df846272",
+          "headline": "Hindistan ve AB'nin tarihi serbest ticaret anlaşmasını imzalaması"
         },
         {
           "evidenceId": "8dce79769759",
-          "headline": "Hindistan ve AB, Trump’un küresel ticareti yeniden şekillendirmesi sırasında ‘tüm anlaşmaların annesini’ imzaladı"
-        },
-        {
-          "evidenceId": "9683f79f233e",
-          "headline": "Ukrayna, savaş yorgunluğuna rağmen müstahkiziyeti artırmak istiyor"
-        },
-        {
-          "evidenceId": "e81649c79383",
-          "headline": "İran: Savaş ve yoksulluk nasıl sınıfları askeri hale getiriyor?"
+          "headline": "Hindistan-AB anlaşmasının 'tüm anlaşmaların annesi' olarak tanımlandığı ve Trump faktörünün vurgulanması"
         },
         {
           "evidenceId": "f7ea5e81e485",
-          "headline": "Hindistan-ABD ticaret anlaşması: Hindistan ekonomisi için neler on stakes?"
+          "headline": "Hindistan-ABD ticaret anlaşmasının Hind ekonomisi için risk ve fırsatları"
         },
         {
-          "evidenceId": "b185ebeb6a37",
-          "headline": "İngiltere enflasyon oranı sabit kaldı, daha ucuz yakıt daha yüksek gıda maliyetlerini telafi ediyor"
+          "evidenceId": "562c9925c831",
+          "headline": "BM Kayıp ve Zarar Fonu'nun ilk beş ülkeye nakit transferi başlatması"
         }
       ],
       "origin": "free-ai"
     },
     "status": "ok",
     "provider": "OpenRouter Free",
-    "model": "nvidia/nemotron-3.5-super-vl:free",
-    "generatedAt": "2026-12-17T19:04:40+00:00",
-    "fingerprint": "c6d788f48265beb48f4d947cb046ff45e9caa4274bd9fcb0741f1b5d59009f1a",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "generatedAt": "2026-12-17T22:51:14+00:00",
+    "fingerprint": "307b19f910ff10a7ffe1848ada914e3a5c5963766a4e8fa2e86128451276ab60",
     "requestedModel": "nvidia/nemotron-3.5-lightning:free",
     "usage": {
-      "totalTokens": 4325,
+      "totalTokens": 4531,
       "cost": 0
     }
   },
@@ -2962,27 +2964,27 @@
     {
       "date": "2026-12-17",
       "scores": {
-        "energy": 43,
-        "rates": 27,
-        "trade": 10,
-        "security": 44,
-        "climate": 12
+        "energy": 45,
+        "rates": 24,
+        "trade": 24,
+        "security": 48,
+        "climate": 11
       },
-      "articleCount": 94
+      "articleCount": 97
     }
   ],
   "editorial": {
     "leadTopic": "energy",
-    "headline": "Enerji gündemi, maliyet beklentilerini öne çıkarıyor.",
-    "summary": "Enerji arzında kesinti yaşanırsa ithalat maliyeti artabilir. Deniz geçişi engellenirse akaryakıt ve üretim maliyetleri etkilenebilir.",
+    "headline": "Tanker saldırıları ve ECB kararı enerji maliyetlerini ve faiz beklentilerini yeniden şekillendiriyor",
+    "summary": "Orta Doğu'da tanker hedefli saldırıların yoğunlaşması petrol arz riskini artırırken, ECB'nin enerji enflasyonu gerekçesiyle faiz artırımı küresel finansman koşullarını gerletiyor. Bu ikili baskı, ithalci ekonomilerde cari dengenin ve enflasyonun seyrini belirleyecek kritik değişkenler.",
     "intro": "Enerji & jeopolitik gündeminde kısa, orta ve uzun vadeli beklentilerimiz.",
     "timeline": [
       {
         "id": "near",
         "label": "KISA VADE",
         "range": "İlk 2 hafta",
-        "title": "İlk baskı enerji ve taşımacılıkta",
-        "text": "Gerilim sürerse petrol ve navlun maliyetlerinde yukarı yönlü baskı bekliyoruz. Türkiye’de ilk yansıma akaryakıt, taşımacılık ve ithal girdi fiyatlarında görülebilir.",
+        "title": "İlk iki hafta: Arz riski ve faiz tepkisi",
+        "text": "Hormuz çevresindeki gerginlik sürerse brent fiyatlarında risk primi ve navlun maliyetlerinde artış devam edebilir. ECB kararının piyasa fiyatlamasına yansımasıyla Eurozone tahvil getirileri yükselme eğilimi gösterebilir; bu da yeni çıkan tahvillerin kuponlarını yukarı çeker.",
         "tags": [
           "Enerji maliyeti",
           "Enflasyon baskısı"
@@ -2992,8 +2994,8 @@
         "id": "medium",
         "label": "ORTA VADE",
         "range": "2 hafta – 3 ay",
-        "title": "Maliyetler enflasyona yayılabilir",
-        "text": "Enerji fiyatları yüksek kalırsa maliyet baskısının üretici fiyatlarına ve cari dengeye taşınmasını bekliyoruz. Bu durum faiz indirimleri için alanı daraltabilir.",
+        "title": "İki hafta - üç ay: Maliyet zincirine yayılma",
+        "text": "Yüksek enerji fiyatları kalıcılaşırsa üretici fiyat endeksleri ve sonrasında tüketici enflasyonu üzerinden ikinci tur etkiler görülebilir. Merkez bankaları veri bağımlı kalacak; faiz indirimi beklentileri ertelendiği için yatırım gecikmeleri artabilir.",
         "tags": [
           "Enflasyon baskısı",
           "Tedarik baskısı"
@@ -3003,8 +3005,8 @@
         "id": "long",
         "label": "UZUN VADE",
         "range": "3 – 12 ay",
-        "title": "Tedarik güvenliği öne çıkacak",
-        "text": "Uzayan belirsizlikte enerji tedarikini çeşitlendiren ve verimlilik yatırımı yapan şirketlerin avantaj kazanmasını bekliyoruz. Kalıcı normalleşme maliyet baskısını tersine çevirebilir.",
+        "title": "Üç - on iki ay: Tedarik güvenliği ve yapısal uyum",
+        "text": "Uzun vadede şirketler ve hükümeterler enerji kaynağı çeşitlendirmesi, yenilenebilir kapasite ve stratejik stok politikalarına yönelmeyi hızlandırabilir. Hindistan-AB ve Hindistan-ABD ticaret çerçeveleri, alternatif koridorlar (ör. Hindistan-Orta Asya-Avrupa) için finansman ve lojistik altyapı yatırımlarını tetikleyebilir.",
         "tags": [
           "Tedarik baskısı",
           "Finansman baskısı"
@@ -3012,73 +3014,49 @@
       }
     ],
     "watch": [
-      "Enerji arzında veya deniz geçişlerinde teyit edilmiş kesinti.",
-      "Petrol fiyatlarındaki hareketin kalıcı hâle gelmesi.",
-      "Diplomatik gerilimi azaltan veya artıran somut adımlar."
+      "Hormuz Boğazı geçişinde teyit edilen bir tanker durdurulması veya arz kesintisi",
+      "Brent fiyatının 90-95 USD/varil bandının üstünde kalıcılaşması",
+      "ECB veya Fed'in sonraki toplantılarında faiz yol haritası sinyalleri"
     ],
     "evidenceIds": [
-      "67206fce45f2",
+      "ae1e59a1f70f",
+      "a8dc2ae7d4e4",
       "7ee52b0537c1",
-      "4459ebc0fb94",
       "a7e08405e786",
       "e81649c79383"
     ],
     "events": [
       {
-        "evidenceId": "562c9925c831",
-        "headline": "Beş ülke, UN kayıp ve zarar iklim fonundan nakit alacak ilk ülkeler olacak"
+        "evidenceId": "ae1e59a1f70f",
+        "headline": "ABD'nin Körfez otellerinde asker gizlediği ve savaş hukukunu ihlal ettiği iddiası"
       },
       {
-        "evidenceId": "67206fce45f2",
-        "headline": "İran’ın Hormuz Boğazı’ndaki ‘yeni aşaması’ nasıl görünebilir?"
+        "evidenceId": "a8dc2ae7d4e4",
+        "headline": "İran'ın savaş başlangıcından bu yana tek günde en fazla tanker saldırısı gerçekleştirmesi"
       },
       {
         "evidenceId": "7ee52b0537c1",
-        "headline": "ECB, İran savaşı enerji enflasyonu nedeniyle faizleri tekrar yükseltiyor"
-      },
-      {
-        "evidenceId": "4459ebc0fb94",
-        "headline": "ABD Hava Kuvvalesi subayı, İran savaşına karşı çıkmasından dolayı görevden ilk çıkarılan kişi oldu"
+        "headline": "ECB'nin İran savaşı enerji enflasyonu gerekçesiyle faiz artırımı"
       },
       {
         "evidenceId": "a7e08405e786",
-        "headline": "Djibouti kıyısında tankerde yangın çıkarıktan yedi kişi kayıp"
+        "headline": "Cibuti kıyılarında tanker yangınında 7 kişinin kayıp olması"
       },
       {
-        "evidenceId": "7f503765cf24",
-        "headline": "Hindistan’ın enerji güvenliği, Orta Doğu çatışması nedeniyle büyük sınavla karşı karşıya"
-      },
-      {
-        "evidenceId": "15e8520af5cd",
-        "headline": "Christine Lagarde, Boris Vujčić: Para politikası beyanı"
-      },
-      {
-        "evidenceId": "1c1867769806",
-        "headline": "Para politikası kararları"
-      },
-      {
-        "evidenceId": "bf69e5d21f91",
-        "headline": "Yeni Zelanda belediye başkanı, gazeteci tehdidinden sonra çatışma çözüm eğitimi alacak"
+        "evidenceId": "0390df846272",
+        "headline": "Hindistan ve AB'nin tarihi serbest ticaret anlaşmasını imzalaması"
       },
       {
         "evidenceId": "8dce79769759",
-        "headline": "Hindistan ve AB, Trump’un küresel ticareti yeniden şekillendirmesi sırasında ‘tüm anlaşmaların annesini’ imzaladı"
-      },
-      {
-        "evidenceId": "9683f79f233e",
-        "headline": "Ukrayna, savaş yorgunluğuna rağmen müstahkiziyeti artırmak istiyor"
-      },
-      {
-        "evidenceId": "e81649c79383",
-        "headline": "İran: Savaş ve yoksulluk nasıl sınıfları askeri hale getiriyor?"
+        "headline": "Hindistan-AB anlaşmasının 'tüm anlaşmaların annesi' olarak tanımlandığı ve Trump faktörünün vurgulanması"
       },
       {
         "evidenceId": "f7ea5e81e485",
-        "headline": "Hindistan-ABD ticaret anlaşması: Hindistan ekonomisi için neler on stakes?"
+        "headline": "Hindistan-ABD ticaret anlaşmasının Hind ekonomisi için risk ve fırsatları"
       },
       {
-        "evidenceId": "b185ebeb6a37",
-        "headline": "İngiltere enflasyon oranı sabit kaldı, daha ucuz yakıt daha yüksek gıda maliyetlerini telafi ediyor"
+        "evidenceId": "562c9925c831",
+        "headline": "BM Kayıp ve Zarar Fonu'nun ilk beş ülkeye nakit transferi başlatması"
       }
     ],
     "origin": "free-ai"
