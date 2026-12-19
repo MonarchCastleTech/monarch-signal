@@ -1,8 +1,143 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T18:30:02+00:00",
+  "generatedAt": "2026-12-19T22:14:52+00:00",
   "windowHours": 72,
   "articles": [
+    {
+      "id": "7384507ae6e3",
+      "title": "Police fire tear gas as anti-government protests sweep France",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-19T21:53:46+00:00"
+    },
+    {
+      "id": "e0ac57edfc85",
+      "title": "Three survivors rescued after US boat strike in Pacific",
+      "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-19T21:10:29+00:00"
+    },
+    {
+      "id": "470ebc8c95f6",
+      "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+      "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-19T20:56:48+00:00"
+    },
+    {
+      "id": "fc78d318acf7",
+      "title": "Israel imposes sweeping movement restrictions across West Bank",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-19T20:52:16+00:00"
+    },
+    {
+      "id": "17b566f559aa",
+      "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+      "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-world-4025-rdf",
+      "source": "DW",
+      "sourceId": "dw",
+      "domain": "dw.com",
+      "publishedAt": "2026-12-19T20:47:00+00:00"
+    },
+    {
+      "id": "ca1bb0eb06ce",
+      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-19T20:38:17+00:00"
+    },
+    {
+      "id": "d5a65cb4635b",
+      "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+      "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-19T20:24:59+00:00"
+    },
+    {
+      "id": "318da72b447d",
+      "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+      "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-19T20:02:06+00:00"
+    },
+    {
+      "id": "e22ad3186dad",
+      "title": "Spotify Wrapped: How much does it know about you?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-19T20:00:48+00:00"
+    },
+    {
+      "id": "dbda69dfbfec",
+      "title": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
+      "url": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-19T19:53:00+00:00"
+    },
+    {
+      "id": "52b1f4b99da3",
+      "title": "Why does London say Wallahi?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-19T19:52:46+00:00"
+    },
+    {
+      "id": "1283223ccb9e",
+      "title": "Why Nigeria’s battleground state is split ahead of January elections",
+      "url": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-19T19:33:09+00:00"
+    },
+    {
+      "id": "86d0c8af830b",
+      "title": "Jerusalem’s Latin Patriarch visits Gaza City",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-19T19:28:57+00:00"
+    },
+    {
+      "id": "d21d3164f946",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-19T19:12:38+00:00"
+    },
+    {
+      "id": "2415afff5550",
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-19T19:07:20+00:00"
+    },
     {
       "id": "8880de8ff9a7",
       "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
@@ -113,7 +248,7 @@
     },
     {
       "id": "52c2004a29bf",
-      "title": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
+      "title": "Liverpool 2-1 Tottenham Hotspur: Premier League – as it happened",
       "url": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
       "source": "Al Jazeera",
       "sourceId": "aljazeera",
@@ -157,33 +292,6 @@
       "publishedAt": "2026-12-19T13:33:31+00:00"
     },
     {
-      "id": "d733ff38f387",
-      "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
-      "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-19T13:29:43+00:00"
-    },
-    {
-      "id": "5946ab6ddf0d",
-      "title": "France deploys 70,000 police nationwide ahead of cost-of-living protests",
-      "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-19T13:26:57+00:00"
-    },
-    {
-      "id": "8bd38c3d7535",
-      "title": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
-      "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-19T13:21:25+00:00"
-    },
-    {
       "id": "e9c0cb187b03",
       "title": "Sydney to host William's environmental Earthshot Prize in 2027",
       "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
@@ -191,15 +299,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-19T13:01:23+00:00"
-    },
-    {
-      "id": "3a0a0552126c",
-      "title": "Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting",
-      "url": "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-19T12:58:43+00:00"
     },
     {
       "id": "3e287d2fa0b1",
@@ -211,15 +310,6 @@
       "publishedAt": "2026-12-19T12:37:58+00:00"
     },
     {
-      "id": "1b166a0ecf2c",
-      "title": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
-      "url": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-19T12:35:33+00:00"
-    },
-    {
       "id": "bf2bfae0f889",
       "title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
       "url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-world-4025-rdf",
@@ -227,60 +317,6 @@
       "sourceId": "dw",
       "domain": "dw.com",
       "publishedAt": "2026-12-19T12:34:00+00:00"
-    },
-    {
-      "id": "7289f72ea236",
-      "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
-      "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-19T12:27:30+00:00"
-    },
-    {
-      "id": "b98e55866282",
-      "title": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-19T12:10:09+00:00"
-    },
-    {
-      "id": "14ff5db22308",
-      "title": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
-      "url": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-19T11:55:53+00:00"
-    },
-    {
-      "id": "97da7a5864e8",
-      "title": "Why is the world fighting over AI chips?",
-      "url": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-19T11:30:48+00:00"
-    },
-    {
-      "id": "d1139635ff1d",
-      "title": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-19T11:20:58+00:00"
-    },
-    {
-      "id": "8009770fb9c3",
-      "title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-19T11:17:13+00:00"
     },
     {
       "id": "8362da11fa1e",
@@ -364,15 +400,6 @@
       "publishedAt": "2026-12-19T03:33:24+00:00"
     },
     {
-      "id": "67e286ca5397",
-      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-19T03:10:23+00:00"
-    },
-    {
       "id": "b30eb18dbf1d",
       "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
       "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
@@ -389,15 +416,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-19T01:13:58+00:00"
-    },
-    {
-      "id": "0d0943a4727c",
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-19T00:33:50+00:00"
     },
     {
       "id": "d820ff8e5af0",
@@ -436,15 +454,6 @@
       "publishedAt": "2026-12-19T00:01:55+00:00"
     },
     {
-      "id": "5ed5bc84d5fa",
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-18T23:54:54+00:00"
-    },
-    {
       "id": "75b3d6089092",
       "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
       "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
@@ -461,33 +470,6 @@
       "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-18T21:26:25+00:00"
-    },
-    {
-      "id": "fc5f5b1dbf1f",
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-18T21:18:24+00:00"
-    },
-    {
-      "id": "4e9719b50255",
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-18T19:57:35+00:00"
-    },
-    {
-      "id": "d7bbc556086f",
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-18T19:55:02+00:00"
     },
     {
       "id": "fab9a8078682",
@@ -625,15 +607,6 @@
       "publishedAt": "2026-12-18T06:39:00+00:00"
     },
     {
-      "id": "5957b0a21c78",
-      "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-18T02:38:57+00:00"
-    },
-    {
       "id": "7fdc2c0175a4",
       "title": "Crypto thefts soar past $9bn to new high, researchers say",
       "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
@@ -749,15 +722,6 @@
       "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-17T15:34:08+00:00"
-    },
-    {
-      "id": "7ee52b0537c1",
-      "title": "ECB raises interest rates again amid Iran war energy inflation",
-      "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf",
-      "source": "DW",
-      "sourceId": "dw",
-      "domain": "dw.com",
-      "publishedAt": "2026-12-17T14:54:00+00:00"
     },
     {
       "id": "47f0e694c7ec",
@@ -884,24 +848,6 @@
       "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-17T00:01:02+00:00"
-    },
-    {
-      "id": "eef04e5a8c9d",
-      "title": "New BBC £150 licence fee plan for every household set out by culture secretary",
-      "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-16T21:27:42+00:00"
-    },
-    {
-      "id": "210cef58d6b5",
-      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-16T21:15:58+00:00"
     }
   ],
   "topics": [
@@ -987,15 +933,13 @@
           ]
         }
       ],
-      "score": 14,
+      "score": 4,
       "evidenceIds": [
-        "d733ff38f387",
-        "e0ec0ac7d944",
-        "7ee52b0537c1"
+        "e0ec0ac7d944"
       ],
-      "articleCount": 3,
-      "sourceCount": 2,
-      "stressHeadlines": 1,
+      "articleCount": 1,
+      "sourceCount": 1,
+      "stressHeadlines": 0,
       "coverage": "sınırlı"
     },
     {
@@ -1076,19 +1020,18 @@
           ]
         }
       ],
-      "score": 16,
+      "score": 13,
       "evidenceIds": [
         "b3c0dd7ff87b",
         "1034956f8fa3",
         "c818bcd65d19",
-        "7ee52b0537c1",
         "15e8520af5cd",
         "1c1867769806"
       ],
-      "articleCount": 6,
-      "sourceCount": 3,
+      "articleCount": 5,
+      "sourceCount": 2,
       "stressHeadlines": 0,
-      "coverage": "çok kaynaklı"
+      "coverage": "sınırlı"
     },
     {
       "id": "trade",
@@ -1173,7 +1116,7 @@
       ],
       "score": 9,
       "evidenceIds": [
-        "d733ff38f387",
+        "318da72b447d",
         "8dce79769759"
       ],
       "articleCount": 2,
@@ -1262,15 +1205,13 @@
           ]
         }
       ],
-      "score": 31,
+      "score": 21,
       "evidenceIds": [
         "1c507ec771c2",
         "3ea5364cde04",
-        "24f83a206383",
-        "67e286ca5397",
-        "7ee52b0537c1"
+        "24f83a206383"
       ],
-      "articleCount": 5,
+      "articleCount": 3,
       "sourceCount": 3,
       "stressHeadlines": 0,
       "coverage": "çok kaynaklı"
@@ -1357,7 +1298,7 @@
           ]
         }
       ],
-      "score": 6,
+      "score": 5,
       "evidenceIds": [
         "298589d595d7"
       ],
@@ -2327,7 +2268,7 @@
         }
       ],
       "status": "ok",
-      "fetchedAt": "2026-12-19T18:30:02+00:00",
+      "fetchedAt": "2026-12-19T22:14:52+00:00",
       "latest": {
         "date": "2026-12-18",
         "value": 51.4174
@@ -2342,23 +2283,23 @@
       "name": "BBC World",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-19T18:30:02+00:00",
-      "count": 26
+      "checkedAt": "2026-12-19T22:14:52+00:00",
+      "count": 22
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-19T18:30:02+00:00",
-      "count": 33
+      "checkedAt": "2026-12-19T22:14:52+00:00",
+      "count": 31
     },
     {
       "id": "dw",
       "name": "DW",
       "url": "https://rss.dw.com/rdf/rss-en-world",
       "status": "ok",
-      "checkedAt": "2026-12-19T18:30:02+00:00",
+      "checkedAt": "2026-12-19T22:14:52+00:00",
       "count": 13
     },
     {
@@ -2366,7 +2307,7 @@
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "status": "ok",
-      "checkedAt": "2026-12-19T18:30:02+00:00",
+      "checkedAt": "2026-12-19T22:14:52+00:00",
       "count": 25
     },
     {
@@ -2374,43 +2315,117 @@
       "name": "ECB",
       "url": "https://www.ecb.europa.eu/rss/press.html",
       "status": "ok",
-      "checkedAt": "2026-12-19T18:30:02+00:00",
+      "checkedAt": "2026-12-19T22:14:52+00:00",
       "count": 4
     }
   ],
   "analysis": {
-    "summary": "Arz kesilirse ithalat maliyeti artabilir; deniz geçişi kesintisi olursa enerji fiyatları ve taşımacılık maliyetleri yükselir.",
+    "summary": "Arz kesilirse ithalat maliyeti artabilir. Bölgesel gerilim, ekonominin risk haritasını değiştiriyor.",
     "notes": [
       {
-        "topic": "energy",
-        "text": "Enerji arzında veya deniz geçişlerinde teyit edilmiş kesinti olursa petrol ve navlun maliyetlerinde yukarı yönlü baskı bekliyoruz.",
+        "topic": "security",
+        "text": "Bölgesel çatışmalar, turizm ve ticaret kanallarını etkileyerek ekonomik risk haritasını değiştiriyor.",
         "evidenceIds": [
-          "d733ff38f387"
+          "1c507ec771c2",
+          "3ea5364cde04",
+          "24f83a206383"
+        ]
+      },
+      {
+        "topic": "energy",
+        "text": "Arz kesilirse ithalat maliyeti artabilir.",
+        "evidenceIds": [
+          "e0ec0ac7d944"
         ]
       },
       {
         "topic": "rates",
-        "text": "Enerji fiyatları yüksek kalırsa maliyet baskısının üretici fiyatlarına ve cari dengeye taşınmasını bekliyoruz.",
+        "text": "Faiz ve enflasyon kararları, bölgesel belirsizlik altında sürdürülebilir bir seyir izliyor.",
         "evidenceIds": [
-          "7ee52b0537c1"
+          "b3c0dd7ff87b",
+          "1034956f8fa3",
+          "c818bcd65d19",
+          "15e8520af5cd",
+          "1c1867769806"
         ]
       },
       {
         "topic": "trade",
-        "text": "India ve EU arasında imzalanacak büyük anlaşma, enerji ithalat rotalarını ve maliyetleri etkileyebilir.",
+        "text": "Ticaret akışları ve tedarik zinciri güvenliği, çatışma alanlarında temkinli bir seyir gösteriyor.",
         "evidenceIds": [
+          "318da72b447d",
           "8dce79769759"
+        ]
+      },
+      {
+        "topic": "climate",
+        "text": "İklim faktörleri, gıda güvenliğini ve enerji üretimini desteklemekle birlikte ekstra maliyet oluşturuyor.",
+        "evidenceIds": [
+          "298589d595d7"
         ]
       }
     ],
+    "editorial": {
+      "leadTopic": "security",
+      "headline": "Bölgesel gerilim, ekonominin risk haritasını değiştiriyor.",
+      "summary": "Çatışmanın yayılması risk iştahı, turizm ve ticaret kanallarını etkileyebilir. Bir haber başlığı olayın teyidi sayılmaz. Bölgesel yakınlık turizm, lojistik, sigorta ve risk primine yansıyabilir; her çatışmanın Türkiye etkisi aynı değildir.",
+      "intro": "Çatışma & güvenlik gündeminde kısa, orta ve uzun vadeli beklentilerimiz.",
+      "timeline": [
+        {
+          "id": "near",
+          "label": "KISA VADE",
+          "range": "İlk 2 hafta",
+          "title": "Kısa vadeli risk seyiri",
+          "text": "İlk iki haftada gerilim genişlerse bölgesel varlıklarda temkinli fiyatlama ve sigorta maliyetlerinde baskı bekliyoruz.",
+          "tags": [
+            "Enerji maliyeti",
+            "Enflasyon baskısı"
+          ]
+        },
+        {
+          "id": "medium",
+          "label": "ORTA VADE",
+          "range": "2 hafta – 3 ay",
+          "title": "Orta vadeli turizm ve ticaret",
+          "text": "Belirsizlik uzarsa turizm ve bölgesel ticaretin yavaşlamasını bekliyoruz. Türkiye’ye yansıma coğrafi yakınlığa ve lojistik güzergâhlara bağlı kalabilir.",
+          "tags": [
+            "Enflasyon baskısı",
+            "Tedarik baskısı"
+          ]
+        },
+        {
+          "id": "long",
+          "label": "UZUN VADE",
+          "range": "3 – 12 ay",
+          "title": "Uzun vadeli yatırım değişimi",
+          "text": "Kalıcı güvenlik riski şirketlerin yatırım ve tedarik planlarını değiştirebilir. Diplomatik normalleşme ertelenen yatırımın geri dönmesini destekleyebilir.",
+          "tags": [
+            "Tedarik baskısı",
+            "Finansman baskısı"
+          ]
+        }
+      ],
+      "watch": [
+        "Çatışmanın kapsamını değiştiren teyitli gelişmeler.",
+        "Diplomatik temasların ve ateşkesin seyri.",
+        "Bölgesel ticaret ve turizm akışlarındaki değişim."
+      ],
+      "evidenceIds": [
+        "1c507ec771c2",
+        "3ea5364cde04",
+        "24f83a206383"
+      ],
+      "events": [],
+      "origin": "free-ai"
+    },
     "status": "ok",
     "provider": "OpenRouter Free",
     "model": "nvidia/nemotron-3.5-lightning:free",
-    "generatedAt": "2026-12-19T18:30:02+00:00",
-    "fingerprint": "d082ba18cd7691e3b40b44d785d5531b1ca8073e2762facccb09dd78654b0395",
+    "generatedAt": "2026-12-19T22:14:52+00:00",
+    "fingerprint": "130103109dc5e96f8085db1c614f34faae4cffe36fb987c65d2f1d3b225e7e21",
     "requestedModel": "nvidia/nemotron-3.5-lightning:free",
     "usage": {
-      "totalTokens": 3298,
+      "totalTokens": 3443,
       "cost": 0
     }
   },
@@ -2902,27 +2917,27 @@
     {
       "date": "2026-12-19",
       "scores": {
-        "energy": 14,
-        "rates": 16,
+        "energy": 4,
+        "rates": 13,
         "trade": 9,
-        "security": 31,
-        "climate": 6
+        "security": 21,
+        "climate": 5
       },
-      "articleCount": 100
+      "articleCount": 94
     }
   ],
   "editorial": {
-    "leadTopic": "energy",
-    "headline": "Enerji gündemi, maliyet beklentilerini öne çıkarıyor.",
-    "summary": "Arz veya deniz geçişi kesintisi, enerji fiyatları ve taşımacılık maliyetleri üzerinden ekonomiye yayılabilir. Enerji ithalat maliyeti ve cari açık üzerinde baskı oluşabilir; akaryakıt ve üretim maliyetleri etkilenebilir.",
-    "intro": "Enerji & jeopolitik gündeminde kısa, orta ve uzun vadeli beklentilerimiz.",
+    "leadTopic": "security",
+    "headline": "Bölgesel gerilim, ekonominin risk haritasını değiştiriyor.",
+    "summary": "Çatışmanın yayılması risk iştahı, turizm ve ticaret kanallarını etkileyebilir. Bir haber başlığı olayın teyidi sayılmaz. Bölgesel yakınlık turizm, lojistik, sigorta ve risk primine yansıyabilir; her çatışmanın Türkiye etkisi aynı değildir.",
+    "intro": "Çatışma & güvenlik gündeminde kısa, orta ve uzun vadeli beklentilerimiz.",
     "timeline": [
       {
         "id": "near",
         "label": "KISA VADE",
         "range": "İlk 2 hafta",
-        "title": "İlk baskı enerji ve taşımacılıkta",
-        "text": "Gerilim sürerse petrol ve navlun maliyetlerinde yukarı yönlü baskı bekliyoruz. Türkiye’de ilk yansıma akaryakıt, taşımacılık ve ithal girdi fiyatlarında görülebilir.",
+        "title": "Kısa vadeli risk seyiri",
+        "text": "İlk iki haftada gerilim genişlerse bölgesel varlıklarda temkinli fiyatlama ve sigorta maliyetlerinde baskı bekliyoruz.",
         "tags": [
           "Enerji maliyeti",
           "Enflasyon baskısı"
@@ -2932,8 +2947,8 @@
         "id": "medium",
         "label": "ORTA VADE",
         "range": "2 hafta – 3 ay",
-        "title": "Maliyetler enflasyona yayılabilir",
-        "text": "Enerji fiyatları yüksek kalırsa maliyet baskısının üretici fiyatlarına ve cari dengeye taşınmasını bekliyoruz. Bu durum faiz indirimleri için alanı daraltabilir.",
+        "title": "Orta vadeli turizm ve ticaret",
+        "text": "Belirsizlik uzarsa turizm ve bölgesel ticaretin yavaşlamasını bekliyoruz. Türkiye’ye yansıma coğrafi yakınlığa ve lojistik güzergâhlara bağlı kalabilir.",
         "tags": [
           "Enflasyon baskısı",
           "Tedarik baskısı"
@@ -2943,8 +2958,8 @@
         "id": "long",
         "label": "UZUN VADE",
         "range": "3 – 12 ay",
-        "title": "Tedarik güvenliği öne çıkacak",
-        "text": "Uzayan belirsizlikte enerji tedarikini çeşitlendiren ve verimlilik yatırımı yapan şirketlerin avantaj kazanmasını bekliyoruz. Kalıcı normalleşme maliyet baskısını tersine çevirebilir.",
+        "title": "Uzun vadeli yatırım değişimi",
+        "text": "Kalıcı güvenlik riski şirketlerin yatırım ve tedarik planlarını değiştirebilir. Diplomatik normalleşme ertelenen yatırımın geri dönmesini destekleyebilir.",
         "tags": [
           "Tedarik baskısı",
           "Finansman baskısı"
@@ -2952,17 +2967,17 @@
       }
     ],
     "watch": [
-      "Enerji arzında veya deniz geçişlerinde teyit edilmiş kesinti.",
-      "Petrol fiyatlarındaki hareketin kalıcı hâle gelmesi.",
-      "Diplomatik gerilimi azaltan veya artıran somut adımlar."
+      "Çatışmanın kapsamını değiştiren teyitli gelişmeler.",
+      "Diplomatik temasların ve ateşkesin seyri.",
+      "Bölgesel ticaret ve turizm akışlarındaki değişim."
     ],
     "evidenceIds": [
-      "d733ff38f387",
-      "e0ec0ac7d944",
-      "7ee52b0537c1"
+      "1c507ec771c2",
+      "3ea5364cde04",
+      "24f83a206383"
     ],
     "events": [],
-    "origin": "rules"
+    "origin": "free-ai"
   },
   "methodologyVersion": "1.0",
   "forecastStatus": "uncalibrated-scenarios",
