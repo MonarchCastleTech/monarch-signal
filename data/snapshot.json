@@ -1,8 +1,107 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T18:31:38+00:00",
+  "generatedAt": "2026-12-20T22:29:34+00:00",
   "windowHours": 72,
   "articles": [
+    {
+      "id": "47f6e141c0d8",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-20T22:19:15+00:00"
+    },
+    {
+      "id": "5e134d1d8aea",
+      "title": "What will the end of the UN mission in Lebanon mean?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-20T21:16:55+00:00"
+    },
+    {
+      "id": "86c5b32b6f85",
+      "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-20T20:47:08+00:00"
+    },
+    {
+      "id": "d2c097cabf24",
+      "title": "Local New York governments sue Trump over Lake Ontario name change",
+      "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-20T20:40:02+00:00"
+    },
+    {
+      "id": "345090c3bc22",
+      "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+      "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-20T20:19:08+00:00"
+    },
+    {
+      "id": "14d8da4459d7",
+      "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+      "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-20T20:01:23+00:00"
+    },
+    {
+      "id": "01cdd93ee981",
+      "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-20T19:32:57+00:00"
+    },
+    {
+      "id": "b00c401da921",
+      "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
+      "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf",
+      "source": "DW",
+      "sourceId": "dw",
+      "domain": "dw.com",
+      "publishedAt": "2026-12-20T19:05:00+00:00"
+    },
+    {
+      "id": "d31573ef8dba",
+      "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+      "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf",
+      "source": "DW",
+      "sourceId": "dw",
+      "domain": "dw.com",
+      "publishedAt": "2026-12-20T19:04:00+00:00"
+    },
+    {
+      "id": "61ba86160111",
+      "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+      "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-20T18:37:44+00:00"
+    },
+    {
+      "id": "ad283c83d543",
+      "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+      "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-20T18:33:17+00:00"
+    },
     {
       "id": "1e0da37cf765",
       "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
@@ -139,15 +238,6 @@
       "publishedAt": "2026-12-20T15:55:49+00:00"
     },
     {
-      "id": "47f6e141c0d8",
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-20T15:50:30+00:00"
-    },
-    {
       "id": "e32a1c9f3a06",
       "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
       "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
@@ -202,60 +292,6 @@
       "publishedAt": "2026-12-20T15:03:17+00:00"
     },
     {
-      "id": "d0062311e35d",
-      "title": "Explosion near Tehran kills two in suspected assassination",
-      "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-20T14:58:40+00:00"
-    },
-    {
-      "id": "084fa2db34cb",
-      "title": "Nine Months of Lies",
-      "url": "https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-20T14:51:39+00:00"
-    },
-    {
-      "id": "2f842216293a",
-      "title": "Fire kills furniture factory workers in India",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-20T14:04:24+00:00"
-    },
-    {
-      "id": "7bc80e51f35a",
-      "title": "US border security chief vows to ramp up ICE arrests next year",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-20T13:35:36+00:00"
-    },
-    {
-      "id": "0bf54d34b072",
-      "title": "Arsenal vs Manchester United LIVE: Premier League",
-      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-20T13:24:25+00:00"
-    },
-    {
-      "id": "6b86d5f55d59",
-      "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
-      "url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-20T13:13:48+00:00"
-    },
-    {
       "id": "569c014d0dbc",
       "title": "Maldives says it has documents showing historic claim to Chagos Islands",
       "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
@@ -263,24 +299,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-20T13:11:23+00:00"
-    },
-    {
-      "id": "4b514cc12e1c",
-      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-      "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-20T13:05:44+00:00"
-    },
-    {
-      "id": "ec7a54aadc33",
-      "title": "India cricket board says funds recovered after bank cyberattack",
-      "url": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-20T13:01:20+00:00"
     },
     {
       "id": "539f8efc9725",
@@ -598,15 +616,6 @@
       "publishedAt": "2026-12-18T12:20:42+00:00"
     },
     {
-      "id": "0e78d0cac58c",
-      "title": "Are Serbia and the EU turning a new page?",
-      "url": "https://www.dw.com/en/are-serbia-and-the-eu-turning-a-new-page/a-80261129?maca=en-rss-en-world-4025-rdf",
-      "source": "DW",
-      "sourceId": "dw",
-      "domain": "dw.com",
-      "publishedAt": "2026-12-18T11:03:00+00:00"
-    },
-    {
       "id": "aacd285a4ecb",
       "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
       "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
@@ -686,24 +695,6 @@
       "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-17T23:22:33+00:00"
-    },
-    {
-      "id": "09360aeb806b",
-      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-17T20:47:12+00:00"
-    },
-    {
-      "id": "e19e8151f8d9",
-      "title": "Christmas joy for Poundland workers after jobs are saved",
-      "url": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-17T18:35:47+00:00"
     }
   ],
   "topics": [
@@ -789,13 +780,14 @@
           ]
         }
       ],
-      "score": 20,
+      "score": 26,
       "evidenceIds": [
+        "345090c3bc22",
         "54be0f56b19e",
         "e845eefc1ba8",
         "e0ec0ac7d944"
       ],
-      "articleCount": 3,
+      "articleCount": 4,
       "sourceCount": 3,
       "stressHeadlines": 1,
       "coverage": "çok kaynaklı"
@@ -1058,8 +1050,10 @@
           ]
         }
       ],
-      "score": 43,
+      "score": 55,
       "evidenceIds": [
+        "86c5b32b6f85",
+        "14d8da4459d7",
         "e7b61af3b9a7",
         "e4b1b29d0bee",
         "3b125329e3ec",
@@ -1067,7 +1061,7 @@
         "1c507ec771c2",
         "3ea5364cde04"
       ],
-      "articleCount": 6,
+      "articleCount": 8,
       "sourceCount": 3,
       "stressHeadlines": 1,
       "coverage": "çok kaynaklı"
@@ -2122,7 +2116,7 @@
         }
       ],
       "status": "ok",
-      "fetchedAt": "2026-12-20T18:31:38+00:00",
+      "fetchedAt": "2026-12-20T22:29:34+00:00",
       "latest": {
         "date": "2026-12-18",
         "value": 51.4174
@@ -2137,7 +2131,7 @@
       "name": "BBC World",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-20T18:31:38+00:00",
+      "checkedAt": "2026-12-20T22:29:34+00:00",
       "count": 21
     },
     {
@@ -2145,23 +2139,23 @@
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-20T18:31:38+00:00",
-      "count": 20
+      "checkedAt": "2026-12-20T22:29:34+00:00",
+      "count": 18
     },
     {
       "id": "dw",
       "name": "DW",
       "url": "https://rss.dw.com/rdf/rss-en-world",
       "status": "ok",
-      "checkedAt": "2026-12-20T18:31:38+00:00",
-      "count": 11
+      "checkedAt": "2026-12-20T22:29:34+00:00",
+      "count": 12
     },
     {
       "id": "aljazeera",
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "status": "ok",
-      "checkedAt": "2026-12-20T18:31:38+00:00",
+      "checkedAt": "2026-12-20T22:29:34+00:00",
       "count": 25
     },
     {
@@ -2169,43 +2163,32 @@
       "name": "ECB",
       "url": "https://www.ecb.europa.eu/rss/press.html",
       "status": "ok",
-      "checkedAt": "2026-12-20T18:31:38+00:00",
+      "checkedAt": "2026-12-20T22:29:34+00:00",
       "count": 2
     }
   ],
   "analysis": {
-    "summary": "Arz kesilirse ithalat maliyeti artabilir; deniz geçişi kesintisi olursa enerji fiyatları ve taşımacılık maliyetleri yükselir.",
+    "summary": "Arz kesilirse ithalat maliyeti artabilir; deniz geçişi kesintisi olursa taşımacılık ve akaryakıt fiyatları yükselir.",
     "notes": [
       {
         "topic": "energy",
-        "text": "Enerji arzında veya deniz geçişlerinde teyit edilmiş kesinti, petrol ve navlun maliyetlerinde yukarı yönlü baskı yaratır.",
+        "text": "Enerji arzında veya deniz geçişinde teyit edilmiş kesinti olursa petrol ve navlun maliyetlerinde yukarı yönlü baskı bekliyoruz. Türkiye’de ilk yansıma akaryakıt, taşımacılık ve ithal girdi fiyatlarında görülür.",
         "evidenceIds": [
-          "54be0f56b19e"
-        ]
-      },
-      {
-        "topic": "energy",
-        "text": "Petrol fiyatlarındaki hareketin kalıcı hâle gelmesi, ithalat maliyetlerini ve cari açığı etkiler.",
-        "evidenceIds": [
+          "345090c3bc22",
+          "54be0f56b19e",
+          "e845eefc1ba8",
           "e0ec0ac7d944"
-        ]
-      },
-      {
-        "topic": "energy",
-        "text": "Iran bans sale of GTA 6 over violence and nudity konusu, enerji sektörü ile doğrudan ilişkili değildir; ekonomik etkisi göz ardı edilebilir.",
-        "evidenceIds": [
-          "e845eefc1ba8"
         ]
       }
     ],
     "status": "ok",
     "provider": "OpenRouter Free",
     "model": "nvidia/nemotron-3.5-lightning:free",
-    "generatedAt": "2026-12-20T18:31:38+00:00",
-    "fingerprint": "22ff2d8cd7d142d14b0dc3c777f9dabf0bb67f8c2ef0e18663ea7cbe83ddda42",
+    "generatedAt": "2026-12-20T22:29:34+00:00",
+    "fingerprint": "543683eabf1b374d3fe04212a2757279f1ea22e704ea17baa0d53bdf401c82fb",
     "requestedModel": "nvidia/nemotron-3.5-lightning:free",
     "usage": {
-      "totalTokens": 2968,
+      "totalTokens": 3067,
       "cost": 0
     }
   },
@@ -2708,13 +2691,13 @@
     {
       "date": "2026-12-20",
       "scores": {
-        "energy": 20,
+        "energy": 26,
         "rates": 5,
         "trade": 0,
-        "security": 43,
+        "security": 55,
         "climate": 0
       },
-      "articleCount": 78
+      "articleCount": 77
     }
   ],
   "editorial": {
@@ -2763,6 +2746,7 @@
       "Diplomatik gerilimi azaltan veya artıran somut adımlar."
     ],
     "evidenceIds": [
+      "345090c3bc22",
       "54be0f56b19e",
       "e845eefc1ba8",
       "e0ec0ac7d944"
