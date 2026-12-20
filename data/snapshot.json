@@ -1,8 +1,107 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T22:14:52+00:00",
+  "generatedAt": "2026-12-20T01:07:15+00:00",
   "windowHours": 72,
   "articles": [
+    {
+      "id": "07ecc2fba593",
+      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-20T00:49:44+00:00"
+    },
+    {
+      "id": "3e138837daec",
+      "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-20T00:05:33+00:00"
+    },
+    {
+      "id": "a97d2c744f45",
+      "title": "Anti-govt protests erupt in Israel",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-20T00:04:24+00:00"
+    },
+    {
+      "id": "24c7a86cd755",
+      "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-20T00:00:26+00:00"
+    },
+    {
+      "id": "3a4e2d341f6d",
+      "title": "Why has Nigeria’s national power grid crashed again?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-19T23:48:26+00:00"
+    },
+    {
+      "id": "998566222173",
+      "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+      "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-19T23:46:30+00:00"
+    },
+    {
+      "id": "50f39907c727",
+      "title": "Iran claims the US is arming dissidents. Is it true?",
+      "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-19T23:44:32+00:00"
+    },
+    {
+      "id": "52a94ab326dc",
+      "title": "UN set for caretaker leader: Here’s what we know",
+      "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-19T23:11:19+00:00"
+    },
+    {
+      "id": "165ba83e5fbe",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-19T23:05:29+00:00"
+    },
+    {
+      "id": "1b3e8ded6bd8",
+      "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
+      "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-19T22:11:36+00:00"
+    },
+    {
+      "id": "2c599a0661e8",
+      "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-19T22:00:39+00:00"
+    },
     {
       "id": "7384507ae6e3",
       "title": "Police fire tear gas as anti-government protests sweep France",
@@ -50,7 +149,7 @@
     },
     {
       "id": "ca1bb0eb06ce",
-      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
       "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "sourceId": "bbc-world",
@@ -202,15 +301,6 @@
       "publishedAt": "2026-12-19T16:49:00+00:00"
     },
     {
-      "id": "c353697f0d62",
-      "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-19T16:46:55+00:00"
-    },
-    {
       "id": "724ad37a6309",
       "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
       "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
@@ -218,78 +308,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-19T15:59:59+00:00"
-    },
-    {
-      "id": "565130d2cdb5",
-      "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-      "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-19T15:45:05+00:00"
-    },
-    {
-      "id": "f56e66025a1a",
-      "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-19T15:11:58+00:00"
-    },
-    {
-      "id": "0fb9fd63892c",
-      "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
-      "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-19T15:11:18+00:00"
-    },
-    {
-      "id": "52c2004a29bf",
-      "title": "Liverpool 2-1 Tottenham Hotspur: Premier League – as it happened",
-      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-19T14:30:00+00:00"
-    },
-    {
-      "id": "3e21f5a563b4",
-      "title": "Mahjong revival: Why young Americans are trading phones for tiles",
-      "url": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-19T14:28:08+00:00"
-    },
-    {
-      "id": "3c6e7900c830",
-      "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-19T14:07:34+00:00"
-    },
-    {
-      "id": "011dd3bb0418",
-      "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-19T13:41:45+00:00"
-    },
-    {
-      "id": "24f83a206383",
-      "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
-      "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-19T13:33:31+00:00"
     },
     {
       "id": "e9c0cb187b03",
@@ -391,15 +409,6 @@
       "publishedAt": "2026-12-19T04:47:47+00:00"
     },
     {
-      "id": "c2107ca730e0",
-      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-19T03:33:24+00:00"
-    },
-    {
       "id": "b30eb18dbf1d",
       "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
       "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
@@ -443,15 +452,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-19T00:12:39+00:00"
-    },
-    {
-      "id": "d43b938f40ff",
-      "title": "A little boy's thank you letter takes this Indian film to Oscars",
-      "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-19T00:01:55+00:00"
     },
     {
       "id": "75b3d6089092",
@@ -830,24 +830,6 @@
       "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-17T01:19:32+00:00"
-    },
-    {
-      "id": "237c3e6073d1",
-      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-17T00:18:13+00:00"
-    },
-    {
-      "id": "4f940f144c55",
-      "title": "How Trump's tariffs are reshaping Irish whiskey sales",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-17T00:01:02+00:00"
     }
   ],
   "topics": [
@@ -933,13 +915,15 @@
           ]
         }
       ],
-      "score": 4,
+      "score": 24,
       "evidenceIds": [
+        "24c7a86cd755",
+        "50f39907c727",
         "e0ec0ac7d944"
       ],
-      "articleCount": 1,
-      "sourceCount": 1,
-      "stressHeadlines": 0,
+      "articleCount": 3,
+      "sourceCount": 2,
+      "stressHeadlines": 1,
       "coverage": "sınırlı"
     },
     {
@@ -1020,7 +1004,7 @@
           ]
         }
       ],
-      "score": 13,
+      "score": 12,
       "evidenceIds": [
         "b3c0dd7ff87b",
         "1034956f8fa3",
@@ -1207,9 +1191,9 @@
       ],
       "score": 21,
       "evidenceIds": [
+        "24c7a86cd755",
         "1c507ec771c2",
-        "3ea5364cde04",
-        "24f83a206383"
+        "3ea5364cde04"
       ],
       "articleCount": 3,
       "sourceCount": 3,
@@ -2268,7 +2252,7 @@
         }
       ],
       "status": "ok",
-      "fetchedAt": "2026-12-19T22:14:52+00:00",
+      "fetchedAt": "2026-12-20T01:07:15+00:00",
       "latest": {
         "date": "2026-12-18",
         "value": 51.4174
@@ -2283,7 +2267,7 @@
       "name": "BBC World",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-19T22:14:52+00:00",
+      "checkedAt": "2026-12-20T01:07:15+00:00",
       "count": 22
     },
     {
@@ -2291,15 +2275,15 @@
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-19T22:14:52+00:00",
-      "count": 31
+      "checkedAt": "2026-12-20T01:07:15+00:00",
+      "count": 29
     },
     {
       "id": "dw",
       "name": "DW",
       "url": "https://rss.dw.com/rdf/rss-en-world",
       "status": "ok",
-      "checkedAt": "2026-12-19T22:14:52+00:00",
+      "checkedAt": "2026-12-20T01:07:15+00:00",
       "count": 13
     },
     {
@@ -2307,7 +2291,7 @@
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "status": "ok",
-      "checkedAt": "2026-12-19T22:14:52+00:00",
+      "checkedAt": "2026-12-20T01:07:15+00:00",
       "count": 25
     },
     {
@@ -2315,117 +2299,31 @@
       "name": "ECB",
       "url": "https://www.ecb.europa.eu/rss/press.html",
       "status": "ok",
-      "checkedAt": "2026-12-19T22:14:52+00:00",
+      "checkedAt": "2026-12-20T01:07:15+00:00",
       "count": 4
     }
   ],
   "analysis": {
-    "summary": "Arz kesilirse ithalat maliyeti artabilir. Bölgesel gerilim, ekonominin risk haritasını değiştiriyor.",
+    "summary": "Enerji arzında veya deniz geçişlerinde kesinti olursa fiyatlar ve taşımacılık maliyetleri artabilir; petrol fiyatlarındaki hareketin kalıcı hâle gelmesi durumunda enerji maliyeti enflasyon ve cari açığa baskı yaratabilir.",
     "notes": [
       {
-        "topic": "security",
-        "text": "Bölgesel çatışmalar, turizm ve ticaret kanallarını etkileyerek ekonomik risk haritasını değiştiriyor.",
-        "evidenceIds": [
-          "1c507ec771c2",
-          "3ea5364cde04",
-          "24f83a206383"
-        ]
-      },
-      {
         "topic": "energy",
-        "text": "Arz kesilirse ithalat maliyeti artabilir.",
+        "text": "Enerji arzında veya deniz geçişlerinde kesinti olursa fiyatlar ve taşımacılık maliyetleri artabilir; petrol fiyatlarındaki hareketin kalıcı hâle gelmesi durumunda enerji maliyeti enflasyon ve cari açığa baskı yaratabilir.",
         "evidenceIds": [
+          "24c7a86cd755",
+          "50f39907c727",
           "e0ec0ac7d944"
-        ]
-      },
-      {
-        "topic": "rates",
-        "text": "Faiz ve enflasyon kararları, bölgesel belirsizlik altında sürdürülebilir bir seyir izliyor.",
-        "evidenceIds": [
-          "b3c0dd7ff87b",
-          "1034956f8fa3",
-          "c818bcd65d19",
-          "15e8520af5cd",
-          "1c1867769806"
-        ]
-      },
-      {
-        "topic": "trade",
-        "text": "Ticaret akışları ve tedarik zinciri güvenliği, çatışma alanlarında temkinli bir seyir gösteriyor.",
-        "evidenceIds": [
-          "318da72b447d",
-          "8dce79769759"
-        ]
-      },
-      {
-        "topic": "climate",
-        "text": "İklim faktörleri, gıda güvenliğini ve enerji üretimini desteklemekle birlikte ekstra maliyet oluşturuyor.",
-        "evidenceIds": [
-          "298589d595d7"
         ]
       }
     ],
-    "editorial": {
-      "leadTopic": "security",
-      "headline": "Bölgesel gerilim, ekonominin risk haritasını değiştiriyor.",
-      "summary": "Çatışmanın yayılması risk iştahı, turizm ve ticaret kanallarını etkileyebilir. Bir haber başlığı olayın teyidi sayılmaz. Bölgesel yakınlık turizm, lojistik, sigorta ve risk primine yansıyabilir; her çatışmanın Türkiye etkisi aynı değildir.",
-      "intro": "Çatışma & güvenlik gündeminde kısa, orta ve uzun vadeli beklentilerimiz.",
-      "timeline": [
-        {
-          "id": "near",
-          "label": "KISA VADE",
-          "range": "İlk 2 hafta",
-          "title": "Kısa vadeli risk seyiri",
-          "text": "İlk iki haftada gerilim genişlerse bölgesel varlıklarda temkinli fiyatlama ve sigorta maliyetlerinde baskı bekliyoruz.",
-          "tags": [
-            "Enerji maliyeti",
-            "Enflasyon baskısı"
-          ]
-        },
-        {
-          "id": "medium",
-          "label": "ORTA VADE",
-          "range": "2 hafta – 3 ay",
-          "title": "Orta vadeli turizm ve ticaret",
-          "text": "Belirsizlik uzarsa turizm ve bölgesel ticaretin yavaşlamasını bekliyoruz. Türkiye’ye yansıma coğrafi yakınlığa ve lojistik güzergâhlara bağlı kalabilir.",
-          "tags": [
-            "Enflasyon baskısı",
-            "Tedarik baskısı"
-          ]
-        },
-        {
-          "id": "long",
-          "label": "UZUN VADE",
-          "range": "3 – 12 ay",
-          "title": "Uzun vadeli yatırım değişimi",
-          "text": "Kalıcı güvenlik riski şirketlerin yatırım ve tedarik planlarını değiştirebilir. Diplomatik normalleşme ertelenen yatırımın geri dönmesini destekleyebilir.",
-          "tags": [
-            "Tedarik baskısı",
-            "Finansman baskısı"
-          ]
-        }
-      ],
-      "watch": [
-        "Çatışmanın kapsamını değiştiren teyitli gelişmeler.",
-        "Diplomatik temasların ve ateşkesin seyri.",
-        "Bölgesel ticaret ve turizm akışlarındaki değişim."
-      ],
-      "evidenceIds": [
-        "1c507ec771c2",
-        "3ea5364cde04",
-        "24f83a206383"
-      ],
-      "events": [],
-      "origin": "free-ai"
-    },
     "status": "ok",
     "provider": "OpenRouter Free",
     "model": "nvidia/nemotron-3.5-lightning:free",
-    "generatedAt": "2026-12-19T22:14:52+00:00",
-    "fingerprint": "130103109dc5e96f8085db1c614f34faae4cffe36fb987c65d2f1d3b225e7e21",
+    "generatedAt": "2026-12-20T01:07:15+00:00",
+    "fingerprint": "c069f9dc2d45ffe02c10e040447f3917c584d11e5c3bfb31626f643cc2bb28ee",
     "requestedModel": "nvidia/nemotron-3.5-lightning:free",
     "usage": {
-      "totalTokens": 3443,
+      "totalTokens": 3201,
       "cost": 0
     }
   },
@@ -2924,20 +2822,31 @@
         "climate": 5
       },
       "articleCount": 94
+    },
+    {
+      "date": "2026-12-20",
+      "scores": {
+        "energy": 24,
+        "rates": 12,
+        "trade": 9,
+        "security": 21,
+        "climate": 5
+      },
+      "articleCount": 92
     }
   ],
   "editorial": {
-    "leadTopic": "security",
-    "headline": "Bölgesel gerilim, ekonominin risk haritasını değiştiriyor.",
-    "summary": "Çatışmanın yayılması risk iştahı, turizm ve ticaret kanallarını etkileyebilir. Bir haber başlığı olayın teyidi sayılmaz. Bölgesel yakınlık turizm, lojistik, sigorta ve risk primine yansıyabilir; her çatışmanın Türkiye etkisi aynı değildir.",
-    "intro": "Çatışma & güvenlik gündeminde kısa, orta ve uzun vadeli beklentilerimiz.",
+    "leadTopic": "energy",
+    "headline": "Enerji gündemi, maliyet beklentilerini öne çıkarıyor.",
+    "summary": "Arz veya deniz geçişi kesintisi, enerji fiyatları ve taşımacılık maliyetleri üzerinden ekonomiye yayılabilir. Enerji ithalat maliyeti ve cari açık üzerinde baskı oluşabilir; akaryakıt ve üretim maliyetleri etkilenebilir.",
+    "intro": "Enerji & jeopolitik gündeminde kısa, orta ve uzun vadeli beklentilerimiz.",
     "timeline": [
       {
         "id": "near",
         "label": "KISA VADE",
         "range": "İlk 2 hafta",
-        "title": "Kısa vadeli risk seyiri",
-        "text": "İlk iki haftada gerilim genişlerse bölgesel varlıklarda temkinli fiyatlama ve sigorta maliyetlerinde baskı bekliyoruz.",
+        "title": "İlk baskı enerji ve taşımacılıkta",
+        "text": "Gerilim sürerse petrol ve navlun maliyetlerinde yukarı yönlü baskı bekliyoruz. Türkiye’de ilk yansıma akaryakıt, taşımacılık ve ithal girdi fiyatlarında görülebilir.",
         "tags": [
           "Enerji maliyeti",
           "Enflasyon baskısı"
@@ -2947,8 +2856,8 @@
         "id": "medium",
         "label": "ORTA VADE",
         "range": "2 hafta – 3 ay",
-        "title": "Orta vadeli turizm ve ticaret",
-        "text": "Belirsizlik uzarsa turizm ve bölgesel ticaretin yavaşlamasını bekliyoruz. Türkiye’ye yansıma coğrafi yakınlığa ve lojistik güzergâhlara bağlı kalabilir.",
+        "title": "Maliyetler enflasyona yayılabilir",
+        "text": "Enerji fiyatları yüksek kalırsa maliyet baskısının üretici fiyatlarına ve cari dengeye taşınmasını bekliyoruz. Bu durum faiz indirimleri için alanı daraltabilir.",
         "tags": [
           "Enflasyon baskısı",
           "Tedarik baskısı"
@@ -2958,8 +2867,8 @@
         "id": "long",
         "label": "UZUN VADE",
         "range": "3 – 12 ay",
-        "title": "Uzun vadeli yatırım değişimi",
-        "text": "Kalıcı güvenlik riski şirketlerin yatırım ve tedarik planlarını değiştirebilir. Diplomatik normalleşme ertelenen yatırımın geri dönmesini destekleyebilir.",
+        "title": "Tedarik güvenliği öne çıkacak",
+        "text": "Uzayan belirsizlikte enerji tedarikini çeşitlendiren ve verimlilik yatırımı yapan şirketlerin avantaj kazanmasını bekliyoruz. Kalıcı normalleşme maliyet baskısını tersine çevirebilir.",
         "tags": [
           "Tedarik baskısı",
           "Finansman baskısı"
@@ -2967,17 +2876,17 @@
       }
     ],
     "watch": [
-      "Çatışmanın kapsamını değiştiren teyitli gelişmeler.",
-      "Diplomatik temasların ve ateşkesin seyri.",
-      "Bölgesel ticaret ve turizm akışlarındaki değişim."
+      "Enerji arzında veya deniz geçişlerinde teyit edilmiş kesinti.",
+      "Petrol fiyatlarındaki hareketin kalıcı hâle gelmesi.",
+      "Diplomatik gerilimi azaltan veya artıran somut adımlar."
     ],
     "evidenceIds": [
-      "1c507ec771c2",
-      "3ea5364cde04",
-      "24f83a206383"
+      "24c7a86cd755",
+      "50f39907c727",
+      "e0ec0ac7d944"
     ],
     "events": [],
-    "origin": "free-ai"
+    "origin": "rules"
   },
   "methodologyVersion": "1.0",
   "forecastStatus": "uncalibrated-scenarios",
