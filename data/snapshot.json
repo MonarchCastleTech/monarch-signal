@@ -1,8 +1,98 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T22:29:34+00:00",
+  "generatedAt": "2026-12-21T02:15:12+00:00",
   "windowHours": 72,
   "articles": [
+    {
+      "id": "27be052b666f",
+      "title": "US Senate passes chip export controls amid Nvidia scandal",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-21T01:46:28+00:00"
+    },
+    {
+      "id": "d3aeaec9719e",
+      "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-21T01:19:57+00:00"
+    },
+    {
+      "id": "2bb85888755a",
+      "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-21T00:51:23+00:00"
+    },
+    {
+      "id": "d458ad972417",
+      "title": "Cyberattack targets Libya’s government websites, disrupts services",
+      "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-21T00:37:47+00:00"
+    },
+    {
+      "id": "e15583c855fc",
+      "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+      "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-21T00:10:26+00:00"
+    },
+    {
+      "id": "dc2b0c93b5f8",
+      "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-21T00:00:00+00:00"
+    },
+    {
+      "id": "afc8ad9e57de",
+      "title": "Students narrowly escape university fire in Hama, Syria",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-20T23:46:22+00:00"
+    },
+    {
+      "id": "ffa5b27a0186",
+      "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-20T23:32:15+00:00"
+    },
+    {
+      "id": "ff1be823c78f",
+      "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+      "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-20T23:31:06+00:00"
+    },
+    {
+      "id": "cda8e56a3766",
+      "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+      "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-20T22:28:58+00:00"
+    },
     {
       "id": "47f6e141c0d8",
       "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
@@ -193,78 +283,6 @@
       "publishedAt": "2026-12-20T16:23:27+00:00"
     },
     {
-      "id": "6adb65f22249",
-      "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
-      "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-20T16:17:54+00:00"
-    },
-    {
-      "id": "f7e65e9df4ff",
-      "title": "Fourth baby dies from severe cold in Gaza",
-      "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-20T16:02:09+00:00"
-    },
-    {
-      "id": "41cbae907d6d",
-      "title": "Hidden In Plain Sight | True Crime Reports",
-      "url": "https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-20T15:58:26+00:00"
-    },
-    {
-      "id": "40f5844c49d4",
-      "title": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-20T15:57:23+00:00"
-    },
-    {
-      "id": "0f3b6af36dbc",
-      "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
-      "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-20T15:55:49+00:00"
-    },
-    {
-      "id": "e32a1c9f3a06",
-      "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
-      "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-20T15:40:39+00:00"
-    },
-    {
-      "id": "497a73eb2926",
-      "title": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
-      "url": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-20T15:38:12+00:00"
-    },
-    {
-      "id": "3b125329e3ec",
-      "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
-      "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-20T15:29:28+00:00"
-    },
-    {
       "id": "44705d057dd9",
       "title": "Vance calls out hecklers as he's booed at conservative conference",
       "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
@@ -272,24 +290,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-20T15:29:13+00:00"
-    },
-    {
-      "id": "54be0f56b19e",
-      "title": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
-      "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-20T15:16:10+00:00"
-    },
-    {
-      "id": "c6b183cbce83",
-      "title": "Rohingya ‘held for ransom’ on uninhabited Thai island",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-20T15:03:17+00:00"
     },
     {
       "id": "569c014d0dbc",
@@ -650,51 +650,6 @@
       "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-18T07:48:21+00:00"
-    },
-    {
-      "id": "7fdc2c0175a4",
-      "title": "Crypto thefts soar past $9bn to new high, researchers say",
-      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-18T02:13:28+00:00"
-    },
-    {
-      "id": "885e8ca9cdd3",
-      "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-18T00:42:47+00:00"
-    },
-    {
-      "id": "b6c5702e9675",
-      "title": "Amazon versus Walmart – the race for faster delivery",
-      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-18T00:02:50+00:00"
-    },
-    {
-      "id": "5d73c4159322",
-      "title": "Why some cyclists run red lights - and what could stop them",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-18T00:01:55+00:00"
-    },
-    {
-      "id": "f1201b9bb3b6",
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-17T23:22:33+00:00"
     }
   ],
   "topics": [
@@ -782,8 +737,8 @@
       ],
       "score": 26,
       "evidenceIds": [
+        "dc2b0c93b5f8",
         "345090c3bc22",
-        "54be0f56b19e",
         "e845eefc1ba8",
         "e0ec0ac7d944"
       ],
@@ -870,7 +825,7 @@
           ]
         }
       ],
-      "score": 5,
+      "score": 4,
       "evidenceIds": [
         "b3c0dd7ff87b",
         "1034956f8fa3",
@@ -962,12 +917,14 @@
           ]
         }
       ],
-      "score": 0,
-      "evidenceIds": [],
-      "articleCount": 0,
-      "sourceCount": 0,
+      "score": 8,
+      "evidenceIds": [
+        "27be052b666f"
+      ],
+      "articleCount": 1,
+      "sourceCount": 1,
       "stressHeadlines": 0,
-      "coverage": "veri yok"
+      "coverage": "sınırlı"
     },
     {
       "id": "security",
@@ -1050,20 +1007,19 @@
           ]
         }
       ],
-      "score": 55,
+      "score": 42,
       "evidenceIds": [
+        "dc2b0c93b5f8",
         "86c5b32b6f85",
         "14d8da4459d7",
         "e7b61af3b9a7",
         "e4b1b29d0bee",
-        "3b125329e3ec",
-        "54be0f56b19e",
         "1c507ec771c2",
         "3ea5364cde04"
       ],
-      "articleCount": 8,
+      "articleCount": 7,
       "sourceCount": 3,
-      "stressHeadlines": 1,
+      "stressHeadlines": 0,
       "coverage": "çok kaynaklı"
     },
     {
@@ -2116,7 +2072,7 @@
         }
       ],
       "status": "ok",
-      "fetchedAt": "2026-12-20T22:29:34+00:00",
+      "fetchedAt": "2026-12-21T02:15:12+00:00",
       "latest": {
         "date": "2026-12-18",
         "value": 51.4174
@@ -2131,7 +2087,7 @@
       "name": "BBC World",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-20T22:29:34+00:00",
+      "checkedAt": "2026-12-21T02:15:12+00:00",
       "count": 21
     },
     {
@@ -2139,15 +2095,15 @@
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-20T22:29:34+00:00",
-      "count": 18
+      "checkedAt": "2026-12-21T02:15:12+00:00",
+      "count": 13
     },
     {
       "id": "dw",
       "name": "DW",
       "url": "https://rss.dw.com/rdf/rss-en-world",
       "status": "ok",
-      "checkedAt": "2026-12-20T22:29:34+00:00",
+      "checkedAt": "2026-12-21T02:15:12+00:00",
       "count": 12
     },
     {
@@ -2155,7 +2111,7 @@
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "status": "ok",
-      "checkedAt": "2026-12-20T22:29:34+00:00",
+      "checkedAt": "2026-12-21T02:15:12+00:00",
       "count": 25
     },
     {
@@ -2163,19 +2119,19 @@
       "name": "ECB",
       "url": "https://www.ecb.europa.eu/rss/press.html",
       "status": "ok",
-      "checkedAt": "2026-12-20T22:29:34+00:00",
+      "checkedAt": "2026-12-21T02:15:12+00:00",
       "count": 2
     }
   ],
   "analysis": {
-    "summary": "Arz kesilirse ithalat maliyeti artabilir; deniz geçişi kesintisi olursa taşımacılık ve akaryakıt fiyatları yükselir.",
+    "summary": "Enerji fiyatları ve deniz geçişi riskleri, ekonomide maliyet baskısı yaratabilir; arz kesintileri ithalat maliyetlerini ve cari açığı etkiler.",
     "notes": [
       {
         "topic": "energy",
-        "text": "Enerji arzında veya deniz geçişinde teyit edilmiş kesinti olursa petrol ve navlun maliyetlerinde yukarı yönlü baskı bekliyoruz. Türkiye’de ilk yansıma akaryakıt, taşımacılık ve ithal girdi fiyatlarında görülür.",
+        "text": "Enerji arzında veya deniz geçişinde teyit edilmiş kesinti olursa petrol ve navlun maliyetlerinde yukarı yönlü baskı bekliyoruz; Türkiye’de akaryakıt ve ithal girdi fiyatları artabilir.",
         "evidenceIds": [
+          "dc2b0c93b5f8",
           "345090c3bc22",
-          "54be0f56b19e",
           "e845eefc1ba8",
           "e0ec0ac7d944"
         ]
@@ -2184,11 +2140,11 @@
     "status": "ok",
     "provider": "OpenRouter Free",
     "model": "nvidia/nemotron-3.5-lightning:free",
-    "generatedAt": "2026-12-20T22:29:34+00:00",
-    "fingerprint": "543683eabf1b374d3fe04212a2757279f1ea22e704ea17baa0d53bdf401c82fb",
+    "generatedAt": "2026-12-21T02:15:12+00:00",
+    "fingerprint": "1b5e331cc098a5dbdae60f068abcd43c623d326acf274f028c2c610416da1aa3",
     "requestedModel": "nvidia/nemotron-3.5-lightning:free",
     "usage": {
-      "totalTokens": 3067,
+      "totalTokens": 3109,
       "cost": 0
     }
   },
@@ -2698,6 +2654,17 @@
         "climate": 0
       },
       "articleCount": 77
+    },
+    {
+      "date": "2026-12-21",
+      "scores": {
+        "energy": 26,
+        "rates": 4,
+        "trade": 8,
+        "security": 42,
+        "climate": 0
+      },
+      "articleCount": 72
     }
   ],
   "editorial": {
@@ -2746,8 +2713,8 @@
       "Diplomatik gerilimi azaltan veya artıran somut adımlar."
     ],
     "evidenceIds": [
+      "dc2b0c93b5f8",
       "345090c3bc22",
-      "54be0f56b19e",
       "e845eefc1ba8",
       "e0ec0ac7d944"
     ],
