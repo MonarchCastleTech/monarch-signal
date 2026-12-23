@@ -1,8 +1,152 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T22:04:51+00:00",
+  "generatedAt": "2026-12-23T02:29:46+00:00",
   "windowHours": 72,
   "articles": [
+    {
+      "id": "1ddf08b9db5e",
+      "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+      "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-23T01:49:45+00:00"
+    },
+    {
+      "id": "e2afc0ec81b5",
+      "title": "Anti-Eisenkot government protests in Israel",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-23T01:48:47+00:00"
+    },
+    {
+      "id": "b818add29229",
+      "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-23T01:20:45+00:00"
+    },
+    {
+      "id": "f04a029f54fc",
+      "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+      "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-23T01:08:42+00:00"
+    },
+    {
+      "id": "cc091239ed23",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-23T01:08:35+00:00"
+    },
+    {
+      "id": "5968afeab454",
+      "title": "SpaceX completes historic double-catch of orbital rocket",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-23T00:47:26+00:00"
+    },
+    {
+      "id": "380ce1a60f5c",
+      "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+      "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-23T00:33:28+00:00"
+    },
+    {
+      "id": "2e12a124c957",
+      "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+      "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-23T00:18:25+00:00"
+    },
+    {
+      "id": "1427da063faf",
+      "title": "Why TV prices are beating inflation",
+      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-23T00:01:37+00:00"
+    },
+    {
+      "id": "30cada20ef36",
+      "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-23T00:00:00+00:00"
+    },
+    {
+      "id": "67e3626b4973",
+      "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-22T22:55:17+00:00"
+    },
+    {
+      "id": "3fd72f3bc721",
+      "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+      "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-22T22:36:31+00:00"
+    },
+    {
+      "id": "4190f56297c9",
+      "title": "Crane falls onto six-storey apartment building in Istanbul",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-22T22:17:06+00:00"
+    },
+    {
+      "id": "0a1681d17dc0",
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-22T22:17:03+00:00"
+    },
+    {
+      "id": "0e3b273edf94",
+      "title": "Mexico’s president condemns death of another Mexican in US ICE custody",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-22T22:13:39+00:00"
+    },
+    {
+      "id": "450d89312d1e",
+      "title": "More than 70 quarantined in Swiss border city after measles outbreak",
+      "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-22T22:06:12+00:00"
+    },
     {
       "id": "f8a551e97151",
       "title": "Share Energy set to increase electricity prices by 21%",
@@ -11,6 +155,15 @@
       "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-22T21:37:36+00:00"
+    },
+    {
+      "id": "7ee3d985ac15",
+      "title": "Maradona’s medical team sentenced over football legend’s death",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-22T21:34:26+00:00"
     },
     {
       "id": "58db67c5f5fa",
@@ -65,15 +218,6 @@
       "sourceId": "aljazeera",
       "domain": "aljazeera.com",
       "publishedAt": "2026-12-22T21:09:30+00:00"
-    },
-    {
-      "id": "cc091239ed23",
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-22T21:08:21+00:00"
     },
     {
       "id": "13241b79af62",
@@ -149,7 +293,7 @@
     },
     {
       "id": "1fe7bc3cb652",
-      "title": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
+      "title": "Live: Trump meets Israel’s Eisenkot, says ‘no immediate plan’ on Iran",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
       "source": "Al Jazeera",
       "sourceId": "aljazeera",
@@ -175,78 +319,6 @@
       "publishedAt": "2026-12-22T19:40:30+00:00"
     },
     {
-      "id": "cccbbd52f49c",
-      "title": "Jerusalem Daily: French FM visits Gaza crossing",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-22T19:39:23+00:00"
-    },
-    {
-      "id": "e9cb0009194b",
-      "title": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-22T19:30:41+00:00"
-    },
-    {
-      "id": "0d55fa71927a",
-      "title": "US FCC appeals a court ruling in Disney licence renewal dispute",
-      "url": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-22T19:25:15+00:00"
-    },
-    {
-      "id": "52c5b0a00604",
-      "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
-      "url": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-22T19:15:10+00:00"
-    },
-    {
-      "id": "1e546d75f72b",
-      "title": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
-      "url": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-22T18:47:59+00:00"
-    },
-    {
-      "id": "9255fbddb614",
-      "title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
-      "url": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-22T18:38:08+00:00"
-    },
-    {
-      "id": "8b71700adf84",
-      "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
-      "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-22T18:34:17+00:00"
-    },
-    {
-      "id": "39358ddd61a7",
-      "title": "France’s Macron proposes new multinational force in Lebanon",
-      "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-22T18:29:48+00:00"
-    },
-    {
       "id": "55c0adddc6e2",
       "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
       "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
@@ -265,15 +337,6 @@
       "publishedAt": "2026-12-22T17:58:06+00:00"
     },
     {
-      "id": "c2cc3390b87a",
-      "title": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
-      "url": "https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-22T17:50:37+00:00"
-    },
-    {
       "id": "8699d59e1b55",
       "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
       "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
@@ -281,24 +344,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-22T17:38:10+00:00"
-    },
-    {
-      "id": "63e2a090f8c6",
-      "title": "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine",
-      "url": "https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-22T17:30:41+00:00"
-    },
-    {
-      "id": "0e9a3e4dd818",
-      "title": "Israeli attacks kill five Palestinians across Gaza",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-22T17:15:14+00:00"
     },
     {
       "id": "ef4da0e18f39",
@@ -337,33 +382,6 @@
       "publishedAt": "2026-12-22T16:41:08+00:00"
     },
     {
-      "id": "ef5fa667f53f",
-      "title": "Maradona doctors given prison terms of up to 10 years over his death",
-      "url": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-22T16:40:36+00:00"
-    },
-    {
-      "id": "06c4d2891b64",
-      "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
-      "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-22T16:35:18+00:00"
-    },
-    {
-      "id": "ffad40c930ce",
-      "title": "Diego Maradona: The people’s anti-colonial footballer",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-22T16:03:58+00:00"
-    },
-    {
       "id": "3a9c9270505a",
       "title": "Festive 1p supermarket veg sale causes farmer fury",
       "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
@@ -398,15 +416,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-22T14:38:28+00:00"
-    },
-    {
-      "id": "0a1681d17dc0",
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-22T14:07:48+00:00"
     },
     {
       "id": "28153fedd68f",
@@ -794,24 +803,6 @@
       "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-20T06:47:12+00:00"
-    },
-    {
-      "id": "a800de3349ec",
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-20T00:40:33+00:00"
-    },
-    {
-      "id": "51712db92c1c",
-      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-      "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-20T00:16:54+00:00"
     }
   ],
   "topics": [
@@ -897,18 +888,21 @@
           ]
         }
       ],
-      "score": 40,
+      "score": 64,
       "evidenceIds": [
-        "13241b79af62",
-        "3e3d9ee946a0",
+        "1ddf08b9db5e",
+        "30cada20ef36",
         "0a1681d17dc0",
+        "13241b79af62",
+        "1fe7bc3cb652",
+        "3e3d9ee946a0",
         "1f93f831a08f",
         "d82e06ee1b16",
         "e845eefc1ba8"
       ],
-      "articleCount": 6,
+      "articleCount": 9,
       "sourceCount": 3,
-      "stressHeadlines": 2,
+      "stressHeadlines": 3,
       "coverage": "çok kaynaklı"
     },
     {
@@ -989,13 +983,14 @@
           ]
         }
       ],
-      "score": 5,
+      "score": 13,
       "evidenceIds": [
+        "1427da063faf",
         "db2f9ecb793e",
         "8c35ab384cf7"
       ],
-      "articleCount": 2,
-      "sourceCount": 1,
+      "articleCount": 3,
+      "sourceCount": 2,
       "stressHeadlines": 0,
       "coverage": "sınırlı"
     },
@@ -1080,7 +1075,7 @@
           ]
         }
       ],
-      "score": 17,
+      "score": 15,
       "evidenceIds": [
         "ef4da0e18f39",
         "fec9b71b41f2",
@@ -1172,8 +1167,10 @@
           ]
         }
       ],
-      "score": 71,
+      "score": 82,
       "evidenceIds": [
+        "2e12a124c957",
+        "30cada20ef36",
         "58db67c5f5fa",
         "13241b79af62",
         "52faab6fc072",
@@ -1184,9 +1181,9 @@
         "3e3d9ee946a0",
         "b5978ae94538"
       ],
-      "articleCount": 9,
+      "articleCount": 11,
       "sourceCount": 3,
-      "stressHeadlines": 1,
+      "stressHeadlines": 2,
       "coverage": "çok kaynaklı"
     },
     {
@@ -2235,7 +2232,7 @@
         }
       ],
       "status": "ok",
-      "fetchedAt": "2026-12-22T22:04:51+00:00",
+      "fetchedAt": "2026-12-23T02:29:46+00:00",
       "latest": {
         "date": "2026-12-22",
         "value": 51.4623
@@ -2250,15 +2247,15 @@
       "name": "BBC World",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-22T22:04:51+00:00",
-      "count": 29
+      "checkedAt": "2026-12-23T02:29:46+00:00",
+      "count": 28
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-22T22:04:51+00:00",
+      "checkedAt": "2026-12-23T02:29:46+00:00",
       "count": 23
     },
     {
@@ -2266,7 +2263,7 @@
       "name": "DW",
       "url": "https://rss.dw.com/rdf/rss-en-world",
       "status": "ok",
-      "checkedAt": "2026-12-22T22:04:51+00:00",
+      "checkedAt": "2026-12-23T02:29:46+00:00",
       "count": 13
     },
     {
@@ -2274,7 +2271,7 @@
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "status": "ok",
-      "checkedAt": "2026-12-22T22:04:51+00:00",
+      "checkedAt": "2026-12-23T02:29:46+00:00",
       "count": 25
     },
     {
@@ -2282,37 +2279,61 @@
       "name": "ECB",
       "url": "https://www.ecb.europa.eu/rss/press.html",
       "status": "ok",
-      "checkedAt": "2026-12-22T22:04:51+00:00",
+      "checkedAt": "2026-12-23T02:29:46+00:00",
       "count": 3
     }
   ],
   "analysis": {
-    "summary": "Arz kesilirse ithalat maliyeti artabilir; deniz geçişi kesintisi olursa taşımacılık ve akaryakıt fiyatları yükselir.",
+    "summary": "Arz kesilirse ithalat maliyeti artabilir; deniz geçişi kesintisi olursa akaryakıt fiyatları ve taşımacılık maliyetleri yükselir.",
     "notes": [
       {
         "topic": "energy",
-        "text": "Enerji arzında veya deniz geçişlerinde teyit edilmiş kesinti olursa petrol ve navlun maliyetlerinde yukarı yönlü baskı bekliyoruz. Türkiye’de ilk yansıma akaryakıt, taşımacılık ve ithal girdi fiyatlarında görülür.",
+        "text": "Enerji arzında veya deniz geçişlerinde teyit edilmiş kesinti olursa petrol ve navlun maliyetlerinde yukarı yönlü baskı bekliyoruz, bu da Türkiye’de akaryakıt ve taşımacılık fiyatlarını etkiler.",
         "evidenceIds": [
-          "13241b79af62",
-          "3e3d9ee946a0",
-          "0a1681d17dc0",
-          "1f93f831a08f",
-          "d82e06ee1b16"
+          "1ddf08b9db5e"
+        ]
+      },
+      {
+        "topic": "energy",
+        "text": "Petrol fiyatlarındaki hareketin kalıcı hâle gelmesi olursa maliyet baskısının üretici fiyatlarına ve cari dengeye taşınmasını bekliyoruz; bu durum faiz indirimleri için alanı daraltabilir.",
+        "evidenceIds": [
+          "30cada20ef36"
+        ]
+      },
+      {
+        "topic": "energy",
+        "text": "Diplomatik gerilimi azaltan veya artıran somut adımlar olursa enerji tedarik güvenliği ve fiyatlar üzerindeki etkisi değerlendirilir.",
+        "evidenceIds": [
+          "0a1681d17dc0"
+        ]
+      },
+      {
+        "topic": "energy",
+        "text": "Hegseth’in Iran konulu açıklamaları ve Senat kontrolü gelişmeleri, bölgesel belirsizliği artırabilir ve dolaylı olarak enerji pazarlarını etkileyebilir.",
+        "evidenceIds": [
+          "13241b79af62"
+        ]
+      },
+      {
+        "topic": "energy",
+        "text": "Trump ile Eisenkot’un Iran konulu görüşmesi ve 'no immediate plan' ifadesi, bölgesel istikrarlılık expectasyonlarını şekillendirebilir; ancak somut askeri adım olmaksızın fiyatlar kısa vadede stabil kalabilir.",
+        "evidenceIds": [
+          "1fe7bc3cb652"
         ]
       }
     ],
     "editorial": {
       "leadTopic": "energy",
-      "headline": "Enerji gündemi, maliyet beklentilerini öne çıkarıyor.",
-      "summary": "Arz veya deniz geçişi kesintisi, enerji fiyatları ve taşımacılık maliyetleri üzerinden ekonomiye yayılabilir. Enerji ithalat maliyeti ve cari açık üzerinde baskı oluşabilir; akaryakıt ve üretim maliyetleri etkilenebilir.",
+      "headline": "Enerji gündemi, maliyet beklentilerini öne çıkarıyor",
+      "summary": "Arz veya deniz geçişi kesintisi, enerji fiyatları ve taşımacılık maliyetleri üzerinden ekonomiye yayılıyor. Enerji ithalat maliyeti ve cari açık üzerinde baskı oluşuyor; akaryakıt ve üretim maliyetleri artıyor.",
       "intro": "Enerji & jeopolitik gündeminde kısa, orta ve uzun vadeli beklentilerimiz.",
       "timeline": [
         {
           "id": "near",
           "label": "KISA VADE",
           "range": "İlk 2 hafta",
-          "title": "Kısa vadeli beklentinin başlığı",
-          "text": "İlk iki haftada enerji arzında veya deniz geçişlerinde kesinti olursa akaryakıt ve taşımacılık fiyatlarında yukarı yönlü baskı bekliyoruz.",
+          "title": "Kısa vadeli baskı",
+          "text": "İlk iki haftada gerilim sürerse petrol ve navlun maliyetlerinde yukarı yönlü baskı; Türkiye’de akaryakıt ve taşımacılık fiyatları ilk yansıma yapıyor.",
           "tags": [
             "Enerji maliyeti",
             "Enflasyon baskısı"
@@ -2322,8 +2343,8 @@
           "id": "medium",
           "label": "ORTA VADE",
           "range": "2 hafta – 3 ay",
-          "title": "Orta vadeli beklentinin başlığı",
-          "text": "İki hafta ile üç ayda enerji fiyatları yüksek kalırsa maliyet baskısının üretici fiyatlarına ve cari dengeye taşınmasını bekliyoruz.",
+          "title": "Orta vadeli yayılım",
+          "text": "İki hafta ile üç ayda enerji fiyatları yüksek kalırsa maliyet baskısının üretici fiyatlarına ve cari dengeye taşınmasını; bu durum faiz indirimleri için alanı daraltabilir.",
           "tags": [
             "Enflasyon baskısı",
             "Tedarik baskısı"
@@ -2333,8 +2354,8 @@
           "id": "long",
           "label": "UZUN VADE",
           "range": "3 – 12 ay",
-          "title": "Uzun vadeli beklentinin başlığı",
-          "text": "Üç ile on iki ayda enerji tedarikini çeşitlandırmayan ve verimlilik yatırımı yapan şirketlerin maliyet baskısı altında kalacağını, çeşitleyenlerin ise avantaj kazanacağını bekliyoruz.",
+          "title": "Uzun vadeli güvenlik",
+          "text": "Üç ile on iki ayda enerji tedarikini çeşitlendiren ve verimlilik yatırımı yapan şirketlerin avantaj kazanılması; kalıcı normalleşme maliyet baskısını tersine çevirebilir.",
           "tags": [
             "Tedarik baskısı",
             "Finansman baskısı"
@@ -2342,16 +2363,16 @@
         }
       ],
       "watch": [
-        "Enerji arzında veya deniz geçişlerinde teyit edilmiş kesinti.",
-        "Petrol fiyatlarındaki hareketin kalıcı hâle gelmesi.",
-        "Diplomatik gerilimi azaltan somut adımlar."
+        "Enerji arzında veya deniz geçişlerinde teyit edilmiş kesinti",
+        "Petrol fiyatlarındaki hareketin kalıcı hâle gelmesi",
+        "Diplomatik gerilimi azaltan veya artıran somut adımlar"
       ],
       "evidenceIds": [
-        "13241b79af62",
-        "3e3d9ee946a0",
+        "1ddf08b9db5e",
+        "30cada20ef36",
         "0a1681d17dc0",
-        "1f93f831a08f",
-        "d82e06ee1b16"
+        "13241b79af62",
+        "1fe7bc3cb652"
       ],
       "events": [],
       "origin": "free-ai"
@@ -2359,11 +2380,11 @@
     "status": "ok",
     "provider": "OpenRouter Free",
     "model": "nvidia/nemotron-3.5-lightning:free",
-    "generatedAt": "2026-12-22T22:04:51+00:00",
-    "fingerprint": "2ee8d639d2fbd0376b04869e39772f657f41e0a50543891faec13efdf0563135",
+    "generatedAt": "2026-12-23T02:29:46+00:00",
+    "fingerprint": "c08c490270683f8b52b196b950711e2f3e4a6fe63c3070a7f222b8eab99b2d40",
     "requestedModel": "nvidia/nemotron-3.5-lightning:free",
     "usage": {
-      "totalTokens": 3384,
+      "totalTokens": 3844,
       "cost": 0
     }
   },
@@ -2895,20 +2916,31 @@
         "climate": 0
       },
       "articleCount": 90
+    },
+    {
+      "date": "2026-12-23",
+      "scores": {
+        "energy": 64,
+        "rates": 13,
+        "trade": 15,
+        "security": 82,
+        "climate": 0
+      },
+      "articleCount": 89
     }
   ],
   "editorial": {
     "leadTopic": "energy",
-    "headline": "Enerji gündemi, maliyet beklentilerini öne çıkarıyor.",
-    "summary": "Arz veya deniz geçişi kesintisi, enerji fiyatları ve taşımacılık maliyetleri üzerinden ekonomiye yayılabilir. Enerji ithalat maliyeti ve cari açık üzerinde baskı oluşabilir; akaryakıt ve üretim maliyetleri etkilenebilir.",
+    "headline": "Enerji gündemi, maliyet beklentilerini öne çıkarıyor",
+    "summary": "Arz veya deniz geçişi kesintisi, enerji fiyatları ve taşımacılık maliyetleri üzerinden ekonomiye yayılıyor. Enerji ithalat maliyeti ve cari açık üzerinde baskı oluşuyor; akaryakıt ve üretim maliyetleri artıyor.",
     "intro": "Enerji & jeopolitik gündeminde kısa, orta ve uzun vadeli beklentilerimiz.",
     "timeline": [
       {
         "id": "near",
         "label": "KISA VADE",
         "range": "İlk 2 hafta",
-        "title": "Kısa vadeli beklentinin başlığı",
-        "text": "İlk iki haftada enerji arzında veya deniz geçişlerinde kesinti olursa akaryakıt ve taşımacılık fiyatlarında yukarı yönlü baskı bekliyoruz.",
+        "title": "Kısa vadeli baskı",
+        "text": "İlk iki haftada gerilim sürerse petrol ve navlun maliyetlerinde yukarı yönlü baskı; Türkiye’de akaryakıt ve taşımacılık fiyatları ilk yansıma yapıyor.",
         "tags": [
           "Enerji maliyeti",
           "Enflasyon baskısı"
@@ -2918,8 +2950,8 @@
         "id": "medium",
         "label": "ORTA VADE",
         "range": "2 hafta – 3 ay",
-        "title": "Orta vadeli beklentinin başlığı",
-        "text": "İki hafta ile üç ayda enerji fiyatları yüksek kalırsa maliyet baskısının üretici fiyatlarına ve cari dengeye taşınmasını bekliyoruz.",
+        "title": "Orta vadeli yayılım",
+        "text": "İki hafta ile üç ayda enerji fiyatları yüksek kalırsa maliyet baskısının üretici fiyatlarına ve cari dengeye taşınmasını; bu durum faiz indirimleri için alanı daraltabilir.",
         "tags": [
           "Enflasyon baskısı",
           "Tedarik baskısı"
@@ -2929,8 +2961,8 @@
         "id": "long",
         "label": "UZUN VADE",
         "range": "3 – 12 ay",
-        "title": "Uzun vadeli beklentinin başlığı",
-        "text": "Üç ile on iki ayda enerji tedarikini çeşitlandırmayan ve verimlilik yatırımı yapan şirketlerin maliyet baskısı altında kalacağını, çeşitleyenlerin ise avantaj kazanacağını bekliyoruz.",
+        "title": "Uzun vadeli güvenlik",
+        "text": "Üç ile on iki ayda enerji tedarikini çeşitlendiren ve verimlilik yatırımı yapan şirketlerin avantaj kazanılması; kalıcı normalleşme maliyet baskısını tersine çevirebilir.",
         "tags": [
           "Tedarik baskısı",
           "Finansman baskısı"
@@ -2938,16 +2970,16 @@
       }
     ],
     "watch": [
-      "Enerji arzında veya deniz geçişlerinde teyit edilmiş kesinti.",
-      "Petrol fiyatlarındaki hareketin kalıcı hâle gelmesi.",
-      "Diplomatik gerilimi azaltan somut adımlar."
+      "Enerji arzında veya deniz geçişlerinde teyit edilmiş kesinti",
+      "Petrol fiyatlarındaki hareketin kalıcı hâle gelmesi",
+      "Diplomatik gerilimi azaltan veya artıran somut adımlar"
     ],
     "evidenceIds": [
-      "13241b79af62",
-      "3e3d9ee946a0",
+      "1ddf08b9db5e",
+      "30cada20ef36",
       "0a1681d17dc0",
-      "1f93f831a08f",
-      "d82e06ee1b16"
+      "13241b79af62",
+      "1fe7bc3cb652"
     ],
     "events": [],
     "origin": "free-ai"
