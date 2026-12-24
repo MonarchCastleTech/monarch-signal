@@ -1,8 +1,134 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T23:07:00+00:00",
+  "generatedAt": "2026-12-24T03:23:07+00:00",
   "windowHours": 72,
   "articles": [
+    {
+      "id": "7342261b95e5",
+      "title": "Can West Africa stay economically united after the Sahel split?",
+      "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-24T02:33:44+00:00"
+    },
+    {
+      "id": "ef2867de47db",
+      "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+      "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-24T02:10:17+00:00"
+    },
+    {
+      "id": "1fee593813a4",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-24T01:46:12+00:00"
+    },
+    {
+      "id": "91880418d417",
+      "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+      "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-24T01:12:41+00:00"
+    },
+    {
+      "id": "deeff4184ca1",
+      "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-24T00:40:39+00:00"
+    },
+    {
+      "id": "f99aebdee47e",
+      "title": "US and China agree to extend trade truce by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-24T00:39:29+00:00"
+    },
+    {
+      "id": "67114f77d752",
+      "title": "US and China extend trade truce by 6 months, Trump administration says",
+      "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-24T00:30:20+00:00"
+    },
+    {
+      "id": "0a3f14d2276c",
+      "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+      "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-24T00:01:20+00:00"
+    },
+    {
+      "id": "27c9a72ddd6d",
+      "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-24T00:00:00+00:00"
+    },
+    {
+      "id": "8337105d8130",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-23T23:54:02+00:00"
+    },
+    {
+      "id": "372e38209452",
+      "title": "Myanmar to pause offensives over Christmas as air strikes continue",
+      "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-23T23:37:15+00:00"
+    },
+    {
+      "id": "0f6a4628cfd5",
+      "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+      "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-23T23:36:16+00:00"
+    },
+    {
+      "id": "19ecc984561b",
+      "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-23T23:23:27+00:00"
+    },
+    {
+      "id": "dc09794f8c54",
+      "title": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-23T23:08:24+00:00"
+    },
     {
       "id": "034e46da2463",
       "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
@@ -38,15 +164,6 @@
       "sourceId": "aljazeera",
       "domain": "aljazeera.com",
       "publishedAt": "2026-12-23T22:32:54+00:00"
-    },
-    {
-      "id": "1fee593813a4",
-      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-23T22:16:20+00:00"
     },
     {
       "id": "f30bbb98660e",
@@ -148,6 +265,15 @@
       "publishedAt": "2026-12-23T20:01:07+00:00"
     },
     {
+      "id": "7ba56915c556",
+      "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-23T19:55:03+00:00"
+    },
+    {
       "id": "ae401d3e6b6b",
       "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
       "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
@@ -166,78 +292,6 @@
       "publishedAt": "2026-12-23T19:48:32+00:00"
     },
     {
-      "id": "7f28696aef8e",
-      "title": "US confirms death of Mahmood Habibi after more than four years missing",
-      "url": "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-23T19:40:49+00:00"
-    },
-    {
-      "id": "0bc61225a504",
-      "title": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
-      "url": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-23T19:34:01+00:00"
-    },
-    {
-      "id": "11b9af58bd54",
-      "title": "Cristiano Ronaldo goal helps Al-Nassr beat Al-Ahli to win Saudi Super Cup",
-      "url": "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-23T19:33:44+00:00"
-    },
-    {
-      "id": "3d2775943b29",
-      "title": "Six killed in South Africa by lightning strike during football match",
-      "url": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-23T19:19:48+00:00"
-    },
-    {
-      "id": "7055c17b3f47",
-      "title": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-23T19:10:14+00:00"
-    },
-    {
-      "id": "8243c276991b",
-      "title": "England’s Ollie Robinson named cricket’s world number one Test bowler",
-      "url": "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-23T19:01:05+00:00"
-    },
-    {
-      "id": "a33c1e745613",
-      "title": "World’s richest man Elon Musk increases his wealth by $203bn in 2026",
-      "url": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-23T18:55:34+00:00"
-    },
-    {
-      "id": "0d6e6da296ac",
-      "title": "US new home sales hit four-year low amid mortgage rate spike",
-      "url": "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-23T18:53:07+00:00"
-    },
-    {
       "id": "bdba94081f3f",
       "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
@@ -245,33 +299,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-23T18:43:15+00:00"
-    },
-    {
-      "id": "3b48df5dfba1",
-      "title": "IBU ban on Russian athletes remains in place after CAS ruling",
-      "url": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-23T18:39:31+00:00"
-    },
-    {
-      "id": "efe55fa58f29",
-      "title": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
-      "url": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-23T18:27:32+00:00"
-    },
-    {
-      "id": "7a442a41a456",
-      "title": "Argentina approves tax breaks to attract AI data centre investment",
-      "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-23T17:36:55+00:00"
     },
     {
       "id": "5ab5541b1ecb",
@@ -571,15 +598,6 @@
       "publishedAt": "2026-12-22T20:13:34+00:00"
     },
     {
-      "id": "3c3e1f9c0511",
-      "title": "What we know about Ukraine's new ballistic missile",
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-22T20:04:03+00:00"
-    },
-    {
       "id": "ccd3ffa670ca",
       "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
       "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-rdf",
@@ -596,15 +614,6 @@
       "sourceId": "dw",
       "domain": "dw.com",
       "publishedAt": "2026-12-22T16:42:00+00:00"
-    },
-    {
-      "id": "09478b043a19",
-      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-22T16:41:08+00:00"
     },
     {
       "id": "3a9c9270505a",
@@ -668,15 +677,6 @@
       "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-22T10:12:07+00:00"
-    },
-    {
-      "id": "080955dad6d0",
-      "title": "India bans foreigners from joining anti-government protests",
-      "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-22T07:46:08+00:00"
     },
     {
       "id": "f05ab48350c2",
@@ -794,33 +794,6 @@
       "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-21T05:49:49+00:00"
-    },
-    {
-      "id": "d9a236ece9cf",
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-21T00:43:14+00:00"
-    },
-    {
-      "id": "5f9cc8c3dc6e",
-      "title": "We're optimistic about the new Spanish government",
-      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-21T00:27:51+00:00"
-    },
-    {
-      "id": "8c35ab384cf7",
-      "title": "Philip R. Lane: The December 2026 monetary policy decision",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
-      "source": "ECB",
-      "sourceId": "ecb",
-      "domain": "ecb.europa.eu",
-      "publishedAt": "2026-12-21T00:00:00+00:00"
     }
   ],
   "topics": [
@@ -906,17 +879,18 @@
           ]
         }
       ],
-      "score": 33,
+      "score": 41,
       "evidenceIds": [
+        "27c9a72ddd6d",
         "02784bfd5bbc",
         "ae401d3e6b6b",
         "c028a66f99a5",
         "0a1681d17dc0",
         "3e3d9ee946a0"
       ],
-      "articleCount": 5,
+      "articleCount": 6,
       "sourceCount": 3,
-      "stressHeadlines": 1,
+      "stressHeadlines": 2,
       "coverage": "çok kaynaklı"
     },
     {
@@ -997,11 +971,11 @@
           ]
         }
       ],
-      "score": 7,
+      "score": 12,
       "evidenceIds": [
+        "7ba56915c556",
         "1427da063faf",
-        "db2f9ecb793e",
-        "8c35ab384cf7"
+        "db2f9ecb793e"
       ],
       "articleCount": 3,
       "sourceCount": 2,
@@ -1089,12 +1063,14 @@
           ]
         }
       ],
-      "score": 8,
+      "score": 23,
       "evidenceIds": [
+        "f99aebdee47e",
+        "67114f77d752",
         "f9ee443df4d0"
       ],
-      "articleCount": 1,
-      "sourceCount": 1,
+      "articleCount": 3,
+      "sourceCount": 2,
       "stressHeadlines": 0,
       "coverage": "sınırlı"
     },
@@ -1179,8 +1155,10 @@
           ]
         }
       ],
-      "score": 65,
+      "score": 68,
       "evidenceIds": [
+        "27c9a72ddd6d",
+        "19ecc984561b",
         "555f28c8ca98",
         "d9fd312b7ea4",
         "bdba94081f3f",
@@ -1188,14 +1166,13 @@
         "0d2644f14616",
         "1ad382c5d0a6",
         "52faab6fc072",
-        "3c3e1f9c0511",
         "b01a7779d484",
         "3e3d9ee946a0",
         "b5978ae94538"
       ],
-      "articleCount": 11,
+      "articleCount": 12,
       "sourceCount": 3,
-      "stressHeadlines": 2,
+      "stressHeadlines": 1,
       "coverage": "çok kaynaklı"
     },
     {
@@ -2244,7 +2221,7 @@
         }
       ],
       "status": "ok",
-      "fetchedAt": "2026-12-23T23:07:00+00:00",
+      "fetchedAt": "2026-12-24T03:23:07+00:00",
       "latest": {
         "date": "2026-12-23",
         "value": 51.4632
@@ -2259,7 +2236,7 @@
       "name": "BBC World",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-23T23:07:00+00:00",
+      "checkedAt": "2026-12-24T03:23:07+00:00",
       "count": 28
     },
     {
@@ -2267,15 +2244,15 @@
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-23T23:07:00+00:00",
-      "count": 25
+      "checkedAt": "2026-12-24T03:23:07+00:00",
+      "count": 24
     },
     {
       "id": "dw",
       "name": "DW",
       "url": "https://rss.dw.com/rdf/rss-en-world",
       "status": "ok",
-      "checkedAt": "2026-12-23T23:07:00+00:00",
+      "checkedAt": "2026-12-24T03:23:07+00:00",
       "count": 12
     },
     {
@@ -2283,7 +2260,7 @@
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "status": "ok",
-      "checkedAt": "2026-12-23T23:07:00+00:00",
+      "checkedAt": "2026-12-24T03:23:07+00:00",
       "count": 25
     },
     {
@@ -2291,58 +2268,101 @@
       "name": "ECB",
       "url": "https://www.ecb.europa.eu/rss/press.html",
       "status": "ok",
-      "checkedAt": "2026-12-23T23:07:00+00:00",
-      "count": 3
+      "checkedAt": "2026-12-24T03:23:07+00:00",
+      "count": 2
     }
   ],
   "analysis": {
-    "summary": "Arz kesilirse ithalat maliyeti artabilir; deniz geçişi kesintisi olursa akaryakıt ve taşımacılık fiyatları yükselir.",
+    "summary": "Enerji fiyatları ve jeopolitik riskler, maliyet beklentilerini öne çıkarıyor. Arz kesintisi olursa ithalat maliyeti ve akaryakıt fiyatları artabilir; bu durum enflasyon baskısı yaratabilir.",
     "notes": [
       {
         "topic": "energy",
-        "text": "Petrol ve navlun maliyetlerinde yukarı yönlü baskı; Türkiye’de akaryakıt ve ithal girdi fiyatlarında ilk yansıma görülür.",
+        "text": "Iran ve Houthi hareketi ile ilgili jeopolitik gerilim, petrol arzı ve deniz geçişi risklerine yol açabilir. Bu durum ithalat maliyetlerini ve akaryakıt fiyatlarını yukarı yönlü etkileyebilir.",
         "evidenceIds": [
+          "27c9a72ddd6d",
           "ae401d3e6b6b"
         ]
       },
       {
-        "topic": "energy",
-        "text": "Enerji fiyatları yüksek kalırsa maliyet baskısının üretici fiyatlarına ve cari dengeye taşınması beklenir.",
+        "topic": "rates",
+        "text": "Enflasyon baskısının devamı olursa, merkezi bankaların faiz indirim hızı yavaşlayıp maliyet artışı riskini tetikleyebilir.",
         "evidenceIds": [
-          "02784bfd5bbc"
+          "7ba56915c556",
+          "db2f9ecb793e"
         ]
       },
       {
-        "topic": "energy",
-        "text": "Uzanan belirsizlikte enerji tedarikini çeşitlendiren ve verimlilik yatırımı yapan şirketlerin avantaj kazanılması beklenir.",
+        "topic": "trade",
+        "text": "US ve Çin arasında 6 aylik ticaret trücü uzatması, jeopolitik belirsizliği azaltabilir ve enerji talep akışlarını normalize edebilir.",
         "evidenceIds": [
-          "3e3d9ee946a0"
-        ]
-      },
-      {
-        "topic": "energy",
-        "text": "İran‑İsrail gerilimi yükselirse ithalat rotaları ve fiyatlar etkilenebilir.",
-        "evidenceIds": [
-          "02784bfd5bbc",
-          "3e3d9ee946a0"
-        ]
-      },
-      {
-        "topic": "energy",
-        "text": "Deniz geçişlerinde teyit edilmiş kesinti olursa enerji fiyatları ve taşımacılık maliyetleri yükselir.",
-        "evidenceIds": [
-          "ae401d3e6b6b"
+          "f99aebdee47e",
+          "67114f77d752"
         ]
       }
     ],
+    "editorial": {
+      "leadTopic": "energy",
+      "headline": "Enerji fiyatları, maliyet beklentilerini öne çıkarıyor",
+      "summary": "Arz veya deniz geçişi kesintisi, enerji fiyatları ve taşımacılık maliyetleri üzerinden ekonomiye yayılıyor. ithalat maliyeti ve cari açık üzerinde baskı oluşabilir; akaryakıt ve üretim maliyetleri etkilenebilir.",
+      "intro": "Enerji & jeopolitik gündeminde kısa, orta ve uzun vadeli beklentilerimiz.",
+      "timeline": [
+        {
+          "id": "near",
+          "label": "KISA VADE",
+          "range": "İlk 2 hafta",
+          "title": "Kısa vadeli baskı",
+          "text": "İlk 2 hafta içinde jeopolitik gelişmeler ve deniz geçişi riskleri akaryakıt fiyatlarında yukarı yönlü baskı yaratabilir. Türkiye’de ilk yansıma yakıt ve taşımacılık maliyetlerinde görülür.",
+          "tags": [
+            "Enerji maliyeti",
+            "Enflasyon baskısı"
+          ]
+        },
+        {
+          "id": "medium",
+          "label": "ORTA VADE",
+          "range": "2 hafta – 3 ay",
+          "title": "Orta vadeli yayılım",
+          "text": "2 hafta ile 3 ay arasında enerji fiyatlarının yüksek kalması, üretici fiyatlarına ve cari dengeye maliyet baskısı olarak taşınmasını bekliyoruz. Bu durum faiz indirimleri için alanı daraltabilir.",
+          "tags": [
+            "Enflasyon baskısı",
+            "Tedarik baskısı"
+          ]
+        },
+        {
+          "id": "long",
+          "label": "UZUN VADE",
+          "range": "3 – 12 ay",
+          "title": "Uzun vadeli güvenlik",
+          "text": "3 ile 12 ay arasında enerji tedarikini çeşitlendiren ve verimlilik yatırımı yapan şirketlerin avantaj kazanmasını bekliyoruz. Kalıcı normalleşme maliyet baskısını tersine çevirebilir.",
+          "tags": [
+            "Tedarik baskısı",
+            "Finansman baskısı"
+          ]
+        }
+      ],
+      "watch": [
+        "Enerji arzında veya deniz geçişlerinde teyit edilmiş kesinti",
+        "Petrol fiyatlarındaki hareketin kalıcı hâle gelmesi",
+        "Diplomatik gerilimi azaltan somut adımlar"
+      ],
+      "evidenceIds": [
+        "27c9a72ddd6d",
+        "02784bfd5bbc",
+        "ae401d3e6b6b",
+        "c028a66f99a5",
+        "0a1681d17dc0"
+      ],
+      "events": [],
+      "origin": "free-ai"
+    },
     "status": "ok",
     "provider": "OpenRouter Free",
     "model": "nvidia/nemotron-3.5-lightning:free",
-    "generatedAt": "2026-12-23T23:07:00+00:00",
-    "fingerprint": "d9fcbf11947099ab118735d24e4054314509592de15531392c8d011e411a3ffc",
+    "generatedAt": "2026-12-24T03:23:07+00:00",
+    "fingerprint": "bbb5d6ac9c9421fda31b32d95f4c80de8f5b23fdf9e098080069ae89403b8bec",
     "requestedModel": "nvidia/nemotron-3.5-lightning:free",
     "usage": {
-      "totalTokens": 3399,
+      "totalTokens": 3688,
       "cost": 0
     }
   },
@@ -2885,20 +2905,31 @@
         "climate": 0
       },
       "articleCount": 91
+    },
+    {
+      "date": "2026-12-24",
+      "scores": {
+        "energy": 41,
+        "rates": 12,
+        "trade": 23,
+        "security": 68,
+        "climate": 0
+      },
+      "articleCount": 88
     }
   ],
   "editorial": {
     "leadTopic": "energy",
-    "headline": "Enerji gündemi, maliyet beklentilerini öne çıkarıyor.",
-    "summary": "Arz veya deniz geçişi kesintisi, enerji fiyatları ve taşımacılık maliyetleri üzerinden ekonomiye yayılabilir. Enerji ithalat maliyeti ve cari açık üzerinde baskı oluşabilir; akaryakıt ve üretim maliyetleri etkilenebilir.",
+    "headline": "Enerji fiyatları, maliyet beklentilerini öne çıkarıyor",
+    "summary": "Arz veya deniz geçişi kesintisi, enerji fiyatları ve taşımacılık maliyetleri üzerinden ekonomiye yayılıyor. ithalat maliyeti ve cari açık üzerinde baskı oluşabilir; akaryakıt ve üretim maliyetleri etkilenebilir.",
     "intro": "Enerji & jeopolitik gündeminde kısa, orta ve uzun vadeli beklentilerimiz.",
     "timeline": [
       {
         "id": "near",
         "label": "KISA VADE",
         "range": "İlk 2 hafta",
-        "title": "İlk baskı enerji ve taşımacılıkta",
-        "text": "Gerilim sürerse petrol ve navlun maliyetlerinde yukarı yönlü baskı bekliyoruz. Türkiye’de ilk yansıma akaryakıt, taşımacılık ve ithal girdi fiyatlarında görülebilir.",
+        "title": "Kısa vadeli baskı",
+        "text": "İlk 2 hafta içinde jeopolitik gelişmeler ve deniz geçişi riskleri akaryakıt fiyatlarında yukarı yönlü baskı yaratabilir. Türkiye’de ilk yansıma yakıt ve taşımacılık maliyetlerinde görülür.",
         "tags": [
           "Enerji maliyeti",
           "Enflasyon baskısı"
@@ -2908,8 +2939,8 @@
         "id": "medium",
         "label": "ORTA VADE",
         "range": "2 hafta – 3 ay",
-        "title": "Maliyetler enflasyona yayılabilir",
-        "text": "Enerji fiyatları yüksek kalırsa maliyet baskısının üretici fiyatlarına ve cari dengeye taşınmasını bekliyoruz. Bu durum faiz indirimleri için alanı daraltabilir.",
+        "title": "Orta vadeli yayılım",
+        "text": "2 hafta ile 3 ay arasında enerji fiyatlarının yüksek kalması, üretici fiyatlarına ve cari dengeye maliyet baskısı olarak taşınmasını bekliyoruz. Bu durum faiz indirimleri için alanı daraltabilir.",
         "tags": [
           "Enflasyon baskısı",
           "Tedarik baskısı"
@@ -2919,8 +2950,8 @@
         "id": "long",
         "label": "UZUN VADE",
         "range": "3 – 12 ay",
-        "title": "Tedarik güvenliği öne çıkacak",
-        "text": "Uzayan belirsizlikte enerji tedarikini çeşitlendiren ve verimlilik yatırımı yapan şirketlerin avantaj kazanmasını bekliyoruz. Kalıcı normalleşme maliyet baskısını tersine çevirebilir.",
+        "title": "Uzun vadeli güvenlik",
+        "text": "3 ile 12 ay arasında enerji tedarikini çeşitlendiren ve verimlilik yatırımı yapan şirketlerin avantaj kazanmasını bekliyoruz. Kalıcı normalleşme maliyet baskısını tersine çevirebilir.",
         "tags": [
           "Tedarik baskısı",
           "Finansman baskısı"
@@ -2928,19 +2959,19 @@
       }
     ],
     "watch": [
-      "Enerji arzında veya deniz geçişlerinde teyit edilmiş kesinti.",
-      "Petrol fiyatlarındaki hareketin kalıcı hâle gelmesi.",
-      "Diplomatik gerilimi azaltan veya artıran somut adımlar."
+      "Enerji arzında veya deniz geçişlerinde teyit edilmiş kesinti",
+      "Petrol fiyatlarındaki hareketin kalıcı hâle gelmesi",
+      "Diplomatik gerilimi azaltan somut adımlar"
     ],
     "evidenceIds": [
+      "27c9a72ddd6d",
       "02784bfd5bbc",
       "ae401d3e6b6b",
       "c028a66f99a5",
-      "0a1681d17dc0",
-      "3e3d9ee946a0"
+      "0a1681d17dc0"
     ],
     "events": [],
-    "origin": "rules"
+    "origin": "free-ai"
   },
   "methodologyVersion": "1.0",
   "forecastStatus": "uncalibrated-scenarios",
