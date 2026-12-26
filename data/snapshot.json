@@ -1,8 +1,116 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T19:55:22+00:00",
+  "generatedAt": "2026-12-26T00:09:04+00:00",
   "windowHours": 72,
   "articles": [
+    {
+      "id": "f8d416a15740",
+      "title": "Pro-unification parties agree to form Northern Cyprus government",
+      "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-25T23:50:58+00:00"
+    },
+    {
+      "id": "c2aa4ff39adf",
+      "title": "AI Disaster Deadlines",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-25T23:31:32+00:00"
+    },
+    {
+      "id": "04dbb16c90e8",
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-25T23:21:36+00:00"
+    },
+    {
+      "id": "c9416e991883",
+      "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+      "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-25T23:08:46+00:00"
+    },
+    {
+      "id": "eb2ae808792c",
+      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+      "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-25T22:13:39+00:00"
+    },
+    {
+      "id": "08635a403bea",
+      "title": "Analyst criticises closure of Al Jazeera in Pakistan",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-25T21:58:09+00:00"
+    },
+    {
+      "id": "ca6d4edb351d",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-25T21:15:05+00:00"
+    },
+    {
+      "id": "20f1f7521ba3",
+      "title": "UK homeless remain on streets despite PM’s festive pledge",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-25T20:56:10+00:00"
+    },
+    {
+      "id": "3e901d5396e0",
+      "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-25T20:51:52+00:00"
+    },
+    {
+      "id": "c9eed046ae5f",
+      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-25T20:18:38+00:00"
+    },
+    {
+      "id": "60ef40117a3b",
+      "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+      "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-25T20:12:52+00:00"
+    },
+    {
+      "id": "a7fca09bdeb9",
+      "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-25T19:45:43+00:00"
+    },
     {
       "id": "e7f1c91318f2",
       "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
@@ -86,21 +194,12 @@
     },
     {
       "id": "535ec64be734",
-      "title": "Air attack kills two at Yemen fuel port",
+      "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
       "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
       "source": "Al Jazeera",
       "sourceId": "aljazeera",
       "domain": "aljazeera.com",
       "publishedAt": "2026-12-25T17:51:58+00:00"
-    },
-    {
-      "id": "ca6d4edb351d",
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-25T17:30:13+00:00"
     },
     {
       "id": "750cd354413a",
@@ -220,69 +319,6 @@
       "publishedAt": "2026-12-25T13:20:00+00:00"
     },
     {
-      "id": "3003b924eadf",
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-25T13:03:48+00:00"
-    },
-    {
-      "id": "2640357661a3",
-      "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
-      "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-25T12:38:55+00:00"
-    },
-    {
-      "id": "b168817b3450",
-      "title": "‘Somali refugees can seek other relief options against deportation,’ says U",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-25T12:20:19+00:00"
-    },
-    {
-      "id": "d49c2313b2f8",
-      "title": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
-      "url": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-25T12:05:58+00:00"
-    },
-    {
-      "id": "4bc513722ff1",
-      "title": "Sudan accuses RSF of launching attacks from Ethiopia",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-25T12:05:27+00:00"
-    },
-    {
-      "id": "33a0935928a2",
-      "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
-      "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-25T11:32:57+00:00"
-    },
-    {
-      "id": "84ee7a0ccc78",
-      "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
-      "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-25T11:17:31+00:00"
-    },
-    {
       "id": "47122bb08522",
       "title": "Georgia's surrogacy industry is booming, but at what cost?",
       "url": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-world-4025-rdf",
@@ -290,42 +326,6 @@
       "sourceId": "dw",
       "domain": "dw.com",
       "publishedAt": "2026-12-25T10:51:00+00:00"
-    },
-    {
-      "id": "0c1f993b42f7",
-      "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
-      "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-25T10:48:41+00:00"
-    },
-    {
-      "id": "28638dcb27dc",
-      "title": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
-      "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-25T10:37:24+00:00"
-    },
-    {
-      "id": "986f8c5570c9",
-      "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-      "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-25T10:04:12+00:00"
-    },
-    {
-      "id": "946a344bcc8c",
-      "title": "Israel finds its military most likely killed captive soldier in Gaza",
-      "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-25T09:54:06+00:00"
     },
     {
       "id": "413933328300",
@@ -364,6 +364,15 @@
       "publishedAt": "2026-12-25T00:09:13+00:00"
     },
     {
+      "id": "279cb0692c66",
+      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-25T00:02:53+00:00"
+    },
+    {
       "id": "2da649ad55dc",
       "title": "Australian mainland set for first white Christmas in 20 years",
       "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
@@ -398,15 +407,6 @@
       "sourceId": "dw",
       "domain": "dw.com",
       "publishedAt": "2026-12-24T21:31:00+00:00"
-    },
-    {
-      "id": "eaca27952e15",
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-24T20:56:02+00:00"
     },
     {
       "id": "94646b45f2ac",
@@ -502,8 +502,8 @@
       "id": "f99aebdee47e",
       "title": "US and China agree to extend trade truce by six months",
       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-24T14:25:11+00:00"
     },
@@ -553,15 +553,6 @@
       "publishedAt": "2026-12-24T12:47:00+00:00"
     },
     {
-      "id": "5fdf17f0004e",
-      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-24T12:35:23+00:00"
-    },
-    {
       "id": "bbf56337107b",
       "title": "Chris Mason: How a chart about disposable income helps explain politics now",
       "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
@@ -589,20 +580,11 @@
       "publishedAt": "2026-12-24T07:00:00+00:00"
     },
     {
-      "id": "f478b6ddd6c4",
-      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-24T04:06:39+00:00"
-    },
-    {
       "id": "d0bb6c538902",
       "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
       "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-24T03:20:17+00:00"
     },
@@ -686,24 +668,6 @@
       "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-23T03:03:02+00:00"
-    },
-    {
-      "id": "dd890b3a773a",
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-23T00:36:26+00:00"
-    },
-    {
-      "id": "1427da063faf",
-      "title": "Why TV prices are beating inflation",
-      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-23T00:01:37+00:00"
     }
   ],
   "topics": [
@@ -789,15 +753,17 @@
           ]
         }
       ],
-      "score": 22,
+      "score": 43,
       "evidenceIds": [
+        "eb2ae808792c",
+        "60ef40117a3b",
         "cee8e8254d5e",
         "916c1e202644",
         "d82e06ee1b16"
       ],
-      "articleCount": 3,
+      "articleCount": 5,
       "sourceCount": 2,
-      "stressHeadlines": 1,
+      "stressHeadlines": 3,
       "coverage": "sınırlı"
     },
     {
@@ -878,14 +844,12 @@
           ]
         }
       ],
-      "score": 1,
-      "evidenceIds": [
-        "1427da063faf"
-      ],
-      "articleCount": 1,
-      "sourceCount": 1,
+      "score": 0,
+      "evidenceIds": [],
+      "articleCount": 0,
+      "sourceCount": 0,
       "stressHeadlines": 0,
-      "coverage": "sınırlı"
+      "coverage": "veri yok"
     },
     {
       "id": "trade",
@@ -968,7 +932,7 @@
           ]
         }
       ],
-      "score": 19,
+      "score": 17,
       "evidenceIds": [
         "535ec64be734",
         "f18d16f56710",
@@ -1060,20 +1024,21 @@
           ]
         }
       ],
-      "score": 46,
+      "score": 60,
       "evidenceIds": [
+        "04dbb16c90e8",
+        "eb2ae808792c",
+        "c9eed046ae5f",
+        "60ef40117a3b",
         "c52812b94844",
         "c5fefcd5a144",
-        "33a0935928a2",
-        "946a344bcc8c",
-        "eaca27952e15",
         "64a9adb0e68c",
         "da5c270e8fc2",
         "1ad382c5d0a6"
       ],
-      "articleCount": 8,
+      "articleCount": 9,
       "sourceCount": 3,
-      "stressHeadlines": 1,
+      "stressHeadlines": 2,
       "coverage": "çok kaynaklı"
     },
     {
@@ -2122,7 +2087,7 @@
         }
       ],
       "status": "ok",
-      "fetchedAt": "2026-12-25T19:55:22+00:00",
+      "fetchedAt": "2026-12-26T00:09:04+00:00",
       "latest": {
         "date": "2026-12-24",
         "value": 51.604
@@ -2137,15 +2102,15 @@
       "name": "BBC World",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-25T19:55:22+00:00",
-      "count": 28
+      "checkedAt": "2026-12-26T00:09:04+00:00",
+      "count": 23
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-25T19:55:22+00:00",
+      "checkedAt": "2026-12-26T00:09:04+00:00",
       "count": 16
     },
     {
@@ -2153,7 +2118,7 @@
       "name": "DW",
       "url": "https://rss.dw.com/rdf/rss-en-world",
       "status": "ok",
-      "checkedAt": "2026-12-25T19:55:22+00:00",
+      "checkedAt": "2026-12-26T00:09:04+00:00",
       "count": 12
     },
     {
@@ -2161,7 +2126,7 @@
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "status": "ok",
-      "checkedAt": "2026-12-25T19:55:22+00:00",
+      "checkedAt": "2026-12-26T00:09:04+00:00",
       "count": 25
     },
     {
@@ -2169,56 +2134,43 @@
       "name": "ECB",
       "url": "https://www.ecb.europa.eu/rss/press.html",
       "status": "ok",
-      "checkedAt": "2026-12-25T19:55:22+00:00",
+      "checkedAt": "2026-12-26T00:09:04+00:00",
       "count": 1
     }
   ],
   "analysis": {
-    "summary": "Enerji arzında deniz geçişi kesintisi olursa fiyatlar ve taşımacılık maliyetleri artabilir; ithalat maliyeti ve cari açık üzerindeki baskı artabilir. Petrol fiyatları yüksek kalırsa üretici fiyatlarındaki enflasyon baskısı ve maliyet devri artabilir.",
+    "summary": "Arz kesilirse ithalat maliyeti artabilir; navlun riski yüksekse taşımacılık fiyatları yükselir.",
     "notes": [
       {
         "topic": "energy",
-        "text": "Enerji arzında deniz geçişi kesintisi olursa fiyatlar ve taşımacılık maliyetleri artabilir; ithalat maliyeti ve cari açık üzerindeki baskı artabilir.",
+        "text": "Petrol ve navlun maliyetlerinde yukarı yönlü baskı; Türkiye’de akaryakıt ve taşımacılık fiyatları etkilenir.",
         "evidenceIds": [
-          "cee8e8254d5e"
-        ]
-      },
-      {
-        "topic": "rates",
-        "text": "Enerji fiyatları yüksek kalırsa maliyet baskısının üretici fiyatlarına ve cari dengeye taşınmasını bekliyoruz; bu durum faiz indirimleri için alanı daraltabilir.",
-        "evidenceIds": [
-          "1427da063faf"
+          "eb2ae808792c"
         ]
       },
       {
         "topic": "trade",
-        "text": "Ticaret trücülüğü ve navlun maliyetleri artabilir; US export bill imzalanması veya China uyarıları tedarik zincirlerinde 'chaos' yaratabilir.",
+        "text": "Ticaret trücülüğü azalabilir; US ve Çin arasında 6 aylik uzatma imzalanmıştır.",
         "evidenceIds": [
-          "535ec64be734",
-          "f18d16f56710",
           "f99aebdee47e"
         ]
       },
       {
         "topic": "security",
-        "text": "Bölgesel çatışmalar ve silahlı mermi olayları (Yemen, Rusya-Finlandiya, Gaza, Ukraine) jeopolitik riski artırarak enerji ve ticaret rotalarını etkileyebilir.",
+        "text": "Deniz geçişlerinde teyit edilmiş kesinti olursa enerji arzı ve fiyatlar tehlikeye girer.",
         "evidenceIds": [
-          "c52812b94844",
-          "c5fefcd5a144",
-          "33a0935928a2",
-          "946a344bcc8c",
-          "eaca27952e15"
+          "04dbb16c90e8"
         ]
       }
     ],
     "status": "ok",
     "provider": "OpenRouter Free",
     "model": "nvidia/nemotron-3.5-lightning:free",
-    "generatedAt": "2026-12-25T19:55:22+00:00",
-    "fingerprint": "36de643a1891873b70b95139c35926ea1518f85d0c8044446328e85f045b850d",
+    "generatedAt": "2026-12-26T00:09:04+00:00",
+    "fingerprint": "f3b912b07229b278195515d81a56c689225146a5129b9af9e6e0925465063861",
     "requestedModel": "nvidia/nemotron-3.5-lightning:free",
     "usage": {
-      "totalTokens": 3334,
+      "totalTokens": 3074,
       "cost": 0
     }
   },
@@ -2783,6 +2735,17 @@
         "climate": 0
       },
       "articleCount": 78
+    },
+    {
+      "date": "2026-12-26",
+      "scores": {
+        "energy": 43,
+        "rates": 0,
+        "trade": 17,
+        "security": 60,
+        "climate": 0
+      },
+      "articleCount": 74
     }
   ],
   "editorial": {
@@ -2831,6 +2794,8 @@
       "Diplomatik gerilimi azaltan veya artıran somut adımlar."
     ],
     "evidenceIds": [
+      "eb2ae808792c",
+      "60ef40117a3b",
       "cee8e8254d5e",
       "916c1e202644",
       "d82e06ee1b16"
