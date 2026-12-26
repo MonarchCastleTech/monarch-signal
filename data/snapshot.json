@@ -1,11 +1,263 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T13:18:28+00:00",
+  "generatedAt": "2026-12-26T18:55:04+00:00",
   "windowHours": 72,
   "articles": [
     {
+      "id": "240a8405289d",
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-26T18:27:47+00:00"
+    },
+    {
+      "id": "b68152266c2d",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-26T18:18:43+00:00"
+    },
+    {
+      "id": "16a2420a9dfe",
+      "title": "Boxing Day sales footfall down 11% year on year",
+      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-26T18:08:04+00:00"
+    },
+    {
+      "id": "a602d64ae48e",
+      "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+      "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-26T17:54:47+00:00"
+    },
+    {
+      "id": "639acbdb6acf",
+      "title": "Peruvians fight on Christmas Day to settle disputes",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-26T17:24:30+00:00"
+    },
+    {
+      "id": "2c7d9ef32397",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-26T17:10:46+00:00"
+    },
+    {
+      "id": "68a4ea643226",
+      "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-26T17:05:04+00:00"
+    },
+    {
+      "id": "ac90abd5543b",
+      "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-26T16:55:29+00:00"
+    },
+    {
+      "id": "5b8c5e3ec85f",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-26T16:48:08+00:00"
+    },
+    {
+      "id": "a874784deb6c",
+      "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+      "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-26T16:45:35+00:00"
+    },
+    {
+      "id": "d6fb0555a68a",
+      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-26T16:39:26+00:00"
+    },
+    {
+      "id": "025801b17bbf",
+      "title": "Mada Masr case in Egypt puts independent journalism on trial",
+      "url": "https://www.dw.com/en/mada-masr-case-in-egypt-puts-independent-journalism-on-trial/a-80285705?maca=en-rss-en-world-4025-rdf",
+      "source": "DW",
+      "sourceId": "dw",
+      "domain": "dw.com",
+      "publishedAt": "2026-12-26T16:36:00+00:00"
+    },
+    {
+      "id": "ce58e82e6d7b",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-26T16:14:23+00:00"
+    },
+    {
+      "id": "ee3baf9a7417",
+      "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+      "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-world-4025-rdf",
+      "source": "DW",
+      "sourceId": "dw",
+      "domain": "dw.com",
+      "publishedAt": "2026-12-26T16:03:00+00:00"
+    },
+    {
+      "id": "209a2a988552",
+      "title": "Fact check: Did you fall for these viral fakes in 2026?",
+      "url": "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-world-4025-rdf",
+      "source": "DW",
+      "sourceId": "dw",
+      "domain": "dw.com",
+      "publishedAt": "2026-12-26T15:50:00+00:00"
+    },
+    {
+      "id": "ec3b83ae9551",
+      "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-26T15:46:05+00:00"
+    },
+    {
+      "id": "680a7bfded3a",
+      "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+      "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-26T15:43:43+00:00"
+    },
+    {
+      "id": "2d9cca69664c",
+      "title": "Hezbollah supporters block Beirut airport road as protests resume",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-26T15:42:01+00:00"
+    },
+    {
+      "id": "427f8f6f64c1",
+      "title": "Ukrainian war widow joins border guards after husband’s death",
+      "url": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-26T15:27:40+00:00"
+    },
+    {
+      "id": "852bf8111c1c",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-26T15:19:58+00:00"
+    },
+    {
+      "id": "43bc15c61e06",
+      "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-26T15:13:38+00:00"
+    },
+    {
+      "id": "ca6d4edb351d",
+      "title": "US storm continues to disrupt holiday travel",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-26T15:12:08+00:00"
+    },
+    {
+      "id": "c2ab0c28c61b",
+      "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-26T15:05:29+00:00"
+    },
+    {
+      "id": "6f51280f5375",
+      "title": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-26T15:04:20+00:00"
+    },
+    {
+      "id": "e8dc20484205",
+      "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-26T14:30:37+00:00"
+    },
+    {
+      "id": "f5e68a35e1a5",
+      "title": "North Korea's Kim opens ski resort in tourism drive",
+      "url": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-world-4025-rdf",
+      "source": "DW",
+      "sourceId": "dw",
+      "domain": "dw.com",
+      "publishedAt": "2026-12-26T13:47:00+00:00"
+    },
+    {
+      "id": "be89f9b18fb6",
+      "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-26T13:42:22+00:00"
+    },
+    {
+      "id": "719f6a792f20",
+      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+      "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-26T13:13:59+00:00"
+    },
+    {
       "id": "04dbb16c90e8",
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "sourceId": "bbc-world",
@@ -13,8 +265,17 @@
       "publishedAt": "2026-12-26T13:05:14+00:00"
     },
     {
+      "id": "fff1f9e700c8",
+      "title": "What to expect as Serbia heads to key presidential election?",
+      "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-26T13:00:57+00:00"
+    },
+    {
       "id": "44777f98935f",
-      "title": "Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy",
+      "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
       "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
       "source": "Al Jazeera",
       "sourceId": "aljazeera",
@@ -95,7 +356,7 @@
     },
     {
       "id": "88e2fd23a60c",
-      "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+      "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
       "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
       "source": "Al Jazeera",
       "sourceId": "aljazeera",
@@ -139,51 +400,6 @@
       "publishedAt": "2026-12-26T09:48:32+00:00"
     },
     {
-      "id": "4b0b226fe211",
-      "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-26T09:35:41+00:00"
-    },
-    {
-      "id": "502f62b83c2c",
-      "title": "Chad says 56 soldiers killed in Boko Haram attack",
-      "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-26T09:08:28+00:00"
-    },
-    {
-      "id": "4d7d05d4d394",
-      "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-26T08:46:41+00:00"
-    },
-    {
-      "id": "852bf8111c1c",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-26T08:34:20+00:00"
-    },
-    {
-      "id": "5b9cc207031f",
-      "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-      "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-26T07:55:15+00:00"
-    },
-    {
       "id": "916c1e202644",
       "title": "Iran: Victims without justice one year after protests",
       "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-world-4025-rdf",
@@ -191,24 +407,6 @@
       "sourceId": "dw",
       "domain": "dw.com",
       "publishedAt": "2026-12-26T07:40:00+00:00"
-    },
-    {
-      "id": "645e17d8a31d",
-      "title": "At least 14 people killed in retirement home fire in southern Brazil",
-      "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-26T07:30:35+00:00"
-    },
-    {
-      "id": "3333167a2031",
-      "title": "Hezbollah supporters clash with security forces in Beirut after Christmas",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-26T07:22:36+00:00"
     },
     {
       "id": "5234485bd813",
@@ -220,15 +418,6 @@
       "publishedAt": "2026-12-26T07:11:56+00:00"
     },
     {
-      "id": "b196e00ee3b6",
-      "title": "What the Middle East needs in 2027",
-      "url": "https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-26T07:06:49+00:00"
-    },
-    {
       "id": "f6bf7f2272b8",
       "title": "Al Jazeera network banned from operating in Pakistan",
       "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
@@ -236,87 +425,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-26T07:05:51+00:00"
-    },
-    {
-      "id": "d1190180c63a",
-      "title": "Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history",
-      "url": "https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-26T07:04:22+00:00"
-    },
-    {
-      "id": "7c214e11f6d5",
-      "title": "Humiliation is a pillar of Zionism",
-      "url": "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-26T07:00:34+00:00"
-    },
-    {
-      "id": "1b4a523f8161",
-      "title": "Manchester United vs Nottingham Forest: Premier League – teams, prediction",
-      "url": "https://www.aljazeera.com/sports/2026/12/26/manchester-united-vs-nottingham-forest-premier-league-teams-prediction?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-26T06:44:55+00:00"
-    },
-    {
-      "id": "713a1b09a24e",
-      "title": "War and inflation define uncertain future prospects for Iranians",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-26T06:26:45+00:00"
-    },
-    {
-      "id": "76c34a5e9a55",
-      "title": "17 people killed in landslides and floods in Ecuador",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-26T06:13:54+00:00"
-    },
-    {
-      "id": "8accfea748ca",
-      "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
-      "url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-26T06:09:11+00:00"
-    },
-    {
-      "id": "0209a945c39d",
-      "title": "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28",
-      "url": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-26T05:47:52+00:00"
-    },
-    {
-      "id": "933cfa1af80d",
-      "title": "North Korea’s leader attends opening of ski resort with daughter in tow",
-      "url": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-26T05:32:04+00:00"
-    },
-    {
-      "id": "68d6a3279d4d",
-      "title": "US warship spotted near Cuba as military tensions escalate",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-26T05:16:38+00:00"
     },
     {
       "id": "a91a8519d11b",
@@ -346,13 +454,13 @@
       "publishedAt": "2026-12-26T02:46:24+00:00"
     },
     {
-      "id": "ca6d4edb351d",
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "id": "c325d5b5412d",
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-25T21:15:05+00:00"
+      "publishedAt": "2026-12-26T00:02:20+00:00"
     },
     {
       "id": "5f9b014054bc",
@@ -407,15 +515,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-25T16:09:00+00:00"
-    },
-    {
-      "id": "2c7d9ef32397",
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-25T14:55:53+00:00"
     },
     {
       "id": "997b4981fa78",
@@ -571,15 +670,6 @@
       "publishedAt": "2026-12-24T15:44:29+00:00"
     },
     {
-      "id": "419a0329de39",
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-24T15:31:12+00:00"
-    },
-    {
       "id": "5798ffb316a7",
       "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
       "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
@@ -598,15 +688,6 @@
       "publishedAt": "2026-12-24T14:25:11+00:00"
     },
     {
-      "id": "8763110b33dc",
-      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-24T14:22:48+00:00"
-    },
-    {
       "id": "6c5585eaeb6d",
       "title": "Giant airship company goes into administration",
       "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
@@ -614,33 +695,6 @@
       "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-24T13:34:28+00:00"
-    },
-    {
-      "id": "0a71b15997cc",
-      "title": "India and Pakistan close 2026 with old rows, new accusations",
-      "url": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-world-4025-rdf",
-      "source": "DW",
-      "sourceId": "dw",
-      "domain": "dw.com",
-      "publishedAt": "2026-12-24T12:56:00+00:00"
-    },
-    {
-      "id": "7e691400dce5",
-      "title": "Why Japan's LGBTQ+ campaigners see resistance as progress",
-      "url": "https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-world-4025-rdf",
-      "source": "DW",
-      "sourceId": "dw",
-      "domain": "dw.com",
-      "publishedAt": "2026-12-24T12:55:00+00:00"
-    },
-    {
-      "id": "d82e06ee1b16",
-      "title": "Why are Iran's top universities slipping in the rankings?",
-      "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-world-4025-rdf",
-      "source": "DW",
-      "sourceId": "dw",
-      "domain": "dw.com",
-      "publishedAt": "2026-12-24T12:47:00+00:00"
     },
     {
       "id": "bbf56337107b",
@@ -677,15 +731,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-23T22:54:43+00:00"
-    },
-    {
-      "id": "76aeb9fbba6a",
-      "title": "Pet owners given more information on vet costs as reforms kick in",
-      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-23T15:14:00+00:00"
     }
   ],
   "topics": [
@@ -771,13 +816,14 @@
           ]
         }
       ],
-      "score": 9,
+      "score": 21,
       "evidenceIds": [
-        "916c1e202644",
-        "d82e06ee1b16"
+        "ac90abd5543b",
+        "44777f98935f",
+        "916c1e202644"
       ],
-      "articleCount": 2,
-      "sourceCount": 1,
+      "articleCount": 3,
+      "sourceCount": 2,
       "stressHeadlines": 0,
       "coverage": "sınırlı"
     },
@@ -859,14 +905,12 @@
           ]
         }
       ],
-      "score": 7,
-      "evidenceIds": [
-        "713a1b09a24e"
-      ],
-      "articleCount": 1,
-      "sourceCount": 1,
+      "score": 0,
+      "evidenceIds": [],
+      "articleCount": 0,
+      "sourceCount": 0,
       "stressHeadlines": 0,
-      "coverage": "sınırlı"
+      "coverage": "veri yok"
     },
     {
       "id": "trade",
@@ -1039,18 +1083,19 @@
           ]
         }
       ],
-      "score": 38,
+      "score": 54,
       "evidenceIds": [
+        "a602d64ae48e",
+        "5b8c5e3ec85f",
+        "d6fb0555a68a",
+        "427f8f6f64c1",
         "04dbb16c90e8",
-        "5b9cc207031f",
-        "713a1b09a24e",
-        "68d6a3279d4d",
         "a91a8519d11b",
         "64a9adb0e68c"
       ],
-      "articleCount": 6,
+      "articleCount": 7,
       "sourceCount": 2,
-      "stressHeadlines": 0,
+      "stressHeadlines": 2,
       "coverage": "sınırlı"
     },
     {
@@ -2099,7 +2144,7 @@
         }
       ],
       "status": "ok",
-      "fetchedAt": "2026-12-26T13:18:28+00:00",
+      "fetchedAt": "2026-12-26T18:55:04+00:00",
       "latest": {
         "date": "2026-12-24",
         "value": 51.604
@@ -2114,31 +2159,31 @@
       "name": "BBC World",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-26T13:18:28+00:00",
-      "count": 26
+      "checkedAt": "2026-12-26T18:55:04+00:00",
+      "count": 29
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-26T13:18:28+00:00",
-      "count": 14
+      "checkedAt": "2026-12-26T18:55:04+00:00",
+      "count": 15
     },
     {
       "id": "dw",
       "name": "DW",
       "url": "https://rss.dw.com/rdf/rss-en-world",
       "status": "ok",
-      "checkedAt": "2026-12-26T13:18:28+00:00",
-      "count": 12
+      "checkedAt": "2026-12-26T18:55:04+00:00",
+      "count": 13
     },
     {
       "id": "aljazeera",
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "status": "ok",
-      "checkedAt": "2026-12-26T13:18:28+00:00",
+      "checkedAt": "2026-12-26T18:55:04+00:00",
       "count": 25
     },
     {
@@ -2146,7 +2191,7 @@
       "name": "ECB",
       "url": "https://www.ecb.europa.eu/rss/press.html",
       "status": "ok",
-      "checkedAt": "2026-12-26T13:18:28+00:00",
+      "checkedAt": "2026-12-26T18:55:04+00:00",
       "count": 1
     }
   ],
@@ -2157,41 +2202,20 @@
         "topic": "energy",
         "text": "Enerji arzında veya deniz geçişlerinde teyit edilmiş kesinti, petrol fiyatlarındaki hareketin kalıcı hâle gelmesi.",
         "evidenceIds": [
-          "916c1e202644",
-          "d82e06ee1b16"
-        ]
-      },
-      {
-        "topic": "rates",
-        "text": "Enerji fiyatları yüksek kalırsa maliyet baskısının üretici fiyatlarına ve cari dengeye taşınması, faiz indirimleri için alanı daraltabilir.",
-        "evidenceIds": [
-          "713a1b09a24e"
-        ]
-      },
-      {
-        "topic": "trade",
-        "text": "US and China agree to extend trade truce by six months, ticaret akışı desteklenirken enerji talebi ve fiyatlar üzerinde basitçe etkili olabilir.",
-        "evidenceIds": [
-          "f99aebdee47e"
-        ]
-      },
-      {
-        "topic": "security",
-        "text": "Russia resumes strikes across Ukraine after ceasefire ends, jeopolitik gerilimin artması enerji tedarik rotalarına baskı yaratabilir.",
-        "evidenceIds": [
-          "04dbb16c90e8",
-          "5b9cc207031f"
+          "ac90abd5543b",
+          "44777f98935f",
+          "916c1e202644"
         ]
       }
     ],
     "status": "ok",
     "provider": "OpenRouter Free",
     "model": "nvidia/nemotron-3.5-lightning:free",
-    "generatedAt": "2026-12-26T13:18:28+00:00",
-    "fingerprint": "0d9deaec3936148f13bab9eb8eea33b222aa9947407042573bc8944758e5b5f8",
+    "generatedAt": "2026-12-26T18:55:04+00:00",
+    "fingerprint": "a187eece2ef34217b2a718e4dc65855019f799b1a361810224d4007d3e1b12fd",
     "requestedModel": "nvidia/nemotron-3.5-lightning:free",
     "usage": {
-      "totalTokens": 2947,
+      "totalTokens": 2751,
       "cost": 0
     }
   },
@@ -2760,13 +2784,13 @@
     {
       "date": "2026-12-26",
       "scores": {
-        "energy": 9,
-        "rates": 7,
+        "energy": 21,
+        "rates": 0,
         "trade": 2,
-        "security": 38,
+        "security": 54,
         "climate": 0
       },
-      "articleCount": 76
+      "articleCount": 81
     }
   ],
   "editorial": {
@@ -2815,8 +2839,9 @@
       "Diplomatik gerilimi azaltan veya artıran somut adımlar."
     ],
     "evidenceIds": [
-      "916c1e202644",
-      "d82e06ee1b16"
+      "ac90abd5543b",
+      "44777f98935f",
+      "916c1e202644"
     ],
     "events": [],
     "origin": "rules"
