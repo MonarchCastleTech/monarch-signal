@@ -1,8 +1,188 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T17:24:58+00:00",
+  "generatedAt": "2026-12-27T22:23:21+00:00",
   "windowHours": 72,
   "articles": [
+    {
+      "id": "205ba10eaacf",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-27T22:12:03+00:00"
+    },
+    {
+      "id": "a523bdba306f",
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-27T21:55:31+00:00"
+    },
+    {
+      "id": "55eda26257ff",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-27T21:08:48+00:00"
+    },
+    {
+      "id": "7bca7ad2280f",
+      "title": "Serbia’s student-backed Saicic projected to win presidential election",
+      "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-27T20:50:19+00:00"
+    },
+    {
+      "id": "e36084128847",
+      "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+      "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-27T20:45:19+00:00"
+    },
+    {
+      "id": "eee31daa47e8",
+      "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+      "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-27T20:37:26+00:00"
+    },
+    {
+      "id": "e59117f79d60",
+      "title": "Serbia's student movement declares victory in presidential election",
+      "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
+      "source": "DW",
+      "sourceId": "dw",
+      "domain": "dw.com",
+      "publishedAt": "2026-12-27T20:31:00+00:00"
+    },
+    {
+      "id": "fb3af53156a1",
+      "title": "Can Iraq’s PM bring armed factions under government control?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-27T19:53:49+00:00"
+    },
+    {
+      "id": "eff69404be6d",
+      "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-27T19:27:35+00:00"
+    },
+    {
+      "id": "b1033f714e4b",
+      "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+      "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-27T19:20:39+00:00"
+    },
+    {
+      "id": "981caa5b1982",
+      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-27T19:16:26+00:00"
+    },
+    {
+      "id": "74cc02e2dab8",
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-27T19:07:14+00:00"
+    },
+    {
+      "id": "09ad24745cd9",
+      "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+      "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-27T19:04:23+00:00"
+    },
+    {
+      "id": "a1fa85d46379",
+      "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-27T18:46:51+00:00"
+    },
+    {
+      "id": "375cfbb9baf9",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-27T18:18:37+00:00"
+    },
+    {
+      "id": "5fbbf2eb0a9e",
+      "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-27T18:04:36+00:00"
+    },
+    {
+      "id": "da09880e214b",
+      "title": "Ebola cases soar to 14,000 in DR Congo",
+      "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-27T18:01:45+00:00"
+    },
+    {
+      "id": "e925b5f420aa",
+      "title": "Helicopter crash in Nepal kills all four on board",
+      "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-27T17:59:10+00:00"
+    },
+    {
+      "id": "64dc34fa0ed6",
+      "title": "Wartime budget leaves Iranian workers facing runaway inflation",
+      "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-27T17:54:48+00:00"
+    },
+    {
+      "id": "ecf1e93b7990",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-27T17:51:10+00:00"
+    },
     {
       "id": "d5da7baa5a3c",
       "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
@@ -41,21 +221,12 @@
     },
     {
       "id": "441bf0b2e098",
-      "title": "Russian attacks kill at least 12 across Ukraine",
+      "title": "Russian attacks kill at least 13 across Ukraine",
       "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
       "source": "Al Jazeera",
       "sourceId": "aljazeera",
       "domain": "aljazeera.com",
       "publishedAt": "2026-12-27T16:30:35+00:00"
-    },
-    {
-      "id": "ecf1e93b7990",
-      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-27T16:28:24+00:00"
     },
     {
       "id": "660bffc90ab9",
@@ -74,24 +245,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-27T16:09:39+00:00"
-    },
-    {
-      "id": "375cfbb9baf9",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-27T16:00:48+00:00"
-    },
-    {
-      "id": "a523bdba306f",
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-27T15:37:15+00:00"
     },
     {
       "id": "5d221459b3b1",
@@ -166,15 +319,6 @@
       "publishedAt": "2026-12-27T14:02:39+00:00"
     },
     {
-      "id": "981caa5b1982",
-      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-27T14:00:47+00:00"
-    },
-    {
       "id": "3d21e8792955",
       "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
       "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
@@ -182,60 +326,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-27T13:34:38+00:00"
-    },
-    {
-      "id": "2cb14dbdcdf0",
-      "title": "Israeli forces bombard several areas of southern Syria",
-      "url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T13:09:16+00:00"
-    },
-    {
-      "id": "387fdda95d7a",
-      "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
-      "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T13:07:15+00:00"
-    },
-    {
-      "id": "e0c66668db1b",
-      "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
-      "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T13:03:18+00:00"
-    },
-    {
-      "id": "55a45ce56047",
-      "title": "Manchester United vs Nottingham Forest LIVE: Premier League",
-      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T13:00:54+00:00"
-    },
-    {
-      "id": "4f1274fb58aa",
-      "title": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’",
-      "url": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T12:35:57+00:00"
-    },
-    {
-      "id": "09859f4a641c",
-      "title": "Why have US lawmakers warned Trump over attacking Cuba?",
-      "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T12:13:07+00:00"
     },
     {
       "id": "a6549e36bd7d",
@@ -247,60 +337,6 @@
       "publishedAt": "2026-12-27T12:01:12+00:00"
     },
     {
-      "id": "401789ff772a",
-      "title": "Trabzonspor and Salah: Can the team and its city harness his star power?",
-      "url": "https://www.aljazeera.com/sports/2026/12/27/mohamed-salah-trabzonspor-turkiye-star-power-lasting-gains?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T11:35:26+00:00"
-    },
-    {
-      "id": "1286e8ad1e7a",
-      "title": "Nurse survives DR Congo clinic attack as Ebola cases soar",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T11:34:26+00:00"
-    },
-    {
-      "id": "74d663d24820",
-      "title": "Indian cricket star Kohli slams ‘frightening’ fans and calls for privacy",
-      "url": "https://www.aljazeera.com/sports/2026/12/27/indian-cricket-star-kohli-slams-frightening-fans-and-calls-for-privacy?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T11:29:28+00:00"
-    },
-    {
-      "id": "4930ad344a19",
-      "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
-      "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T11:24:35+00:00"
-    },
-    {
-      "id": "0eb67f1723b2",
-      "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T11:16:44+00:00"
-    },
-    {
-      "id": "139f38d95b17",
-      "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
-      "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T11:11:06+00:00"
-    },
-    {
       "id": "dbcde5ee1fef",
       "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
       "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
@@ -308,15 +344,6 @@
       "sourceId": "dw",
       "domain": "dw.com",
       "publishedAt": "2026-12-27T10:53:00+00:00"
-    },
-    {
-      "id": "8e56a2746285",
-      "title": "Serbia votes for president in shadow of factory blasts",
-      "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-world-4025-rdf",
-      "source": "DW",
-      "sourceId": "dw",
-      "domain": "dw.com",
-      "publishedAt": "2026-12-27T09:46:00+00:00"
     },
     {
       "id": "240a8405289d",
@@ -353,6 +380,15 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-27T08:33:11+00:00"
+    },
+    {
+      "id": "16d119b68773",
+      "title": "Record rush to court before no-fault evictions ended",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-27T08:03:38+00:00"
     },
     {
       "id": "12182dd51082",
@@ -416,15 +452,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-26T20:45:16+00:00"
-    },
-    {
-      "id": "8d651984f4fd",
-      "title": "Watch: Landslide captured on CCTV in Indonesia",
-      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-26T20:33:37+00:00"
     },
     {
       "id": "885947f0bafb",
@@ -524,15 +551,6 @@
       "sourceId": "dw",
       "domain": "dw.com",
       "publishedAt": "2026-12-26T13:47:00+00:00"
-    },
-    {
-      "id": "04dbb16c90e8",
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-26T13:05:14+00:00"
     },
     {
       "id": "c485cae850b6",
@@ -650,15 +668,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-25T00:09:13+00:00"
-    },
-    {
-      "id": "fad42259d60e",
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-24T19:16:27+00:00"
     }
   ],
   "topics": [
@@ -744,13 +753,12 @@
           ]
         }
       ],
-      "score": 22,
+      "score": 13,
       "evidenceIds": [
         "b706fcc43ea7",
-        "139f38d95b17",
         "916c1e202644"
       ],
-      "articleCount": 3,
+      "articleCount": 2,
       "sourceCount": 2,
       "stressHeadlines": 1,
       "coverage": "sınırlı"
@@ -833,12 +841,14 @@
           ]
         }
       ],
-      "score": 0,
-      "evidenceIds": [],
-      "articleCount": 0,
-      "sourceCount": 0,
+      "score": 7,
+      "evidenceIds": [
+        "64dc34fa0ed6"
+      ],
+      "articleCount": 1,
+      "sourceCount": 1,
       "stressHeadlines": 0,
-      "coverage": "veri yok"
+      "coverage": "sınırlı"
     },
     {
       "id": "trade",
@@ -1009,15 +1019,14 @@
           ]
         }
       ],
-      "score": 35,
+      "score": 27,
       "evidenceIds": [
         "b706fcc43ea7",
         "a6549e36bd7d",
         "ecc03eb6755b",
-        "5b8c5e3ec85f",
-        "04dbb16c90e8"
+        "5b8c5e3ec85f"
       ],
-      "articleCount": 5,
+      "articleCount": 4,
       "sourceCount": 2,
       "stressHeadlines": 2,
       "coverage": "sınırlı"
@@ -2070,7 +2079,7 @@
         }
       ],
       "status": "ok",
-      "fetchedAt": "2026-12-27T17:24:58+00:00",
+      "fetchedAt": "2026-12-27T22:23:21+00:00",
       "latest": {
         "date": "2026-12-24",
         "value": 51.604
@@ -2085,7 +2094,7 @@
       "name": "BBC World",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-27T17:24:58+00:00",
+      "checkedAt": "2026-12-27T22:23:21+00:00",
       "count": 24
     },
     {
@@ -2093,15 +2102,15 @@
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-27T17:24:58+00:00",
-      "count": 11
+      "checkedAt": "2026-12-27T22:23:21+00:00",
+      "count": 13
     },
     {
       "id": "dw",
       "name": "DW",
       "url": "https://rss.dw.com/rdf/rss-en-world",
       "status": "ok",
-      "checkedAt": "2026-12-27T17:24:58+00:00",
+      "checkedAt": "2026-12-27T22:23:21+00:00",
       "count": 13
     },
     {
@@ -2109,7 +2118,7 @@
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "status": "ok",
-      "checkedAt": "2026-12-27T17:24:58+00:00",
+      "checkedAt": "2026-12-27T22:23:21+00:00",
       "count": 25
     },
     {
@@ -2117,44 +2126,36 @@
       "name": "ECB",
       "url": "https://www.ecb.europa.eu/rss/press.html",
       "status": "unavailable",
-      "checkedAt": "2026-12-27T17:24:58+00:00",
+      "checkedAt": "2026-12-27T22:23:21+00:00",
       "count": 0
     }
   ],
   "analysis": {
-    "summary": "Enerji arzında deniz geçişi kesintisi olursa fiyatlar ve taşımacılık maliyetleri artabilir; ithalat maliyeti ve cari açık üzerindeki baskı artar. Arz sorunları enflasyon ve üretim maliyetlerini artırabilir.",
+    "summary": "Enerji arzında deniz geçişi kesintisi olursa fiyatlar ve taşımacılık maliyetleri artabilir; bu durum cari açığa ve ithalat maliyetlerine baskı yaratır.",
     "notes": [
       {
         "topic": "energy",
-        "text": "Enerji arzında deniz geçişi kesintisi olursa fiyatlar ve taşımacılık maliyetleri artabilir; ithalat maliyeti ve cari açık üzerindeki baskı artar. Arz sorunları enflasyon ve üretim maliyetlerini artırabilir.",
+        "text": "Enerji arzında veya deniz geçişlerinde teyit edilmiş kesinti olursa petrol ve navlun maliyetlerinde yukarı yönlü baskı bekliyoruz; Türkiye’de ilk yansıma akaryakıt ve taşımacılık fiyatları artabilir.",
         "evidenceIds": [
           "b706fcc43ea7"
         ]
       },
       {
-        "topic": "security",
-        "text": "Deniz geçişlerinde askeri gerilim ve gemiler üzerindeki saldırılar, petrol ve doğalgaz ithalatını etkileyerek piyasa volatilitesine artış sağlar.",
+        "topic": "energy",
+        "text": "Iran ve jeopolitik gerilim nedeniyle ithalat maliyetleri artabilir; bu durum cari açığa ve enflasyon baskısı yaratabilir.",
         "evidenceIds": [
-          "a6549e36bd7d",
-          "5b8c5e3ec85f"
-        ]
-      },
-      {
-        "topic": "climate",
-        "text": "İklim faktörleri ve sıcaklık artışları, enerji talebini ve üretim verimliliğini etkileyebilir; uzun vadeli sürdürülebilirlik hedefleri bu dinamikleri değiştirebilir.",
-        "evidenceIds": [
-          "3d21e8792955"
+          "916c1e202644"
         ]
       }
     ],
     "status": "ok",
     "provider": "OpenRouter Free",
     "model": "nvidia/nemotron-3.5-lightning:free",
-    "generatedAt": "2026-12-27T17:24:58+00:00",
-    "fingerprint": "8eb6517cfc241b88e3d05246879a375abdf28bac02892e2d1ccffcaaeda37b3d",
+    "generatedAt": "2026-12-27T22:23:21+00:00",
+    "fingerprint": "149f5a3da0966bce9b72771ce13476eae931c788ce70c944ddf86d4f8bcd9b40",
     "requestedModel": "nvidia/nemotron-3.5-lightning:free",
     "usage": {
-      "totalTokens": 2999,
+      "totalTokens": 2652,
       "cost": 0
     }
   },
@@ -2734,13 +2735,13 @@
     {
       "date": "2026-12-27",
       "scores": {
-        "energy": 22,
-        "rates": 0,
+        "energy": 13,
+        "rates": 7,
         "trade": 0,
-        "security": 35,
+        "security": 27,
         "climate": 7
       },
-      "articleCount": 73
+      "articleCount": 74
     }
   ],
   "editorial": {
@@ -2790,7 +2791,6 @@
     ],
     "evidenceIds": [
       "b706fcc43ea7",
-      "139f38d95b17",
       "916c1e202644"
     ],
     "events": [],
