@@ -1,25 +1,196 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T22:23:21+00:00",
+  "generatedAt": "2026-12-28T02:53:17+00:00",
   "windowHours": 72,
   "articles": [
+    {
+      "id": "6a01f5890850",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-28T02:47:31+00:00"
+    },
+    {
+      "id": "72b84ff6a91d",
+      "title": "Three explosions in Beirut’s southern suburbs",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-28T02:16:37+00:00"
+    },
+    {
+      "id": "6f8e3fe31b12",
+      "title": "China’s economy is entering 2027 burdened by consumers who won’t spend",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-28T02:04:35+00:00"
+    },
+    {
+      "id": "15fdfe49e47e",
+      "title": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-28T02:00:39+00:00"
+    },
+    {
+      "id": "796cc1d8da3b",
+      "title": "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
+      "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-28T01:52:16+00:00"
+    },
+    {
+      "id": "3477ae4fdcff",
+      "title": "Third Christmas stampede in Nigeria kills 12",
+      "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-28T01:29:16+00:00"
+    },
+    {
+      "id": "f8ab1e1b9f52",
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-28T01:13:42+00:00"
+    },
+    {
+      "id": "97da98f8c6ec",
+      "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
+      "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-28T00:52:59+00:00"
+    },
+    {
+      "id": "acf702066298",
+      "title": "You don't need a receipt - your rights to return Christmas presents",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-28T00:45:30+00:00"
+    },
+    {
+      "id": "363774ddd7ff",
+      "title": "Serbia’s Saicic set to win presidential vote",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-28T00:37:14+00:00"
+    },
+    {
+      "id": "9438bd5585e1",
+      "title": "After France, who will shape the Sahel?",
+      "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-28T00:33:07+00:00"
+    },
+    {
+      "id": "63321b1cdfab",
+      "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+      "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-28T00:17:14+00:00"
+    },
+    {
+      "id": "7b51906f3e84",
+      "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+      "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-28T00:09:28+00:00"
+    },
+    {
+      "id": "954a4dd50065",
+      "title": "Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "75acd10c2162",
+      "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+      "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-27T23:30:10+00:00"
+    },
+    {
+      "id": "c056ffe92b7c",
+      "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
+      "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-27T23:11:19+00:00"
+    },
+    {
+      "id": "b1e7b7427f55",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-27T23:05:52+00:00"
+    },
+    {
+      "id": "c308a0540dee",
+      "title": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
+      "url": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-27T23:03:37+00:00"
+    },
     {
       "id": "205ba10eaacf",
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-27T22:12:03+00:00"
-    },
-    {
-      "id": "a523bdba306f",
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-27T21:55:31+00:00"
+      "publishedAt": "2026-12-27T22:57:46+00:00"
+    },
+    {
+      "id": "48a0eda34941",
+      "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-27T22:41:07+00:00"
+    },
+    {
+      "id": "375cfbb9baf9",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-27T22:37:54+00:00"
     },
     {
       "id": "55eda26257ff",
@@ -32,7 +203,7 @@
     },
     {
       "id": "7bca7ad2280f",
-      "title": "Serbia’s student-backed Saicic projected to win presidential election",
+      "title": "Serbia’s student-backed Saicic declares victory in presidential election",
       "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
       "source": "Al Jazeera",
       "sourceId": "aljazeera",
@@ -130,15 +301,6 @@
       "publishedAt": "2026-12-27T18:46:51+00:00"
     },
     {
-      "id": "375cfbb9baf9",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-27T18:18:37+00:00"
-    },
-    {
       "id": "5fbbf2eb0a9e",
       "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
@@ -157,24 +319,6 @@
       "publishedAt": "2026-12-27T18:01:45+00:00"
     },
     {
-      "id": "e925b5f420aa",
-      "title": "Helicopter crash in Nepal kills all four on board",
-      "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T17:59:10+00:00"
-    },
-    {
-      "id": "64dc34fa0ed6",
-      "title": "Wartime budget leaves Iranian workers facing runaway inflation",
-      "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T17:54:48+00:00"
-    },
-    {
       "id": "ecf1e93b7990",
       "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
@@ -182,15 +326,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-27T17:51:10+00:00"
-    },
-    {
-      "id": "d5da7baa5a3c",
-      "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
-      "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T17:00:00+00:00"
     },
     {
       "id": "09a446d85d89",
@@ -202,42 +337,6 @@
       "publishedAt": "2026-12-27T16:40:24+00:00"
     },
     {
-      "id": "40bac2c9acac",
-      "title": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T16:36:01+00:00"
-    },
-    {
-      "id": "c39420a00eaf",
-      "title": "Gaza’s displaced children share their wishes for 2027",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T16:31:03+00:00"
-    },
-    {
-      "id": "441bf0b2e098",
-      "title": "Russian attacks kill at least 13 across Ukraine",
-      "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T16:30:35+00:00"
-    },
-    {
-      "id": "660bffc90ab9",
-      "title": "Hezbollah holds funeral for commander killed in Israeli strike",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T16:17:30+00:00"
-    },
-    {
       "id": "8967dc5337b5",
       "title": "Historic Paris BHV department store closes after 170 years",
       "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
@@ -245,78 +344,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-27T16:09:39+00:00"
-    },
-    {
-      "id": "5d221459b3b1",
-      "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T15:23:21+00:00"
-    },
-    {
-      "id": "831dd064ffcb",
-      "title": "‘US pressure on Cuba is causing enormous mental health crisis’",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T15:23:16+00:00"
-    },
-    {
-      "id": "9ee50dda9551",
-      "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
-      "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T15:21:37+00:00"
-    },
-    {
-      "id": "b706fcc43ea7",
-      "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T15:06:02+00:00"
-    },
-    {
-      "id": "811eb5d64952",
-      "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T15:00:43+00:00"
-    },
-    {
-      "id": "273dabb933c7",
-      "title": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
-      "url": "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T14:54:31+00:00"
-    },
-    {
-      "id": "63485aac72b9",
-      "title": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T14:50:32+00:00"
-    },
-    {
-      "id": "ed19152c12b2",
-      "title": "Tracking the US warship spotted off Cuba",
-      "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T14:02:39+00:00"
     },
     {
       "id": "3d21e8792955",
@@ -445,15 +472,6 @@
       "publishedAt": "2026-12-26T23:05:52+00:00"
     },
     {
-      "id": "b68152266c2d",
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-26T20:45:16+00:00"
-    },
-    {
       "id": "885947f0bafb",
       "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
       "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
@@ -490,15 +508,6 @@
       "publishedAt": "2026-12-26T17:10:46+00:00"
     },
     {
-      "id": "5b8c5e3ec85f",
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-26T16:48:08+00:00"
-    },
-    {
       "id": "a874784deb6c",
       "title": "Watch: Are Boxing Day sales as popular as they used to be?",
       "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
@@ -533,15 +542,6 @@
       "sourceId": "dw",
       "domain": "dw.com",
       "publishedAt": "2026-12-26T15:50:00+00:00"
-    },
-    {
-      "id": "852bf8111c1c",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-26T15:19:58+00:00"
     },
     {
       "id": "f5e68a35e1a5",
@@ -650,24 +650,6 @@
       "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-25T08:19:46+00:00"
-    },
-    {
-      "id": "90273b7e07bb",
-      "title": "Christmas shows 'our fears can be met with hope beyond measure'",
-      "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-25T07:52:16+00:00"
-    },
-    {
-      "id": "7d38821f78e4",
-      "title": "The Nairobi roundabout home to 50 churches",
-      "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-25T00:09:13+00:00"
     }
   ],
   "topics": [
@@ -753,9 +735,9 @@
           ]
         }
       ],
-      "score": 13,
+      "score": 14,
       "evidenceIds": [
-        "b706fcc43ea7",
+        "954a4dd50065",
         "916c1e202644"
       ],
       "articleCount": 2,
@@ -841,14 +823,12 @@
           ]
         }
       ],
-      "score": 7,
-      "evidenceIds": [
-        "64dc34fa0ed6"
-      ],
-      "articleCount": 1,
-      "sourceCount": 1,
+      "score": 0,
+      "evidenceIds": [],
+      "articleCount": 0,
+      "sourceCount": 0,
       "stressHeadlines": 0,
-      "coverage": "sınırlı"
+      "coverage": "veri yok"
     },
     {
       "id": "trade",
@@ -1019,16 +999,15 @@
           ]
         }
       ],
-      "score": 27,
+      "score": 21,
       "evidenceIds": [
-        "b706fcc43ea7",
+        "954a4dd50065",
         "a6549e36bd7d",
-        "ecc03eb6755b",
-        "5b8c5e3ec85f"
+        "ecc03eb6755b"
       ],
-      "articleCount": 4,
+      "articleCount": 3,
       "sourceCount": 2,
-      "stressHeadlines": 2,
+      "stressHeadlines": 1,
       "coverage": "sınırlı"
     },
     {
@@ -1113,7 +1092,7 @@
           ]
         }
       ],
-      "score": 7,
+      "score": 6,
       "evidenceIds": [
         "3d21e8792955"
       ],
@@ -2079,7 +2058,7 @@
         }
       ],
       "status": "ok",
-      "fetchedAt": "2026-12-27T22:23:21+00:00",
+      "fetchedAt": "2026-12-28T02:53:17+00:00",
       "latest": {
         "date": "2026-12-24",
         "value": 51.604
@@ -2094,23 +2073,23 @@
       "name": "BBC World",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-27T22:23:21+00:00",
-      "count": 24
+      "checkedAt": "2026-12-28T02:53:17+00:00",
+      "count": 23
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-27T22:23:21+00:00",
-      "count": 13
+      "checkedAt": "2026-12-28T02:53:17+00:00",
+      "count": 15
     },
     {
       "id": "dw",
       "name": "DW",
       "url": "https://rss.dw.com/rdf/rss-en-world",
       "status": "ok",
-      "checkedAt": "2026-12-27T22:23:21+00:00",
+      "checkedAt": "2026-12-28T02:53:17+00:00",
       "count": 13
     },
     {
@@ -2118,7 +2097,7 @@
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "status": "ok",
-      "checkedAt": "2026-12-27T22:23:21+00:00",
+      "checkedAt": "2026-12-28T02:53:17+00:00",
       "count": 25
     },
     {
@@ -2126,36 +2105,46 @@
       "name": "ECB",
       "url": "https://www.ecb.europa.eu/rss/press.html",
       "status": "unavailable",
-      "checkedAt": "2026-12-27T22:23:21+00:00",
+      "checkedAt": "2026-12-28T02:53:17+00:00",
       "count": 0
     }
   ],
   "analysis": {
-    "summary": "Enerji arzında deniz geçişi kesintisi olursa fiyatlar ve taşımacılık maliyetleri artabilir; bu durum cari açığa ve ithalat maliyetlerine baskı yaratır.",
+    "summary": "Arz kesilirse ithalat maliyeti artabilir; diplomatik gerilim yükselirse petrol ve taşımacılık maliyetlerinde yukarı yönlü baskı.",
     "notes": [
       {
         "topic": "energy",
-        "text": "Enerji arzında veya deniz geçişlerinde teyit edilmiş kesinti olursa petrol ve navlun maliyetlerinde yukarı yönlü baskı bekliyoruz; Türkiye’de ilk yansıma akaryakıt ve taşımacılık fiyatları artabilir.",
+        "text": "Arz kesilirse ithalat maliyeti artabilir; diplomatik gerilim yükselirse petrol ve taşımacılık maliyetlerinde yukarı yönlü baskı.",
         "evidenceIds": [
-          "b706fcc43ea7"
+          "954a4dd50065",
+          "916c1e202644"
         ]
       },
       {
-        "topic": "energy",
-        "text": "Iran ve jeopolitik gerilim nedeniyle ithalat maliyetleri artabilir; bu durum cari açığa ve enflasyon baskısı yaratabilir.",
+        "topic": "security",
+        "text": "Yerel çatışmalar veya uluslararası müdahale, enerji altyapısını tehdit edebilir ve fiyatlarındaki volatiliteyi artırabilir.",
         "evidenceIds": [
-          "916c1e202644"
+          "954a4dd50065",
+          "a6549e36bd7d",
+          "ecc03eb6755b"
+        ]
+      },
+      {
+        "topic": "climate",
+        "text": "Iklimi olayları, tarımsal üretimi ve gıda zincirlerini etkileyerek dolaylı olarak enerji talebini ve fiyatları etkileyebilir.",
+        "evidenceIds": [
+          "3d21e8792955"
         ]
       }
     ],
     "status": "ok",
     "provider": "OpenRouter Free",
     "model": "nvidia/nemotron-3.5-lightning:free",
-    "generatedAt": "2026-12-27T22:23:21+00:00",
-    "fingerprint": "149f5a3da0966bce9b72771ce13476eae931c788ce70c944ddf86d4f8bcd9b40",
+    "generatedAt": "2026-12-28T02:53:17+00:00",
+    "fingerprint": "304b98927f84eda8ad1dc770cc4591a9d57e9d867502ae9c66157b2bb4290ed5",
     "requestedModel": "nvidia/nemotron-3.5-lightning:free",
     "usage": {
-      "totalTokens": 2652,
+      "totalTokens": 2825,
       "cost": 0
     }
   },
@@ -2742,6 +2731,17 @@
         "climate": 7
       },
       "articleCount": 74
+    },
+    {
+      "date": "2026-12-28",
+      "scores": {
+        "energy": 14,
+        "rates": 0,
+        "trade": 0,
+        "security": 21,
+        "climate": 6
+      },
+      "articleCount": 72
     }
   ],
   "editorial": {
@@ -2790,7 +2790,7 @@
       "Diplomatik gerilimi azaltan veya artıran somut adımlar."
     ],
     "evidenceIds": [
-      "b706fcc43ea7",
+      "954a4dd50065",
       "916c1e202644"
     ],
     "events": [],
