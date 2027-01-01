@@ -1,8 +1,341 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T02:47:34+00:00",
+  "generatedAt": "2027-01-01T11:15:48+00:00",
   "windowHours": 72,
   "articles": [
+    {
+      "id": "30789ef60e53",
+      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2027-01-01T11:03:29+00:00"
+    },
+    {
+      "id": "e9b1995964ca",
+      "title": "Ukraine reports six civilians killed during new year truce with Russia",
+      "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T10:43:59+00:00"
+    },
+    {
+      "id": "48c9ef693011",
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2027-01-01T10:43:50+00:00"
+    },
+    {
+      "id": "24a5af370e91",
+      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2027-01-01T10:41:37+00:00"
+    },
+    {
+      "id": "a8df22e15050",
+      "title": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
+      "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T10:37:01+00:00"
+    },
+    {
+      "id": "1f6030d6a148",
+      "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
+      "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T10:31:00+00:00"
+    },
+    {
+      "id": "87296f79a429",
+      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2027-01-01T10:06:43+00:00"
+    },
+    {
+      "id": "8563a4794380",
+      "title": "New Year protests erupt in Berlin over house evictions",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T09:57:56+00:00"
+    },
+    {
+      "id": "e9fd99fde4d2",
+      "title": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
+      "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T09:41:06+00:00"
+    },
+    {
+      "id": "95abd8a1869b",
+      "title": "Energy bills are soaring - here are four things you can do",
+      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2027-01-01T09:15:44+00:00"
+    },
+    {
+      "id": "ca4f91ef595f",
+      "title": "It's now easier to end a subscription - here's how to do it",
+      "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2027-01-01T08:59:50+00:00"
+    },
+    {
+      "id": "f83872a08e1a",
+      "title": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
+      "url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T08:43:39+00:00"
+    },
+    {
+      "id": "c7bf4cff8424",
+      "title": "Israeli attacks in Gaza kill 15, including two children",
+      "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T08:36:29+00:00"
+    },
+    {
+      "id": "c4904800f04f",
+      "title": "From Havana: Cuba on edge amid fears of another US attack",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T08:12:45+00:00"
+    },
+    {
+      "id": "f640c5ed8fcd",
+      "title": "Iran to host foreign ministers of five nations for regional security talks",
+      "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T08:07:19+00:00"
+    },
+    {
+      "id": "62c27e6f5e0f",
+      "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+      "url": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T07:19:03+00:00"
+    },
+    {
+      "id": "115a35814986",
+      "title": "Eisenkot is carrying on Netanyahu’s settlement project",
+      "url": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T07:10:41+00:00"
+    },
+    {
+      "id": "ce223a120b1c",
+      "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+      "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T07:10:27+00:00"
+    },
+    {
+      "id": "1a80fd267437",
+      "title": "Nigerian capital welcomes 2027 with first New Year fireworks",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T07:08:24+00:00"
+    },
+    {
+      "id": "02059d61a932",
+      "title": "Latin America’s failure to stand together on Cuba emboldens Trump",
+      "url": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T07:06:38+00:00"
+    },
+    {
+      "id": "ec99a41f8dfb",
+      "title": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
+      "url": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T07:04:16+00:00"
+    },
+    {
+      "id": "cf27aac6e6ff",
+      "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T06:48:22+00:00"
+    },
+    {
+      "id": "bb4778008df2",
+      "title": "Why it's getting easier to end your subscriptions",
+      "url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2027-01-01T06:41:47+00:00"
+    },
+    {
+      "id": "1fd779f9d135",
+      "title": "Could you be entitled to a £100 energy payment?",
+      "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2027-01-01T06:18:08+00:00"
+    },
+    {
+      "id": "afa14082d41d",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2027-01-01T06:13:43+00:00"
+    },
+    {
+      "id": "ef4f10124e48",
+      "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
+      "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T06:02:08+00:00"
+    },
+    {
+      "id": "918d64c941ab",
+      "title": "Putin hails war effort as Russians wish for peace",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T06:01:15+00:00"
+    },
+    {
+      "id": "02c73327eeb4",
+      "title": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
+      "url": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324?maca=en-rss-en-world-4025-rdf",
+      "source": "DW",
+      "sourceId": "dw",
+      "domain": "dw.com",
+      "publishedAt": "2027-01-01T06:00:00+00:00"
+    },
+    {
+      "id": "8264199be65a",
+      "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
+      "url": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T05:59:38+00:00"
+    },
+    {
+      "id": "facc10c67b8b",
+      "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T05:54:42+00:00"
+    },
+    {
+      "id": "11c4815c032a",
+      "title": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T05:17:12+00:00"
+    },
+    {
+      "id": "e01dc7c561fc",
+      "title": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
+      "url": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T05:00:35+00:00"
+    },
+    {
+      "id": "35b40a7b67a6",
+      "title": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
+      "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T04:47:57+00:00"
+    },
+    {
+      "id": "6b68004cc3af",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2027-01-01T04:10:27+00:00"
+    },
+    {
+      "id": "4dc60b23c982",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2027-01-01T02:52:11+00:00"
+    },
+    {
+      "id": "66de4ba3cdf6",
+      "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+      "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T02:47:11+00:00"
+    },
+    {
+      "id": "db270bb7fda0",
+      "title": "Gaza families live in dire conditions as world ushers in New Year",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T02:45:44+00:00"
+    },
     {
       "id": "2683f407a239",
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
@@ -11,60 +344,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2027-01-01T02:43:08+00:00"
-    },
-    {
-      "id": "d4b17d52755e",
-      "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-      "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T02:18:25+00:00"
-    },
-    {
-      "id": "87296f79a429",
-      "title": "At least 60 dead after avalanche buries Kashmir village",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2027-01-01T01:43:18+00:00"
-    },
-    {
-      "id": "d4131f80a528",
-      "title": "Trump announces 15 percent tariff on copper imports to US",
-      "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T01:41:26+00:00"
-    },
-    {
-      "id": "d7c39d6dae4b",
-      "title": "Will I get the £100 energy payment and when will I receive it?",
-      "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2027-01-01T01:36:19+00:00"
-    },
-    {
-      "id": "95abd8a1869b",
-      "title": "Four things to consider as energy prices soar",
-      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2027-01-01T01:34:37+00:00"
-    },
-    {
-      "id": "e3a75f5cea4e",
-      "title": "Nigeria recalls UN ambassador over Cuba remarks",
-      "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T01:34:18+00:00"
     },
     {
       "id": "54d0bb1d5300",
@@ -76,24 +355,6 @@
       "publishedAt": "2027-01-01T01:08:55+00:00"
     },
     {
-      "id": "bd313c44b267",
-      "title": "European leaders address war, economic challenges in New Year messages",
-      "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T01:05:39+00:00"
-    },
-    {
-      "id": "0b6e4755f9f0",
-      "title": "Betting on the Cuba strike: What we know",
-      "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T00:58:06+00:00"
-    },
-    {
       "id": "8f00ef60f6e5",
       "title": "South Africans turn to drones to help tackle sky-high crime rate",
       "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
@@ -103,105 +364,6 @@
       "publishedAt": "2027-01-01T00:38:44+00:00"
     },
     {
-      "id": "acae6b3b1d7f",
-      "title": "Kenya aid cuts deepen refugee hunger",
-      "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T00:32:37+00:00"
-    },
-    {
-      "id": "0166274daa34",
-      "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
-      "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T00:17:15+00:00"
-    },
-    {
-      "id": "bcaac9f1bd08",
-      "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
-      "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T00:16:17+00:00"
-    },
-    {
-      "id": "ca4f91ef595f",
-      "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
-      "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2027-01-01T00:15:13+00:00"
-    },
-    {
-      "id": "8e771a6dda75",
-      "title": "Danes brave icy North Sea for New Year’s Eve swim",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T00:06:57+00:00"
-    },
-    {
-      "id": "48c9ef693011",
-      "title": "Energy bills rise for millions as new price cap kicks in",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2027-01-01T00:03:35+00:00"
-    },
-    {
-      "id": "78f3f557f47c",
-      "title": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options",
-      "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T00:00:00+00:00"
-    },
-    {
-      "id": "6b68004cc3af",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-31T23:49:15+00:00"
-    },
-    {
-      "id": "ce866b7b761f",
-      "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
-      "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-31T23:47:25+00:00"
-    },
-    {
-      "id": "91fef654fb96",
-      "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
-      "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-31T23:45:46+00:00"
-    },
-    {
-      "id": "b800d00a28e8",
-      "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
-      "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-31T22:27:48+00:00"
-    },
-    {
       "id": "e1842ab12490",
       "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
       "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
@@ -209,24 +371,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-31T22:01:34+00:00"
-    },
-    {
-      "id": "24a5af370e91",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-31T21:46:27+00:00"
-    },
-    {
-      "id": "d084284221f9",
-      "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-31T21:17:56+00:00"
     },
     {
       "id": "da08ee6e448b",
@@ -256,42 +400,6 @@
       "publishedAt": "2026-12-31T21:01:00+00:00"
     },
     {
-      "id": "95713754ca84",
-      "title": "Lula excludes former environment minister from new cabinet",
-      "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-31T20:56:00+00:00"
-    },
-    {
-      "id": "b8a550c5645e",
-      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-      "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-31T20:46:16+00:00"
-    },
-    {
-      "id": "7cd96eae46bd",
-      "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
-      "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-31T20:34:16+00:00"
-    },
-    {
-      "id": "1e3338e22342",
-      "title": "Gurez avalanche in Kashmir region reported days after it struck",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-31T20:28:53+00:00"
-    },
-    {
       "id": "8d4cb6eb53c9",
       "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
@@ -299,69 +407,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-31T20:15:31+00:00"
-    },
-    {
-      "id": "793e23f7eebb",
-      "title": "Cities across the world are welcoming 2027",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-31T20:14:31+00:00"
-    },
-    {
-      "id": "b2aa7176de97",
-      "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-31T19:53:38+00:00"
-    },
-    {
-      "id": "1caff636f917",
-      "title": "Cuba opposition leader released after 57-hour detention, NGO says",
-      "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-31T19:42:42+00:00"
-    },
-    {
-      "id": "afabfd46ecaf",
-      "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
-      "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-31T19:25:01+00:00"
-    },
-    {
-      "id": "f6854d89db81",
-      "title": "Could the war in Sudan spread beyond its borders?",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-31T19:24:50+00:00"
-    },
-    {
-      "id": "7b03eeada0f9",
-      "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
-      "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-31T19:18:22+00:00"
-    },
-    {
-      "id": "3f45d31f548e",
-      "title": "FCC approves second US data centre project in space",
-      "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-31T19:05:20+00:00"
     },
     {
       "id": "a4baf72e9994",
@@ -643,15 +688,6 @@
       "publishedAt": "2026-12-30T13:02:34+00:00"
     },
     {
-      "id": "7ed110e99073",
-      "title": "New Dune film to be released in China despite cancellation of premiere",
-      "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-30T12:51:21+00:00"
-    },
-    {
       "id": "c5e87062ea5f",
       "title": "Pakistan's music finds listeners beyond political borders",
       "url": "https://www.dw.com/en/pakistan-s-music-finds-listeners-beyond-political-borders/a-80320484?maca=en-rss-en-world-4025-rdf",
@@ -659,15 +695,6 @@
       "sourceId": "dw",
       "domain": "dw.com",
       "publishedAt": "2026-12-30T12:51:00+00:00"
-    },
-    {
-      "id": "0e2d83aa78ea",
-      "title": "Corsican crime figure shot dead in French Riviera",
-      "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-30T11:50:23+00:00"
     },
     {
       "id": "0b11307b8190",
@@ -686,15 +713,6 @@
       "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-30T10:47:35+00:00"
-    },
-    {
-      "id": "cf0bcb40ced6",
-      "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
-      "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-30T10:28:38+00:00"
     },
     {
       "id": "b2ed4a75feec",
@@ -758,15 +776,6 @@
       "sourceId": "dw",
       "domain": "dw.com",
       "publishedAt": "2026-12-29T20:04:00+00:00"
-    },
-    {
-      "id": "5c0c94453093",
-      "title": "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
-      "url": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-world-4025-rdf",
-      "source": "DW",
-      "sourceId": "dw",
-      "domain": "dw.com",
-      "publishedAt": "2026-12-29T17:33:00+00:00"
     },
     {
       "id": "e6d1c7d7a392",
@@ -861,14 +870,15 @@
           ]
         }
       ],
-      "score": 17,
+      "score": 19,
       "evidenceIds": [
-        "78f3f557f47c",
+        "f640c5ed8fcd",
+        "afa14082d41d",
         "2e1d5bd27bfe"
       ],
-      "articleCount": 2,
+      "articleCount": 3,
       "sourceCount": 2,
-      "stressHeadlines": 1,
+      "stressHeadlines": 0,
       "coverage": "sınırlı"
     },
     {
@@ -1037,14 +1047,13 @@
           ]
         }
       ],
-      "score": 20,
+      "score": 7,
       "evidenceIds": [
-        "d4131f80a528",
         "6b68004cc3af"
       ],
-      "articleCount": 2,
-      "sourceCount": 2,
-      "stressHeadlines": 1,
+      "articleCount": 1,
+      "sourceCount": 1,
+      "stressHeadlines": 0,
       "coverage": "sınırlı"
     },
     {
@@ -1128,19 +1137,17 @@
           ]
         }
       ],
-      "score": 53,
+      "score": 39,
       "evidenceIds": [
-        "d4b17d52755e",
-        "bd313c44b267",
-        "bcaac9f1bd08",
-        "78f3f557f47c",
+        "1f6030d6a148",
+        "ce223a120b1c",
+        "918d64c941ab",
         "6b68004cc3af",
-        "8d4cb6eb53c9",
-        "f6854d89db81"
+        "8d4cb6eb53c9"
       ],
-      "articleCount": 7,
+      "articleCount": 5,
       "sourceCount": 2,
-      "stressHeadlines": 0,
+      "stressHeadlines": 1,
       "coverage": "sınırlı"
     },
     {
@@ -2185,7 +2192,7 @@
         }
       ],
       "status": "ok",
-      "fetchedAt": "2027-01-01T02:47:34+00:00",
+      "fetchedAt": "2027-01-01T11:15:48+00:00",
       "latest": {
         "date": "2026-12-31",
         "value": 51.8376
@@ -2200,7 +2207,7 @@
       "name": "BBC World",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
-      "checkedAt": "2027-01-01T02:47:34+00:00",
+      "checkedAt": "2027-01-01T11:15:48+00:00",
       "count": 37
     },
     {
@@ -2208,15 +2215,15 @@
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ok",
-      "checkedAt": "2027-01-01T02:47:34+00:00",
-      "count": 18
+      "checkedAt": "2027-01-01T11:15:48+00:00",
+      "count": 22
     },
     {
       "id": "dw",
       "name": "DW",
       "url": "https://rss.dw.com/rdf/rss-en-world",
       "status": "ok",
-      "checkedAt": "2027-01-01T02:47:34+00:00",
+      "checkedAt": "2027-01-01T11:15:48+00:00",
       "count": 12
     },
     {
@@ -2224,7 +2231,7 @@
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "status": "ok",
-      "checkedAt": "2027-01-01T02:47:34+00:00",
+      "checkedAt": "2027-01-01T11:15:48+00:00",
       "count": 25
     },
     {
@@ -2232,48 +2239,102 @@
       "name": "ECB",
       "url": "https://www.ecb.europa.eu/rss/press.html",
       "status": "unavailable",
-      "checkedAt": "2027-01-01T02:47:34+00:00",
+      "checkedAt": "2027-01-01T11:15:48+00:00",
       "count": 0
     }
   ],
   "analysis": {
-    "summary": "Enerji fiyatları ve jeopolitik riskler, maliyet beklentilerini öne çıkarıyor. Arz kesintisi olursa ithalat maliyeti ve enerji fiyatları artabilir; bu durum enflasyon ve ticaret dengelerini etkiler.",
+    "summary": "Enerji fiyatları ve jeopolitik riskler, maliyet beklentilerini öne çıkarıyor. Iran ile ilgili gelişmeler veya deniz geçişi kesintileri, akaryakıt fiyatlarını ve ithalat maliyetlerini yükseltebilir; bu durum Türkiye’de enflasyon baskısı ve taşımacılık maliyetlerini artırabilir.",
     "notes": [
       {
         "topic": "energy",
-        "text": "Enerji fiyatları ve jeopolitik riskler, maliyet beklentilerini öne çıkarıyor. Arz kesintisi olursa ithalat maliyeti ve enerji fiyatları artabilir; bu durum enflasyon ve ticaret dengelerini etkiler.",
+        "text": "Enerji fiyatları ve jeopolitik riskler, maliyet beklentilerini öne çıkarıyor. Iran ile ilgili gelişmeler veya deniz geçişi kesintileri, akaryakıt fiyatlarını ve ithalat maliyetlerini yükseltebilir; bu durum Türkiye’de enflasyon baskısı ve taşımacılık maliyetlerini artırabilir.",
         "evidenceIds": [
-          "78f3f557f47c",
+          "f640c5ed8fcd",
+          "afa14082d41d",
           "2e1d5bd27bfe"
         ]
       },
       {
         "topic": "trade",
-        "text": "Trump 15 prosentlik gümrük vergisi ile bakır ithalatını artırıyor; bu durum endüstriyel girdilerin ve taşıma maliyetlerini artırabilir.",
+        "text": "ABD-ABC otomotiv ticaretı ve gümrük tariffeleri, endüstriyel maliyetler üzerindeki etkisiyle değerlendirilmelidir.",
         "evidenceIds": [
-          "d4131f80a528"
+          "6b68004cc3af"
         ]
       },
       {
         "topic": "security",
-        "text": "Ortadoğu'da çatışma riskleri ve diplomatik gerilimler, enerji arzını ve deniz geçişlerini tehdit edebilir; bu da fiyatlarındaki volatiliteyi artırabilir.",
+        "text": "Ortadogu çatışmaları ve sınır geçişleri, enerji ve ticaret rotalarına baskı yaratabilir.",
         "evidenceIds": [
-          "d4b17d52755e",
-          "bd313c44b267",
-          "bcaac9f1bd08",
-          "78f3f557f47c",
-          "6b68004cc3af"
+          "1f6030d6a148",
+          "ce223a120b1c",
+          "918d64c941ab",
+          "6b68004cc3af",
+          "8d4cb6eb53c9"
         ]
       }
     ],
+    "editorial": {
+      "leadTopic": "energy",
+      "headline": "Enerji gündemi, maliyet beklentilerini öne çıkarıyor",
+      "summary": "Arz veya deniz geçişi kesintisi, enerji fiyatları ve taşımacılık maliyetleri üzerinden ekonomiye yayılıyor. Iran ile ilgili gelişmeler ve bölgesel güvenlik durumu, akaryakıt fiyatlarını ve ithalat maliyetlerini yükseltebiliyor; bu da Türkiye’de enflasyon baskısı ve cari açığı üzerindeki etkisiyle izlenmelidir.",
+      "intro": "Enerji & jeopolitik gündeminde kısa, orta ve uzun vadeli beklentilerimiz.",
+      "timeline": [
+        {
+          "id": "near",
+          "label": "KISA VADE",
+          "range": "İlk 2 hafta",
+          "title": "Kısa vadeli baskı",
+          "text": "İlk 2 hafta içinde petrol fiyatları ve akaryakıt fiyatları bölgesel gelişmelere tepki vererek yukarı yönlü baskı gösterebilir. Türkiye’de ilk yansıma taşıma ve ithalat maliyetlerinde görülmesi bekleniyor.",
+          "tags": [
+            "Enerji maliyeti",
+            "Enflasyon baskısı"
+          ]
+        },
+        {
+          "id": "medium",
+          "label": "ORTA VADE",
+          "range": "2 hafta – 3 ay",
+          "title": "Orta vadeli yayılım",
+          "text": "2 hafta ile 3 ay arasında enerji fiyatlarının yüksek kalması, üretici fiyatlarına ve cari dengeye taşınmasını sağlayabilir. Bu durum alanda faiz indirimleri için kullanılabilir alanı daraltabilir.",
+          "tags": [
+            "Enflasyon baskısı",
+            "Tedarik baskısı"
+          ]
+        },
+        {
+          "id": "long",
+          "label": "UZUN VADE",
+          "range": "3 – 12 ay",
+          "title": "Uzun vadeli güvenlik",
+          "text": "3 ile 12 ay arasında enerji tedarikini çeşitlendirme ve verimlilik yatırımları, belirsizliğin altında şirketlerin avantaj kazanmasını sağlayabilir. Kalıcı normalleşme maliyet baskısını tersine çevirebilir.",
+          "tags": [
+            "Tedarik baskısı",
+            "Finansman baskısı"
+          ]
+        }
+      ],
+      "watch": [
+        "Enerji arzında veya deniz geçişlerinde teyit edilmiş kesinti",
+        "Petrol fiyatlarındaki hareketin kalıcı hâle gelmesi",
+        "Diplomatik gerilimi azaltan veya artıran somut adımlar"
+      ],
+      "evidenceIds": [
+        "f640c5ed8fcd",
+        "afa14082d41d",
+        "2e1d5bd27bfe"
+      ],
+      "events": [],
+      "origin": "free-ai"
+    },
     "status": "ok",
     "provider": "OpenRouter Free",
     "model": "nvidia/nemotron-3.5-lightning:free",
-    "generatedAt": "2027-01-01T02:47:34+00:00",
-    "fingerprint": "cb56a3806cda2465fff359a53129e77ecb8f3e5d74a90e4c9682f2140847d49a",
+    "generatedAt": "2027-01-01T11:15:48+00:00",
+    "fingerprint": "23ec96a2840424351befa448662fa6b6c94e9329d53058cff0a608a05b6b4abb",
     "requestedModel": "nvidia/nemotron-3.5-lightning:free",
     "usage": {
-      "totalTokens": 2856,
+      "totalTokens": 3122,
       "cost": 0
     }
   },
@@ -2908,27 +2969,27 @@
     {
       "date": "2027-01-01",
       "scores": {
-        "energy": 17,
+        "energy": 19,
         "rates": 0,
-        "trade": 20,
-        "security": 53,
+        "trade": 7,
+        "security": 39,
         "climate": 0
       },
-      "articleCount": 86
+      "articleCount": 87
     }
   ],
   "editorial": {
     "leadTopic": "energy",
-    "headline": "Enerji gündemi, maliyet beklentilerini öne çıkarıyor.",
-    "summary": "Arz veya deniz geçişi kesintisi, enerji fiyatları ve taşımacılık maliyetleri üzerinden ekonomiye yayılabilir. Enerji ithalat maliyeti ve cari açık üzerinde baskı oluşabilir; akaryakıt ve üretim maliyetleri etkilenebilir.",
+    "headline": "Enerji gündemi, maliyet beklentilerini öne çıkarıyor",
+    "summary": "Arz veya deniz geçişi kesintisi, enerji fiyatları ve taşımacılık maliyetleri üzerinden ekonomiye yayılıyor. Iran ile ilgili gelişmeler ve bölgesel güvenlik durumu, akaryakıt fiyatlarını ve ithalat maliyetlerini yükseltebiliyor; bu da Türkiye’de enflasyon baskısı ve cari açığı üzerindeki etkisiyle izlenmelidir.",
     "intro": "Enerji & jeopolitik gündeminde kısa, orta ve uzun vadeli beklentilerimiz.",
     "timeline": [
       {
         "id": "near",
         "label": "KISA VADE",
         "range": "İlk 2 hafta",
-        "title": "İlk baskı enerji ve taşımacılıkta",
-        "text": "Gerilim sürerse petrol ve navlun maliyetlerinde yukarı yönlü baskı bekliyoruz. Türkiye’de ilk yansıma akaryakıt, taşımacılık ve ithal girdi fiyatlarında görülebilir.",
+        "title": "Kısa vadeli baskı",
+        "text": "İlk 2 hafta içinde petrol fiyatları ve akaryakıt fiyatları bölgesel gelişmelere tepki vererek yukarı yönlü baskı gösterebilir. Türkiye’de ilk yansıma taşıma ve ithalat maliyetlerinde görülmesi bekleniyor.",
         "tags": [
           "Enerji maliyeti",
           "Enflasyon baskısı"
@@ -2938,8 +2999,8 @@
         "id": "medium",
         "label": "ORTA VADE",
         "range": "2 hafta – 3 ay",
-        "title": "Maliyetler enflasyona yayılabilir",
-        "text": "Enerji fiyatları yüksek kalırsa maliyet baskısının üretici fiyatlarına ve cari dengeye taşınmasını bekliyoruz. Bu durum faiz indirimleri için alanı daraltabilir.",
+        "title": "Orta vadeli yayılım",
+        "text": "2 hafta ile 3 ay arasında enerji fiyatlarının yüksek kalması, üretici fiyatlarına ve cari dengeye taşınmasını sağlayabilir. Bu durum alanda faiz indirimleri için kullanılabilir alanı daraltabilir.",
         "tags": [
           "Enflasyon baskısı",
           "Tedarik baskısı"
@@ -2949,8 +3010,8 @@
         "id": "long",
         "label": "UZUN VADE",
         "range": "3 – 12 ay",
-        "title": "Tedarik güvenliği öne çıkacak",
-        "text": "Uzayan belirsizlikte enerji tedarikini çeşitlendiren ve verimlilik yatırımı yapan şirketlerin avantaj kazanmasını bekliyoruz. Kalıcı normalleşme maliyet baskısını tersine çevirebilir.",
+        "title": "Uzun vadeli güvenlik",
+        "text": "3 ile 12 ay arasında enerji tedarikini çeşitlendirme ve verimlilik yatırımları, belirsizliğin altında şirketlerin avantaj kazanmasını sağlayabilir. Kalıcı normalleşme maliyet baskısını tersine çevirebilir.",
         "tags": [
           "Tedarik baskısı",
           "Finansman baskısı"
@@ -2958,16 +3019,17 @@
       }
     ],
     "watch": [
-      "Enerji arzında veya deniz geçişlerinde teyit edilmiş kesinti.",
-      "Petrol fiyatlarındaki hareketin kalıcı hâle gelmesi.",
-      "Diplomatik gerilimi azaltan veya artıran somut adımlar."
+      "Enerji arzında veya deniz geçişlerinde teyit edilmiş kesinti",
+      "Petrol fiyatlarındaki hareketin kalıcı hâle gelmesi",
+      "Diplomatik gerilimi azaltan veya artıran somut adımlar"
     ],
     "evidenceIds": [
-      "78f3f557f47c",
+      "f640c5ed8fcd",
+      "afa14082d41d",
       "2e1d5bd27bfe"
     ],
     "events": [],
-    "origin": "rules"
+    "origin": "free-ai"
   },
   "methodologyVersion": "1.0",
   "forecastStatus": "uncalibrated-scenarios",
