@@ -1,8 +1,215 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T00:46:12+00:00",
+  "generatedAt": "2027-01-02T07:48:16+00:00",
   "windowHours": 72,
   "articles": [
+    {
+      "id": "587d8c9d9d48",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2027-01-02T07:46:52+00:00"
+    },
+    {
+      "id": "f240cf0c2dd1",
+      "title": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
+      "url": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-02T07:13:47+00:00"
+    },
+    {
+      "id": "5b45a0f2cd65",
+      "title": "Condemn loudly, act never: Why the US gets away with striking Cuba",
+      "url": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-02T07:00:06+00:00"
+    },
+    {
+      "id": "3224d24be2ac",
+      "title": "Trump wants all of Latin America to do as he says",
+      "url": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-02T06:55:13+00:00"
+    },
+    {
+      "id": "c0638b4a44bd",
+      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2027-01-02T06:53:12+00:00"
+    },
+    {
+      "id": "eab6745713fc",
+      "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+      "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2027-01-02T06:01:22+00:00"
+    },
+    {
+      "id": "d294f7003d1b",
+      "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+      "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-02T06:01:19+00:00"
+    },
+    {
+      "id": "3cf3cf5b54b5",
+      "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+      "url": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-02T05:59:33+00:00"
+    },
+    {
+      "id": "a8fb4f57ff7c",
+      "title": "Why did Trump attack Iran now?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-02T05:47:36+00:00"
+    },
+    {
+      "id": "eb97604ec917",
+      "title": "Lamine Yamal available for Barcelona derby after month out with injury",
+      "url": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-02T05:37:43+00:00"
+    },
+    {
+      "id": "195f25fd7662",
+      "title": "US and Israel attack Iran again: What we know so far",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-02T04:35:53+00:00"
+    },
+    {
+      "id": "fd0759d89ebe",
+      "title": "Eyewitness captures moment US-Israel strike hits Iran",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-02T04:03:12+00:00"
+    },
+    {
+      "id": "762da86051b9",
+      "title": "US-Israel strikes target Iran’s supreme leader and other officials",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-02T03:52:07+00:00"
+    },
+    {
+      "id": "576a8301faa4",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2027-01-02T03:28:53+00:00"
+    },
+    {
+      "id": "bf6c2db128bc",
+      "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-02T02:47:19+00:00"
+    },
+    {
+      "id": "345f22f5f0e7",
+      "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+      "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-02T02:43:38+00:00"
+    },
+    {
+      "id": "36068bb2c9e9",
+      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2027-01-02T02:33:52+00:00"
+    },
+    {
+      "id": "aaf027c0aa7d",
+      "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+      "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-02T02:06:00+00:00"
+    },
+    {
+      "id": "94171d9c1c02",
+      "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+      "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "sourceId": "bbc-world",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2027-01-02T01:47:25+00:00"
+    },
+    {
+      "id": "d2e6b8520965",
+      "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-02T01:30:16+00:00"
+    },
+    {
+      "id": "2c3dd9995062",
+      "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-02T01:29:08+00:00"
+    },
+    {
+      "id": "041217cd91f6",
+      "title": "California hit by flash floods on New Year’s Day",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-02T01:07:09+00:00"
+    },
+    {
+      "id": "d0945a370688",
+      "title": "Uganda’s Mount Elgon families fight to keep their land",
+      "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+      "source": "Al Jazeera",
+      "sourceId": "aljazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-02T00:55:24+00:00"
+    },
     {
       "id": "bf015baab6e8",
       "title": "Explosions reported in Tel Aviv and Jerusalem",
@@ -14,21 +221,12 @@
     },
     {
       "id": "3bf0b7056a6f",
-      "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+      "title": "Iran war live: Trump’s US, Israel launch attacks on Iran; IRGC hits back",
       "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
       "source": "Al Jazeera",
       "sourceId": "aljazeera",
       "domain": "aljazeera.com",
       "publishedAt": "2027-01-02T00:00:00+00:00"
-    },
-    {
-      "id": "cd2e8374127e",
-      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2027-01-01T23:42:46+00:00"
     },
     {
       "id": "0f4010a3c578",
@@ -59,7 +257,7 @@
     },
     {
       "id": "571e936ad9f3",
-      "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
+      "title": "Iran fires missiles in response to new joint US-Israeli attack",
       "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
       "source": "Al Jazeera",
       "sourceId": "aljazeera",
@@ -94,15 +292,6 @@
       "publishedAt": "2027-01-01T22:20:53+00:00"
     },
     {
-      "id": "dcf88c13c249",
-      "title": "Several injured after truck explodes in New York",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T21:49:52+00:00"
-    },
-    {
       "id": "4dc60b23c982",
       "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
       "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
@@ -110,51 +299,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2027-01-01T21:48:47+00:00"
-    },
-    {
-      "id": "f241a4cdf3ec",
-      "title": "New year storm hits California",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T21:46:06+00:00"
-    },
-    {
-      "id": "e93fb7d79d1b",
-      "title": "French police investigate new year explosion that injured dozens",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T21:27:54+00:00"
-    },
-    {
-      "id": "cd537a84328c",
-      "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T20:41:10+00:00"
-    },
-    {
-      "id": "f5626b0be856",
-      "title": "Truck explosion in New York City injures eight people",
-      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2027-01-01T20:38:39+00:00"
-    },
-    {
-      "id": "1c6122295b98",
-      "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
-      "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T20:18:34+00:00"
     },
     {
       "id": "f448e1ca4f71",
@@ -166,24 +310,6 @@
       "publishedAt": "2027-01-01T20:03:00+00:00"
     },
     {
-      "id": "b9c20cadddd8",
-      "title": "Thousands take part in Dutch new year dive into sea",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T20:00:43+00:00"
-    },
-    {
-      "id": "87b540ca00d4",
-      "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
-      "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T19:59:05+00:00"
-    },
-    {
       "id": "d431bb9937ef",
       "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
       "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
@@ -191,42 +317,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2027-01-01T19:52:32+00:00"
-    },
-    {
-      "id": "e98bf72495b5",
-      "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T19:23:44+00:00"
-    },
-    {
-      "id": "d97c810d9204",
-      "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
-      "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T19:15:02+00:00"
-    },
-    {
-      "id": "e2ab91667040",
-      "title": "What might happen if the global cost of living crisis continues?",
-      "url": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T18:37:02+00:00"
-    },
-    {
-      "id": "544db5f78bb8",
-      "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
-      "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T18:19:04+00:00"
     },
     {
       "id": "533e36f9e051",
@@ -238,15 +328,6 @@
       "publishedAt": "2027-01-01T18:18:02+00:00"
     },
     {
-      "id": "eb2d0efa06d8",
-      "title": "Cuba relying on China to develop drones, US intel assessment claims",
-      "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T17:42:13+00:00"
-    },
-    {
       "id": "6d98d6bf869e",
       "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
       "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
@@ -256,15 +337,6 @@
       "publishedAt": "2027-01-01T17:37:50+00:00"
     },
     {
-      "id": "03c59fa384a8",
-      "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
-      "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T17:33:51+00:00"
-    },
-    {
       "id": "7714b965e21b",
       "title": "Inside Havana shipyard targeted by US strikes",
       "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
@@ -272,42 +344,6 @@
       "sourceId": "bbc-world",
       "domain": "bbc.co.uk",
       "publishedAt": "2027-01-01T17:12:38+00:00"
-    },
-    {
-      "id": "f2eea510bbd9",
-      "title": "New Year floods and landslides hit Indonesia",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T17:11:11+00:00"
-    },
-    {
-      "id": "9cc5ab8153ae",
-      "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
-      "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T17:06:40+00:00"
-    },
-    {
-      "id": "007737d59312",
-      "title": "Israeli tanks advance in southern Syria on first day of 2027",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T16:47:45+00:00"
-    },
-    {
-      "id": "a032ce225edd",
-      "title": "Chinese astronauts ring in 2027 from orbit",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
-      "source": "Al Jazeera",
-      "sourceId": "aljazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T16:30:47+00:00"
     },
     {
       "id": "7a9469f34aed",
@@ -355,15 +391,6 @@
       "publishedAt": "2027-01-01T12:00:00+00:00"
     },
     {
-      "id": "c542652fb3ac",
-      "title": "In pictures: World rings in new year with spectacular celebrations",
-      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2027-01-01T11:47:07+00:00"
-    },
-    {
       "id": "48c9ef693011",
       "title": "Energy bills rise for millions as price cap jumps by 26%",
       "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
@@ -389,6 +416,15 @@
       "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2027-01-01T08:59:50+00:00"
+    },
+    {
+      "id": "9b6dbcbb01f5",
+      "title": "US raises tariffs on Canadian vehicles, auto parts",
+      "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-world-4025-rdf",
+      "source": "DW",
+      "sourceId": "dw",
+      "domain": "dw.com",
+      "publishedAt": "2027-01-01T08:37:00+00:00"
     },
     {
       "id": "bb4778008df2",
@@ -421,19 +457,10 @@
       "id": "6b68004cc3af",
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2027-01-01T04:10:27+00:00"
-    },
-    {
-      "id": "2683f407a239",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2027-01-01T02:43:08+00:00"
     },
     {
       "id": "54d0bb1d5300",
@@ -688,15 +715,6 @@
       "publishedAt": "2026-12-30T19:17:46+00:00"
     },
     {
-      "id": "bb21cba0aeb0",
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-30T18:49:24+00:00"
-    },
-    {
       "id": "fd4cbb07c8b8",
       "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
       "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
@@ -733,9 +751,9 @@
       "publishedAt": "2026-12-30T16:12:12+00:00"
     },
     {
-      "id": "3b6522136364",
-      "title": "Emirati business women hit new record in 2026 ― despite gender bias",
-      "url": "https://www.dw.com/en/emirati-business-women-hit-new-record-in-2026-―-despite-gender-bias/a-80062393?maca=en-rss-en-world-4025-rdf",
+      "id": "2de703736460",
+      "title": "Emirati businesswomen hit new record in 2026 ― despite gender bias",
+      "url": "https://www.dw.com/en/emirati-businesswomen-hit-new-record-in-2026-―-despite-gender-bias/a-80062393?maca=en-rss-en-world-4025-rdf",
       "source": "DW",
       "sourceId": "dw",
       "domain": "dw.com",
@@ -760,15 +778,6 @@
       "publishedAt": "2026-12-30T15:14:00+00:00"
     },
     {
-      "id": "d1f58beca942",
-      "title": "African states condemn US strikes on Cuba",
-      "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-rdf",
-      "source": "DW",
-      "sourceId": "dw",
-      "domain": "dw.com",
-      "publishedAt": "2026-12-30T13:29:00+00:00"
-    },
-    {
       "id": "67c9dbc8d3fc",
       "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
       "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
@@ -778,15 +787,6 @@
       "publishedAt": "2026-12-30T13:02:34+00:00"
     },
     {
-      "id": "c5e87062ea5f",
-      "title": "Pakistan's music finds listeners beyond political borders",
-      "url": "https://www.dw.com/en/pakistan-s-music-finds-listeners-beyond-political-borders/a-80320484?maca=en-rss-en-world-4025-rdf",
-      "source": "DW",
-      "sourceId": "dw",
-      "domain": "dw.com",
-      "publishedAt": "2026-12-30T12:51:00+00:00"
-    },
-    {
       "id": "9c32e781adf6",
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
@@ -794,33 +794,6 @@
       "sourceId": "bbc-business",
       "domain": "bbc.co.uk",
       "publishedAt": "2026-12-30T10:47:35+00:00"
-    },
-    {
-      "id": "719a0643ba05",
-      "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
-      "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "sourceId": "bbc-world",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-30T06:10:02+00:00"
-    },
-    {
-      "id": "23286d214b98",
-      "title": "India's biggest corporate feuds that went public in 2026",
-      "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-30T01:40:10+00:00"
-    },
-    {
-      "id": "bffe3366eb39",
-      "title": "The end of the world? Why some experts are worried - and others aren't",
-      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "sourceId": "bbc-business",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2026-12-30T01:03:49+00:00"
     }
   ],
   "topics": [
@@ -906,18 +879,27 @@
           ]
         }
       ],
-      "score": 51,
+      "score": 100,
       "evidenceIds": [
+        "587d8c9d9d48",
+        "c0638b4a44bd",
+        "d294f7003d1b",
+        "a8fb4f57ff7c",
+        "195f25fd7662",
+        "fd0759d89ebe",
+        "762da86051b9",
+        "576a8301faa4",
+        "d2e6b8520965",
+        "2c3dd9995062",
         "3bf0b7056a6f",
-        "cd2e8374127e",
         "0f4010a3c578",
         "571e936ad9f3",
         "d8c98a6cf217",
         "2e1d5bd27bfe"
       ],
-      "articleCount": 6,
+      "articleCount": 15,
       "sourceCount": 2,
-      "stressHeadlines": 2,
+      "stressHeadlines": 6,
       "coverage": "sınırlı"
     },
     {
@@ -1086,7 +1068,7 @@
           ]
         }
       ],
-      "score": 5,
+      "score": 4,
       "evidenceIds": [
         "6b68004cc3af"
       ],
@@ -1176,11 +1158,11 @@
           ]
         }
       ],
-      "score": 42,
+      "score": 36,
       "evidenceIds": [
+        "576a8301faa4",
         "3bf0b7056a6f",
         "75049d80a6fa",
-        "87b540ca00d4",
         "b47a8014a941",
         "6b68004cc3af",
         "8d4cb6eb53c9"
@@ -1272,7 +1254,7 @@
           ]
         }
       ],
-      "score": 6,
+      "score": 5,
       "evidenceIds": [
         "69897bfec082"
       ],
@@ -2234,7 +2216,7 @@
         }
       ],
       "status": "ok",
-      "fetchedAt": "2027-01-02T00:46:12+00:00",
+      "fetchedAt": "2027-01-02T07:48:16+00:00",
       "latest": {
         "date": "2026-12-31",
         "value": 51.8376
@@ -2249,31 +2231,31 @@
       "name": "BBC World",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
-      "checkedAt": "2027-01-02T00:46:12+00:00",
-      "count": 41
+      "checkedAt": "2027-01-02T07:48:16+00:00",
+      "count": 40
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ok",
-      "checkedAt": "2027-01-02T00:46:12+00:00",
-      "count": 21
+      "checkedAt": "2027-01-02T07:48:16+00:00",
+      "count": 19
     },
     {
       "id": "dw",
       "name": "DW",
       "url": "https://rss.dw.com/rdf/rss-en-world",
       "status": "ok",
-      "checkedAt": "2027-01-02T00:46:12+00:00",
-      "count": 12
+      "checkedAt": "2027-01-02T07:48:16+00:00",
+      "count": 11
     },
     {
       "id": "aljazeera",
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "status": "ok",
-      "checkedAt": "2027-01-02T00:46:12+00:00",
+      "checkedAt": "2027-01-02T07:48:16+00:00",
       "count": 25
     },
     {
@@ -2281,58 +2263,33 @@
       "name": "ECB",
       "url": "https://www.ecb.europa.eu/rss/press.html",
       "status": "unavailable",
-      "checkedAt": "2027-01-02T00:46:12+00:00",
+      "checkedAt": "2027-01-02T07:48:16+00:00",
       "count": 0
     }
   ],
   "analysis": {
-    "summary": "Enerji fiyatları ve tedarik kesintileri, maliyet baskısını artırarak enflasyonu ve cari açığı etkileyebilir. Arz sorunları veya deniz geçişi engellikleri olursa ithalat maliyeti ve akaryakıt fiyatları yükselir.",
+    "summary": "Arz kesilirse ithalat maliyeti artabilir; petrol ve navlun maliyetlerinde yukarı yönlü baskı bekliyoruz.",
     "notes": [
       {
         "topic": "energy",
-        "text": "Iran ve bölgedeki çatışmalar, petrol arzını ve deniz geçişini tehdit eder; bu durum ithalat maliyetlerini ve enerji fiyatlarını yukarı çeker.",
+        "text": "Gerilim sürerse petrol ve navlun maliyetlerinde yukarı yönlü baskı bekliyoruz. Türkiye’de ilk yansıma akaryakıt, taşımacılık ve ithal girdi fiyatlarında görülebilir.",
         "evidenceIds": [
-          "3bf0b7056a6f",
-          "cd2e8374127e",
-          "0f4010a3c578",
-          "571e936ad9f3",
-          "d8c98a6cf217"
-        ]
-      },
-      {
-        "topic": "trade",
-        "text": "ABD'nin Kanada üzerindeki otomobil gümrükleri, ticaret akışını etkileyebilir ve endüstriyel maliyetlere baskı yaratabilir.",
-        "evidenceIds": [
-          "6b68004cc3af"
-        ]
-      },
-      {
-        "topic": "security",
-        "text": "Ukrayna'da yeni yıl füüsesi sona erdikten sonra missile uyarıları ve çatışmalar, enerji altyapısı ve güvenlik giderlerini etkileyebilir.",
-        "evidenceIds": [
-          "3bf0b7056a6f",
-          "75049d80a6fa",
-          "87b540ca00d4",
-          "b47a8014a941",
-          "6b68004cc3af"
-        ]
-      },
-      {
-        "topic": "climate",
-        "text": "İklim faktörleri ve gıda güvenliği, enerji üretim maliyetlerini ve tedarik zincirlerini etkileyebilir.",
-        "evidenceIds": [
-          "69897bfec082"
+          "587d8c9d9d48",
+          "c0638b4a44bd",
+          "d294f7003d1b",
+          "a8fb4f57ff7c",
+          "195f25fd7662"
         ]
       }
     ],
     "status": "ok",
     "provider": "OpenRouter Free",
     "model": "nvidia/nemotron-3.5-lightning:free",
-    "generatedAt": "2027-01-02T00:46:12+00:00",
-    "fingerprint": "a5d912b3dfeea8c6ed10e2a4ac7ae3346e2271d22f3acd8b67868a98ca717ade",
+    "generatedAt": "2027-01-02T07:48:16+00:00",
+    "fingerprint": "25b5ef23a10566653d0ef45aeae58b7d350d2647b48086261fc480e64758a166",
     "requestedModel": "nvidia/nemotron-3.5-lightning:free",
     "usage": {
-      "totalTokens": 3655,
+      "totalTokens": 3300,
       "cost": 0
     }
   },
@@ -2978,13 +2935,13 @@
     {
       "date": "2027-01-02",
       "scores": {
-        "energy": 51,
+        "energy": 100,
         "rates": 0,
-        "trade": 5,
-        "security": 42,
-        "climate": 6
+        "trade": 4,
+        "security": 36,
+        "climate": 5
       },
-      "articleCount": 91
+      "articleCount": 88
     }
   ],
   "editorial": {
@@ -3033,12 +2990,12 @@
       "Diplomatik gerilimi azaltan veya artıran somut adımlar."
     ],
     "evidenceIds": [
-      "3bf0b7056a6f",
-      "cd2e8374127e",
-      "0f4010a3c578",
-      "571e936ad9f3",
-      "d8c98a6cf217",
-      "2e1d5bd27bfe"
+      "587d8c9d9d48",
+      "c0638b4a44bd",
+      "d294f7003d1b",
+      "a8fb4f57ff7c",
+      "195f25fd7662",
+      "fd0759d89ebe"
     ],
     "events": [],
     "origin": "rules"
